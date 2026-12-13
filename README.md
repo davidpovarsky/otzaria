@@ -294,3 +294,6 @@ flutter build windows
 [Dart-url]: https://dart.dev/
 [Flutter]: https://img.shields.io/badge/Flutter-20232A?style=for-the-badge&logo=flutter&logoColor=61DAFB
 [Flutter-url]: https://flutter.dev/
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)

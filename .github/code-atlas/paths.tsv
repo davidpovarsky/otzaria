@@ -1,0 +1,1263 @@
+path	category	comparison	object	mode	bytes
+.gitattributes	אחר	נתיב משותף שהשתנה	311885b15708f9f0806ef59a2454a0a4e48bcf98	100644	89
+.github/ISSUE_TEMPLATE/bug-report---.md	תיעוד וראיות	נתיב משותף שהשתנה	e8f9f7ef4b1a5503808d1f294ba6b4925a46636b	100644	739
+.github/ISSUE_TEMPLATE/feature-request---.md	תיעוד וראיות	זהה למקור	63ba7ad2564258ed1b791895a6e7d55e20509ca5	100644	543
+.github/workflows/Build Windows EXE Only no release.yaml	בנייה וכלים	ללא התאמה במקור	31a815f8b13190226bd912086c008b8a073b5425	100644	29814
+.github/workflows/build-and-announce.yml	בנייה וכלים	נתיב משותף שהשתנה	b87de14242ef4c52319019adccbc2cc34f0bf6b3	100644	104788
+.github/workflows/deploy-google-play.yml	בנייה וכלים	נתיב משותף שהשתנה	a7ce7a897a98b7215daf5c48dd564760df72629a	100644	13308
+.github/workflows/flutter_tests.yml	בדיקות	נתיב משותף שהשתנה	9840804c57106acc3be86e5c5e45c5670e345a45	100644	7892
+.github/workflows/live-activity-bridge.yml	בנייה וכלים	ללא התאמה במקור	0a51c02379e2535185b4cd05e825f3a57ef100d2	100644	1288
+.gitignore	אחר	נתיב משותף שהשתנה	c0db61ae285ad476ac2dd1e99e4b0f11ad3c6ff9	100644	2135
+.metadata	אחר	זהה למקור	2c6187b35059c6d71e770a558cff840eff6e5a33	100644	1706
+AGENTS.md	תיעוד וראיות	נתיב משותף שהשתנה	279c0f9ad53f5d248d3df82cc202b2d0488a3bc2	100644	24300
+CLAUDE.md	תיעוד וראיות	ללא התאמה במקור	9e58aed644a57aee9ee5e3f62d9057ca2ae41dac	100644	33001
+LICENSE	אחר	נתיב משותף שהשתנה	f288702d2fa16d3cdf0035b15a9fcbc552cd88e7	100644	35149
+PROJECT_BOARD.md	תיעוד וראיות	ללא התאמה במקור	720b9a33fd3eb2ee8ccf466e98ef8ce4af8f9e08	100644	1330
+README.md	תיעוד וראיות	נתיב משותף שהשתנה	090c28a7cf9a55d1c84200f67af46cda2e03c16d	100644	15781
+analysis_options.yaml	בנייה וכלים	נתיב משותף שהשתנה	0b061e7591efb04a4e0e3f881ff2feb9326e44e5	100644	97
+android/.gitignore	אחר	זהה למקור	6f568019d3c69d4966bb5a0f759980a1472afc1e	100644	285
+android/app/build.gradle	בנייה וכלים	נתיב משותף שהשתנה	af3db182ee860e0b625fcfd41b30f768da69f9d3	100644	3114
+android/app/src/debug/AndroidManifest.xml	אחר	זהה למקור	f6d45cabcdb47a0ff61a9e0e8de87fdc962e8390	100644	626
+android/app/src/main/AndroidManifest.xml	אחר	נתיב משותף שהשתנה	116fb96f60afa8dcddf88a4f6e004066afa4a7ad	100644	4251
+android/app/src/main/kotlin/com/example/otzaria/MainActivity.kt	מימוש נוסף	ללא התאמה במקור	0a4dac5f9120c56760b9e6da98ff7780ba5bff9e	100644	124
+android/app/src/main/kotlin/org/otzaria/otzaria/MainActivity.kt	מימוש נוסף	נתיב משותף שהשתנה	dbf0c56546d08b40d9ffd1bc10120f8cf19280f9	100644	3013
+android/app/src/main/res/drawable-v21/launch_background.xml	אחר	זהה למקור	f74085f3f6a2b995f8ad1f9ff7b2c46dc118a9e0	100644	438
+android/app/src/main/res/drawable/launch_background.xml	אחר	זהה למקור	304732f8842013497e14bd02f67a55f2614fb8f7	100644	434
+android/app/src/main/res/mipmap-hdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	8ed53f02ff270bc1672b71bd57a0af0ff03282b4	100644	10294
+android/app/src/main/res/mipmap-hdpi/launcher_icon.png	משאבים ותרגום	זהה למקור	562251850c1653ab9228ac3266819a65808a3883	100644	2843
+android/app/src/main/res/mipmap-mdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	61c265350a0e87ee6c6ead7d1e61119f49c70014	100644	6639
+android/app/src/main/res/mipmap-mdpi/launcher_icon.png	משאבים ותרגום	זהה למקור	84ab536a51637b59d4f27bde13d16e862632779f	100644	1983
+android/app/src/main/res/mipmap-xhdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	2e4e4cb56cd1222dad06a4fb483d7123434d9dd4	100644	14711
+android/app/src/main/res/mipmap-xhdpi/launcher_icon.png	משאבים ותרגום	זהה למקור	6a1dcc3f24403e006ce0d31a5abc510d5440f246	100644	3565
+android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	a9a97c72da563614fe86e125b8209fa4b81427ab	100644	26924
+android/app/src/main/res/mipmap-xxhdpi/launcher_icon.png	משאבים ותרגום	זהה למקור	0d9bfb080afd30c30c24c6d59a879cfb76675cdf	100644	5039
+android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png	משאבים ותרגום	זהה למקור	46b2230915e4330709c82d1fc75ee0447b452e40	100644	45348
+android/app/src/main/res/mipmap-xxxhdpi/launcher_icon.png	משאבים ותרגום	זהה למקור	9fdeef9711ed7a346823487e6467a839e0905674	100644	6427
+android/app/src/main/res/values-night/styles.xml	אחר	זהה למקור	06952be745f9fa6fa75196e830d9578eb2ee631d	100644	995
+android/app/src/main/res/values/styles.xml	אחר	זהה למקור	cb1ef88056edd1caf99a935e434e7ff6943a0ef6	100644	996
+android/app/src/main/res/xml/network_security_config.xml	אחר	נתיב משותף שהשתנה	b04c9e7c9afbf6b81e40bb2c157a71279fd04246	100644	259
+android/app/src/profile/AndroidManifest.xml	אחר	זהה למקור	c6d5e4ad5cdb15507d6ff1ff967621a25cc05325	100644	379
+android/build.gradle	בנייה וכלים	נתיב משותף שהשתנה	72ab00232ade60b79e322f4904396dbab92bc968	100644	921
+android/gradle.properties	אחר	נתיב משותף שהשתנה	9d9aa874837b8cce9eca1c37e00dcc58033b1d02	100644	80
+android/gradle/wrapper/gradle-wrapper.properties	אחר	נתיב משותף שהשתנה	ac3b47926ee56b0efc39cbff3c532918abbf953f	100644	201
+android/settings.gradle	בנייה וכלים	נתיב משותף שהשתנה	70fd2ec37db336122a54be9986f8aa0df77a8eb5	100644	888
+android/settings.gradle.kts	מימוש נוסף	ללא התאמה במקור	ca7fe065c167b304c620950482ab6349d0ab124a	100644	772
+assets/Acronyms.json	משאבים ותרגום	נתיב משותף שהשתנה	69f3a454ac13eb4e1848d25bd219c1c5250e1d60	100644	1366445
+assets/ca/netfree_cas.pem	משאבים ותרגום	זהה למקור	3f604ed226641003250c0dff6d29e7e89253ee1e	100644	36801
+assets/dictionary.json	משאבים ותרגום	נתיב משותף שהשתנה	4f5d4955d53fd1d4be6ab5d2fea36ad7859d8ab9	100644	451576
+assets/icon/icon.png	משאבים ותרגום	נתיב משותף שהשתנה	7312ddc94ba863feec2062752bb50087a965602d	100644	14052
+assets/icon/iconnew.png	משאבים ותרגום	תוכן מקור בנתיב אחר	1ad3333df827159ae1265fa5892ea9c97ddb1128	100644	1146690
+assets/icon/mount_sinai_tablets.svg	משאבים ותרגום	ללא התאמה במקור	659818e211fdcb7f66fd1b474907d0dd00c1e152	100644	383
+assets/icon/otzplugin_file_icon.png	משאבים ותרגום	זהה למקור	3acff6b35ee6d3006cb958dee5c1ff48c0aab97b	100644	68283
+assets/icon/shamor_zachor_with_v.png	משאבים ותרגום	ללא התאמה במקור	6f181330fad11b6018650b467e2ac43803ace4fb	100644	367216
+assets/icon/שמור וזכור מקור.png	משאבים ותרגום	ללא התאמה במקור	208767012f8901bd7a3d2894f7f5ce1f2ba6b80d	100644	428467
+assets/icon/שמור וזכור שחור ריק.png	משאבים ותרגום	ללא התאמה במקור	858385a7e92f6ea45cea7951965955cd4abf2ed7	100644	597174
+assets/logos/achim_anachnu.png	משאבים ותרגום	זהה למקור	4bd61ab3a137e4cfba438341891c7783c5128dc2	100644	353371
+assets/logos/agudat_bnei_yeshivot.png	משאבים ותרגום	זהה למקור	ebb5be480bef24c04586aecea9272b06956d9a90	100644	58385
+assets/logos/am_kadosh.jpg	משאבים ותרגום	זהה למקור	56054da264643a5e9cbd8c274f595fd7f6395fc3	100644	16538
+assets/logos/ezram.jpg	משאבים ותרגום	זהה למקור	5dd49dca949a51a3c8964371db90a8823f140580	100644	4101
+assets/logos/ezram_maginam.png	משאבים ותרגום	זהה למקור	bde73672b12fa8baf8979045f8f8b43c4c60b333	100644	314608
+assets/logos/hachotfim.png	משאבים ותרגום	ללא התאמה במקור	7312ddc94ba863feec2062752bb50087a965602d	100644	14052
+assets/logos/hachotfim_higiu.jpg	משאבים ותרגום	נתיב משותף שהשתנה	6f29bb6d9225fce5371d0da96ddd3c4542a7c356	100644	747982
+assets/logos/hatzala_leachim.png	משאבים ותרגום	זהה למקור	9c50bf93830171dbfc2c7d006affaacf6c9ced64	100644	157362
+assets/logos/hebrew_books.png	משאבים ותרגום	זהה למקור	6a7f9964abb7c85103ddd3fa7bfe3e27c929ee07	100644	1518
+assets/logos/magen_umoshia.png	משאבים ותרגום	זהה למקור	f7a79cb60d6bb6c1b7492ee640b299335ea3fe0e	100644	32123
+assets/logos/notnim_gav.png	משאבים ותרגום	זהה למקור	00deb88dc0bd9b04a7034dcb1a051a4a26d70dd7	100644	139973
+assets/logos/otzar.ico	משאבים ותרגום	זהה למקור	5bff23823a1ee244145a4c0afd7ed34caef117bc	100644	70122
+assets/logos/tzeva_shahor.png	משאבים ותרגום	זהה למקור	35258480715973d5379d6a1f79ccbce3599fd21c	100644	29445
+assets/יומן שינויים.md	תיעוד וראיות	נתיב משותף שהשתנה	07520bb23657da9affb7d8da16673d9fe4d26766	100644	27727
+cargokit_options.yaml	בנייה וכלים	ללא התאמה במקור	70d10df337dddd4ab91d32f5c5c5ee26a1af0607	100644	31
+create.bat	אחר	נתיב משותף שהשתנה	0103937f4ca7cce7806975879c972d90065a3cc8	100644	353
+devtools_options.yaml	בנייה וכלים	זהה למקור	fa0b357c4f4a29c3de7c5abfa47ba9ea8e52dd92	100644	184
+distribute_options.yaml	בנייה וכלים	זהה למקור	d9132cab9d4479bb203b3c449930e4fcf76ff583	100644	249
+docs/api_reference.md	תיעוד וראיות	זהה למקור	b8186760657be8e775ca5bc58b703f2e468edd06	100644	5504
+docs/category_sync_plan.md	תיעוד וראיות	זהה למקור	bf95cf2163a4422135bb67e1ff6a21ef2db61377	100644	12766
+docs/deep_links.md	תיעוד וראיות	נתיב משותף שהשתנה	2ffd76626238ae748966ac80a6ac8658ccee23f1	100644	25035
+docs/guided_tour_developer_guide.md	תיעוד וראיות	נתיב משותף שהשתנה	e919273e7598c86867e04808e97f10207fc1f369	100644	16274
+docs/hebrew_morphology_search.md	תיעוד וראיות	נתיב משותף שהשתנה	8880aa835976877e14985fe95ad9700ccb3062e1	100644	6720
+docs/migration_database.md	תיעוד וראיות	נתיב משותף שהשתנה	0cd8cfee97a4d0360026b1fdc7db904a13fbd438	100644	8813
+docs/plugin-sdk/API_REFERENCE.md	תיעוד וראיות	נתיב משותף שהשתנה	3e3ee2a0c1929ebf79057d6578cf40be54c8a167	100644	61309
+docs/plugin-sdk/COOKBOOK.md	תיעוד וראיות	נתיב משותף שהשתנה	539f9efc6b8c05b967265d3a380dc2d3043a3181	100644	17699
+docs/plugin-sdk/DESIGN_GUIDE.md	תיעוד וראיות	נתיב משותף שהשתנה	4cfab33ad23d57d4df99d5b95112b540a1e4be62	100644	27710
+docs/plugin-sdk/README.md	תיעוד וראיות	נתיב משותף שהשתנה	4b75aa20737e76963ad8364e727cf3d4d8946d21	100644	52343
+docs/plugin-sdk/otzaria_plugin.d.ts	תיעוד וראיות	נתיב משותף שהשתנה	3a0240bbabb365ea14df9982d6859bb0638d638c	100644	14952
+docs/protected_mode_reset_settings.md	תיעוד וראיות	זהה למקור	31044b5ce6309542f792688dff6db91b9c7be3be	100644	5102
+docs/rtl-text-field-guide.md	תיעוד וראיות	נתיב משותף שהשתנה	0633a34bcd846ce16daea8a2034576f7a01532c7	100644	9020
+docs/search_documentation.md	תיעוד וראיות	נתיב משותף שהשתנה	d175a0c149ee0c42076372bee3f8713892c44397	100644	36612
+docs/user_guide.md	תיעוד וראיות	זהה למקור	0f47871fa232b5009c523fad3599e46b05cf6721	100644	7105
+fonts/FrankRuehlCLM-Bold.ttf	משאבים ותרגום	זהה למקור	36824d115ab3a7d7997d262ab13a31eeb48a44c0	100644	45056
+fonts/FrankRuehlCLM-Medium.ttf	משאבים ותרגום	זהה למקור	319e15fb1c96123570a29a6fa6441d97a9e3ca13	100644	43932
+fonts/KeterYG-Medium.ttf	משאבים ותרגום	נתיב משותף שהשתנה	2eb8965013b8f586668f5c820da7aa5839f8b31c	100644	107064
+fonts/NotoRashiHebrew-VariableFont_wght.ttf	משאבים ותרגום	זהה למקור	5ab707e56aeeaa3c5c0c50451091048d4c9554a2	100644	101944
+fonts/NotoSerifHebrew-VariableFont_wdth,wght.ttf	משאבים ותרגום	זהה למקור	3a863120056cf4db1412c245096d31e7adee54fc	100644	176424
+fonts/Rubik-VariableFont_wght.ttf	משאבים ותרגום	זהה למקור	bbab349a2696f978d1eaf88d40e25d6e132ad9f9	100644	356080
+fonts/ShofarRegular.ttf	משאבים ותרגום	זהה למקור	8232b9ff7b4db00a6904919908d90fb6764c0c95	100644	80464
+fonts/TaameyAshkenaz-Medium.ttf	משאבים ותרגום	זהה למקור	797604e24cb4026fbcd53810491552e8d8b0046b	100644	82060
+fonts/TaameyDavidCLM-Medium.ttf	משאבים ותרגום	זהה למקור	2aed6f85e2395c837ab20a4768fb1e2f6d8f2b51	100644	96284
+fonts/Tinos-Regular.ttf	משאבים ותרגום	זהה למקור	ac28a190652ddbfcff811ffe6b2446b71e2e47d4	100644	454852
+hook/build.dart	מימוש נוסף	נתיב משותף שהשתנה	1852e3ff23059692d6e637a56bdda9c01068f84f	100644	1028
+images/JewishBook-logo-שקוף.png	משאבים ותרגום	זהה למקור	e5fc23a7946a48df9ef4e73d1d80ffb3e788abf2	100644	208747
+images/OnYourWay_logo.jpg	משאבים ותרגום	זהה למקור	853899e763e1c38cca757e9acb82b3ea54f4aaff	100644	1835
+images/Orayta.png	משאבים ותרגום	זהה למקור	491fc5f9fe6b580c13586b8f04248b7daca77a44	100644	178905
+images/Project Ben-Yehuda logo.jpg	משאבים ותרגום	זהה למקור	0cdde52ba46a1ecf963e3fa683b7980cd2870c0b	100644	6032
+images/dicta_logo.jpg	משאבים ותרגום	זהה למקור	ce104c4da17cbfed3c4d10dfa68b89d53c0697ac	100644	14435
+images/friedberg_logo.png	משאבים ותרגום	זהה למקור	cb26659febf9c2656cffdc8379a4df42b8cd04c1	100644	21895
+images/national_library_il.png	משאבים ותרגום	זהה למקור	6041a3512d9797f78237e0392e364fef0b2ecd51	100644	5023
+images/pninim.png	משאבים ותרגום	זהה למקור	2aaaf8b5a24f3e059be21922e6a7b8318b349130	100644	5292
+images/safria logo.png	משאבים ותרגום	זהה למקור	78ff5a1cf12aafff1181bfc77f6dba158a0cd68c	100644	9228
+images/toratemet.png	משאבים ותרגום	זהה למקור	d8973e48c6820f9b2dde060e12ce04d4942428a0	100644	2712
+images/white_sketch128x128.ico	משאבים ותרגום	זהה למקור	7d0eb5d796fb6573b9cfeace1e2e8755af42aa25	100644	79184
+images/wikisource.jpg	משאבים ותרגום	זהה למקור	d83e75237eab04fc6d137ddffe30efaa5f7edc6f	100644	915
+install.sh	בנייה וכלים	זהה למקור	0b953b623d7b6eb3cb01ef0bc6b8789a56965032	100755	565
+installer/.gitignore	אחר	נתיב משותף שהשתנה	ca0a8c28c9978548d56e173790772e2d2867caec	100644	391
+installer/feature1.bmp	אחר	ללא התאמה במקור	3e788d48096b5dcb3dd02e450d257b95c425c629	100644	252054
+installer/feature2.bmp	אחר	ללא התאמה במקור	5808292a1f97ffb2389a79dec9bf226060b7ac13	100644	252054
+installer/feature3.bmp	אחר	ללא התאמה במקור	7544cff3b668d98a247cfd9df54624bd67414219	100644	252054
+installer/feature4.bmp	אחר	ללא התאמה במקור	bd8c9c9e13d018198bd137621a1fd644af35ebd3	100644	252054
+installer/install_inno_setup.ps1	בנייה וכלים	נתיב משותף שהשתנה	e8cd17bb473328dcd029844a1ba952197d5f247b	100644	1255
+installer/otzaria.iss	אחר	נתיב משותף שהשתנה	fa2145a89bfcab85841acbe1bd221ee6b8019f77	100644	23602
+installer/otzaria_full.iss	אחר	נתיב משותף שהשתנה	ccf038688efe7023f68865e7954a043d4fd9793e	100644	42374
+installer/otzaria_full_silent.iss	אחר	ללא התאמה במקור	0f3b4df95c0cd4de96cd2ab5938cbf0b7fad4505	100644	35348
+installer/otzaria_silent.iss	אחר	ללא התאמה במקור	9d43e2efb5b3d0e95f714cc0ca4e3cf29d0fa465	100644	25884
+installer/reset_settings.ps1	בנייה וכלים	נתיב משותף שהשתנה	7ac9851a765fe17427020ebec9631914c7886c72	100644	468
+installer/screenshots/1.png	משאבים ותרגום	ללא התאמה במקור	8fa71be63d1e4e0e7ffdb91b7072ada149eefcc0	100644	386902
+installer/screenshots/2.png	משאבים ותרגום	ללא התאמה במקור	7408c43b94ae2c3f8e1a9cd1cfd9bb6cf3dd6039	100644	471393
+installer/screenshots/3.png	משאבים ותרגום	ללא התאמה במקור	cee5847ea768c6727c0dcb3c1b873884fb83a33f	100644	303962
+installer/screenshots/4.png	משאבים ותרגום	ללא התאמה במקור	2c52807ef575b0bacf874bc165dedd795897da4f	100644	860180
+installer/screenshots/5.png	משאבים ותרגום	ללא התאמה במקור	c4bfa5bf7bda181f3ef18961e98e74401a93fcf3	100644	357867
+installer/screenshots/build_assets.ps1	בנייה וכלים	ללא התאמה במקור	13a80ea1d09e694e65a5edd9b4b0a0f83220dc81	100644	7783
+installer/white_sketch128x128.ico	משאבים ותרגום	זהה למקור	7d0eb5d796fb6573b9cfeace1e2e8755af42aa25	100644	79184
+installer/wizard_large.bmp	אחר	ללא התאמה במקור	245fa68f098c547d07fa08d5cebe0c841ced439e	100644	154542
+installer/wizard_large@2x.bmp	אחר	ללא התאמה במקור	63cc93731912b976f587a9531516e138ede6fe43	100644	348594
+installer/wizard_large@3x.bmp	אחר	ללא התאמה במקור	7117d0d0ea5dbd7131c3683616908bb3bc38914c	100644	618006
+installer/wizard_small.bmp	אחר	זהה למקור	14ec4b48656616693233ee2af4730c77b95769b3	100644	9798
+installer/wizard_small@2x.bmp	אחר	זהה למקור	71e8de7f6205587d90e519d4cc8aec0506adbd0c	100644	21978
+installer/wizard_small@3x.bmp	אחר	זהה למקור	6becadc43eeaa4b65591323bb041b34e4023a1e4	100644	38566
+integration_test/webview_scroll_smoothness_probe_test.dart	בדיקות	נתיב משותף שהשתנה	6ef1a4bd9b4c76d8b9e736f191682854d6736441	100644	10996
+integration_test/webview_touchpad_scroll_test.dart	בדיקות	נתיב משותף שהשתנה	17c63ec0b389caf0f5d97998b8e838dc6b302baa	100644	6932
+ios/.gitignore	אחר	זהה למקור	7a7f9873ad7dceb4dc17087fb06c800fa0191376	100644	569
+ios/Flutter/AppFrameworkInfo.plist	בנייה וכלים	נתיב משותף שהשתנה	7c56964006274498b0edaa77763cdd72c6d42b6a	100644	774
+ios/Flutter/Debug.xcconfig	בנייה וכלים	זהה למקור	ec97fc6f30212d34d53ab17751bcabdfab1891d4	100644	107
+ios/Flutter/Release.xcconfig	בנייה וכלים	זהה למקור	c4855bfe2000b73c8a50783b40073676021cbb68	100644	109
+ios/Podfile	אחר	נתיב משותף שהשתנה	d97f17e223fb9b6830509dda6cad72aaf57ea780	100644	1414
+ios/Runner.xcodeproj/project.pbxproj	בנייה וכלים	נתיב משותף שהשתנה	6025288ed74f4a1aade3d03eda447a060b4e972b	100644	31178
+ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata	אחר	זהה למקור	919434a6254f0e9651f402737811be6634a03e9c	100644	135
+ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	בנייה וכלים	זהה למקור	18d981003d68d0546c4804ac2ff47dd97c6e7921	100644	238
+ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings	אחר	זהה למקור	f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644	100644	226
+ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme	בנייה וכלים	נתיב משותף שהשתנה	8e3ca5dfe1936519e96475be8d0b5ff5faa43727	100644	3647
+ios/Runner.xcworkspace/contents.xcworkspacedata	אחר	זהה למקור	21a3cc14c74e969ab1548274a8512ebfecc40f78	100644	224
+ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	בנייה וכלים	זהה למקור	18d981003d68d0546c4804ac2ff47dd97c6e7921	100644	238
+ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings	אחר	זהה למקור	f9b0d7c5ea15f194be85eb6ee8e6721a87ff4644	100644	226
+ios/Runner/AppDelegate.swift	מימוש נוסף	נתיב משותף שהשתנה	b6363034812b0322a4550b7a8be29e4de8c994d4	100644	391
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json	משאבים ותרגום	זהה למקור	d36b1fab2d9dea668a4f83df94d525897d9e68dd	100644	2519
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png	משאבים ותרגום	זהה למקור	cc89aa629c090e91ae43b52960c65800149ac3e3	100644	965047
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png	משאבים ותרגום	זהה למקור	9a2971cf477652990fb78ab1fdd19a3a0022a9e4	100644	3535
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png	משאבים ותרגום	זהה למקור	04c36721f730bdbe2c7aab04b5ce31b7126d4ac3	100644	5122
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png	משאבים ותרגום	זהה למקור	1efb82ed51191636f86343f5eda305c64c135abd	100644	7225
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png	משאבים ותרגום	זהה למקור	faea9446f1e271721dcfefe1dc60e763a6524c8f	100644	4207
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png	משאבים ותרגום	זהה למקור	15e83a8365ae62deb0bccbb96b0d9759a59342af	100644	7014
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png	משאבים ותרגום	זהה למקור	92de7016b074263c45a2590bccc61b2b067328fd	100644	10947
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png	משאבים ותרגום	זהה למקור	04c36721f730bdbe2c7aab04b5ce31b7126d4ac3	100644	5122
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png	משאבים ותרגום	זהה למקור	0b0d8a12a6a085c41a8f8ef562dfcbad5e9dffea	100644	9857
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png	משאבים ותרגום	זהה למקור	3df895b39098e3c93f15012c9b5bfb1866bee44c	100644	16595
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-50x50@1x.png	משאבים ותרגום	זהה למקור	3cf6ac62668d1f00b7ff214e3d3930e39c38e921	100644	6141
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-50x50@2x.png	משאבים ותרגום	זהה למקור	65b6e673e8d24e9de52e8f53bd63b6105fd26fae	100644	13022
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-57x57@1x.png	משאבים ותרגום	זהה למקור	d83452554607ede380b72ce9ea6b415895dbd1fd	100644	6850
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-57x57@2x.png	משאבים ותרגום	זהה למקור	c1cc80472ff3a6b6c609d6f8fe5db2b134bf4036	100644	15447
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png	משאבים ותרגום	זהה למקור	3df895b39098e3c93f15012c9b5bfb1866bee44c	100644	16595
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png	משאבים ותרגום	זהה למקור	ac2e632ca9dc70379bffbe2dfa30683d2715b864	100644	32742
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-72x72@1x.png	משאבים ותרגום	זהה למקור	1d40cbe6bbe1f6fd771980728091333c87f3caf3	100644	8738
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-72x72@2x.png	משאבים ותרגום	זהה למקור	b104008c678dfa7184f9bf235f1497e6a2d678eb	100644	22091
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png	משאבים ותרגום	זהה למקור	8c798a0a4b08e8e1af8dbf97ef7da01b5ed38f76	100644	9230
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png	משאבים ותרגום	זהה למקור	38fc88718d410fdcf58e55d1b5760e48352e0905	100644	24127
+ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png	משאבים ותרגום	זהה למקור	2bac284c18df4a9f3679792eac61c705c5f5318d	100644	28417
+ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json	משאבים ותרגום	זהה למקור	0bedcf2fd46788ae3a01a423467513ff59b5c120	100644	391
+ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png	משאבים ותרגום	זהה למקור	9da19eacad3b03bb08bbddbbf4ac48dd78b3d838	100644	68
+ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png	משאבים ותרגום	זהה למקור	9da19eacad3b03bb08bbddbbf4ac48dd78b3d838	100644	68
+ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png	משאבים ותרגום	זהה למקור	9da19eacad3b03bb08bbddbbf4ac48dd78b3d838	100644	68
+ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md	תיעוד וראיות	זהה למקור	89c2725b70f1882be97f5214fafe22d27a0ec01e	100644	336
+ios/Runner/Base.lproj/LaunchScreen.storyboard	משאבים ותרגום	זהה למקור	f2e259c7c9390ff69a6bbe1e0907e6dc366848e7	100644	2377
+ios/Runner/Base.lproj/Main.storyboard	משאבים ותרגום	זהה למקור	f3c28516fb38e64d88cfcf5fb1791175df078f2f	100644	1605
+ios/Runner/Info.plist	בנייה וכלים	נתיב משותף שהשתנה	b3eb6393a97187f6e5836db5b488eaf7eb5cdabf	100644	2031
+ios/Runner/Runner-Bridging-Header.h	מימוש נוסף	זהה למקור	308a2a560b42f17aaf3c36e4e9c8cd07182fbb7e	100644	38
+ios/RunnerTests/RunnerTests.swift	בדיקות	זהה למקור	86a7c3b1b6119f7dbdb8cec74f1b5b3e076bf949	100644	285
+lib/app.dart	מימוש נוסף	נתיב משותף שהשתנה	2ddb5bf3722b481da79f095f7440396323e7c615	100644	3787
+lib/app_bloc_observer.dart	מצב ובקרים	זהה למקור	7c097b503cb4dd07bd0d96719901a9c299f67ddb	100644	712
+lib/bookmarks/bloc/bookmark_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	733e53ed950a6aa1acf128ac61f7d4e5e5583b5a	100644	4701
+lib/bookmarks/bloc/bookmark_state.dart	מצב ובקרים	נתיב משותף שהשתנה	87eeb6881691c9b638251ed3c42889dcd634951b	100644	389
+lib/bookmarks/models/bookmark.dart	מודלים וחוזים	נתיב משותף שהשתנה	8b3e15de07278e6dcd69b0c7dfb30c91d31fd6e5	100644	6332
+lib/bookmarks/models/bookmark_sort_mode.dart	מודלים וחוזים	נתיב משותף שהשתנה	cd88dec7453e32b6090576afdf7198310db2519b	100644	1002
+lib/bookmarks/repository/bookmark_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	6f095e6d75b127d2218da626e6e8f51b60bfb715	100644	603
+lib/bookmarks/utils/section_bookmark.dart	רכיבי ממשק	נתיב משותף שהשתנה	0f66f3120afb9f3c375f6599b6305b5bb4198f1a	100644	1619
+lib/bookmarks/view/bookmark_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	35817c8deba434bd67024c7395d6386daafa1ffd	100644	11947
+lib/core/app_paths.dart	מימוש נוסף	נתיב משותף שהשתנה	75b5f3649e70cb5f16f6cf00a2f695778e2c2a31	100644	18706
+lib/core/app_runtime_reset.dart	מימוש נוסף	נתיב משותף שהשתנה	e72e16bd00a9b5c4bbe9923e43e69e7217311fa9	100644	1950
+lib/core/error_log_file.dart	מימוש נוסף	נתיב משותף שהשתנה	13d563d104f9d9f9eccdbc1d77a57ec14a91b0c5	100644	6783
+lib/core/external_activation_channel.dart	מימוש נוסף	נתיב משותף שהשתנה	d8c022a68cd9ae9ce0c7dfffcff2623c0979c9ee	100644	2047
+lib/core/external_activation_queue.dart	מימוש נוסף	נתיב משותף שהשתנה	f7dce99f53a60e159ae7593256c8a69d579e79a7	100644	2829
+lib/core/external_uri_router.dart	ניווט ופעולות	נתיב משותף שהשתנה	92d4c0bae47ce0466ee9f5cf7767f225ad58dea3	100644	16217
+lib/core/focus_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	6e463597e4a768c6a1e8e237cd5a382ea3936cbb	100644	12846
+lib/core/http_client_registry.dart	שירותים וגישור	זהה למקור	1081f4c7b64e102399e7f3acf25d4c961a5e137d	100644	3028
+lib/core/portable_paths.dart	מימוש נוסף	נתיב משותף שהשתנה	c7222f004f844b8f1f234752066f424d14d47b10	100644	6998
+lib/core/pre_close_registry.dart	מימוש נוסף	נתיב משותף שהשתנה	dd5d85d9ded78b7f4b67dee36ad2b52fbdd781ca	100644	2631
+lib/core/splash_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	5be28fc69079d9d4eb7eadaa9314baec66c6ea10	100644	1225
+lib/core/ui_snack.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a897e1e3f49cc5d8a4f954335cc742f7ca8011b8	100644	18119
+lib/core/window_listener.dart	מימוש נוסף	נתיב משותף שהשתנה	0f763d38bc03f3b6a355cd6896cfd1dcef3592da	100644	13758
+lib/core/window_persistence.dart	אחסון ונתונים	נתיב משותף שהשתנה	5338a62e194de8c44eb8b80756e1184ec55c0362	100644	9039
+lib/data/book_locator.dart	מימוש נוסף	נתיב משותף שהשתנה	d15a6dd13a5b46c780181e32bbd2ef596fa89aa3	100644	12268
+lib/data/cache/acronyms_cache.dart	אחסון ונתונים	נתיב משותף שהשתנה	f8a628804efc3ea18c3beb684b7653c4df1b48fd	100644	3447
+lib/data/cache/books_cache.dart	אחסון ונתונים	נתיב משותף שהשתנה	9d0be443d2c1542297f1c2219913c5536cf4e30b	100644	4451
+lib/data/cache/generation_cache.dart	אחסון ונתונים	נתיב משותף שהשתנה	a68f6da31d4ec3603c63fb90d923f1ee3f08fc1e	100644	4074
+lib/data/constants/database_constants.dart	אחסון ונתונים	נתיב משותף שהשתנה	9dcff5da169122f9d3dde28c622da945b43c29c6	100644	6360
+lib/data/data_providers/book_composite_key.dart	מימוש נוסף	נתיב משותף שהשתנה	3e47749d409fdf30138901423032780a583b97d9	100644	3259
+lib/data/data_providers/book_database_resolver.dart	אחסון ונתונים	נתיב משותף שהשתנה	3364ea90fc9bb50eb75df7c557068444e61223f8	100644	9067
+lib/data/data_providers/cache_database_holder.dart	אחסון ונתונים	נתיב משותף שהשתנה	8fe3e46ca678eaeadbf323052420c4ea71af5c3e	100644	2619
+lib/data/data_providers/database_library_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	f7ac1b63452853a680dccfe7451a00ab97dcf28c	100644	102648
+lib/data/data_providers/external_catalog_mapper.dart	מימוש נוסף	נתיב משותף שהשתנה	1f23f1232cc94c50f8e8a92332db940f25e8fc53	100644	3405
+lib/data/data_providers/file_system_data_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	3ada3746c3d2120596ed637e3d77fcd2ebce55dc	100644	32279
+lib/data/data_providers/file_system_library_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	e192842704467a3dc7d32238e82525bb1b04d1aa	100644	24737
+lib/data/data_providers/hive_data_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	fcbf0ecab9589e0fc1f6913182d380a2892107c1	100644	2472
+lib/data/data_providers/library_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	c8d33450c2fca076529ef8a23115ea0d88d97299	100644	2361
+lib/data/data_providers/library_provider_manager.dart	מצב ובקרים	נתיב משותף שהשתנה	233ab18b73148a757d9c1b5f72c6352fa75c2396	100644	19971
+lib/data/data_providers/sqlite_data_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	6cc42dbf860f41641a6ff5ee0e86dfd514973838	100644	26324
+lib/data/data_providers/tantivy_data_provider.dart	מצב ובקרים	נתיב משותף שהשתנה	949628f5653f42420ef49dbabb275517ee3dd915	100644	22233
+lib/data/data_providers/user_books_database_holder.dart	אחסון ונתונים	נתיב משותף שהשתנה	f45ba59e8ffbb787c78ec0103d30810e99720701	100644	2771
+lib/data/repository/base_list_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	c65c7daa633e032cf1e97690f04eeb8727f0a522	100644	858
+lib/data/repository/data_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	182261d2335826c132792f26659785a7a300c587	100644	17757
+lib/data/repository/hive_list_repository.dart	אחסון ונתונים	ללא התאמה במקור	543c93ef066a2384bc91a00af6f66b30a387d512	100644	1724
+lib/empty_library/bloc/empty_library_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	34d020a9ba8c40240fdde1746883ab131bad2d78	100644	55283
+lib/empty_library/bloc/empty_library_event.dart	מצב ובקרים	נתיב משותף שהשתנה	2073f25bd45aeb7f57553528638e033ecdbacf92	100644	2157
+lib/empty_library/bloc/empty_library_state.dart	מצב ובקרים	נתיב משותף שהשתנה	3afccf9626b8d3fea0014859589a55565cad256b	100644	4030
+lib/empty_library/empty_library_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	789cb5875e351e8456958fb9781836288cbb518a	100644	14635
+lib/external_catalog/repository/external_catalog_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	19337b7b0451284cce0504be99800c3a222f5564	100644	20635
+lib/external_catalog/view/external_catalog_settings_helper.dart	מסכים ותצוגה	נתיב משותף שהשתנה	7baee93a356dacb9a9a434999fe2c5d9af229dbe	100644	4637
+lib/file_sync/bloc/file_sync_bloc.dart	מצב ובקרים	ללא התאמה במקור	d2b4a3daa50474898c08245b3ec34ba1aaaad15e	100644	9061
+lib/file_sync/bloc/file_sync_event.dart	שירותים וגישור	ללא התאמה במקור	9d7785ca2983b02f5eda9d68a407154eeb95dec2	100644	420
+lib/file_sync/bloc/file_sync_state.dart	מצב ובקרים	ללא התאמה במקור	1efbb1e823913922dc14309dc6faa17b13cdf662	100644	981
+lib/file_sync/file_sync_widget.dart	רכיבי ממשק	ללא התאמה במקור	8dd81096175f95f5db67e9289a2a4cc46afc237a	100644	3823
+lib/file_sync/library_diff_sync_worker.dart	שירותים וגישור	ללא התאמה במקור	62e1f6c487fd81c3300ad5f286b4767e3f2b2ad9	100644	17677
+lib/file_sync/repository/file_sync_repository.dart	אחסון ונתונים	ללא התאמה במקור	271ae7f1054d87124f69c65969aa8820ffd67e35	100644	13101
+lib/find_ref/bloc/find_ref_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	df057faa8a97adbba304e5dfcdd72a5dfa9efbff	100644	3417
+lib/find_ref/bloc/find_ref_event.dart	מצב ובקרים	נתיב משותף שהשתנה	c80421d7ab6f06490fd5b3d318ccbc6fdc19f640	100644	773
+lib/find_ref/bloc/find_ref_state.dart	מצב ובקרים	נתיב משותף שהשתנה	024d29a885203cfbd806dbc5a619393375676940	100644	934
+lib/find_ref/repository/alt_toc_flat_entry.dart	מימוש נוסף	נתיב משותף שהשתנה	acadbde8a6e02d893998a3eda6177fcab98c3bb0	100644	1721
+lib/find_ref/repository/db_commentator_entry.dart	אחסון ונתונים	זהה למקור	a00bc05104790f540b680c9c717588d58cac991b	100644	1758
+lib/find_ref/repository/db_reference_result.dart	אחסון ונתונים	נתיב משותף שהשתנה	c4c1e8deae7750a218f789f66659567d487f221e	100644	2619
+lib/find_ref/repository/find_ref_db_isolate.dart	אחסון ונתונים	נתיב משותף שהשתנה	e0f1d8e3dc49f1486230652739c2697444725034	100644	16554
+lib/find_ref/repository/find_ref_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	57ed384b157d767f50c7ea8232ce1bf396895b90	100644	66122
+lib/find_ref/repository/reference_books_cache.dart	אחסון ונתונים	נתיב משותף שהשתנה	349d29649ad05d2640432ac64f27b791c50dc995	100644	33496
+lib/find_ref/view/find_ref_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	dc717d5f95c8f48f7da5edb0a5de18217ce2766c	100644	37125
+lib/history/bloc/history_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	63472c4307b2e409e68c738ea5a7bd11bf6cce9d	100644	13114
+lib/history/bloc/history_event.dart	מצב ובקרים	נתיב משותף שהשתנה	789e7a1207df5fd2fe80385fa53ca0933952557a	100644	814
+lib/history/bloc/history_state.dart	מצב ובקרים	זהה למקור	eadad6917daec95499c1d6c80822245dc2fb6509	100644	503
+lib/history/history_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	2d139746926c1a36de949679aeba7b9685c2153a	100644	732
+lib/history/view/history_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	76033034d5fc52b475a2b02e5c2b890118cd53d9	100644	13314
+lib/indexing/bloc/indexing_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	cb0489e356f3402f47731df56c0ca8d68be68975	100644	6454
+lib/indexing/bloc/indexing_event.dart	מצב ובקרים	נתיב משותף שהשתנה	5f5d2b878c1f9fdf39243fd1ed93d1c0e7501a54	100644	1514
+lib/indexing/bloc/indexing_state.dart	מצב ובקרים	נתיב משותף שהשתנה	40344e5e46755f4c7bad0916c72b8e92d0f49208	100644	881
+lib/indexing/repository/indexing_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	de44ea60f908d7fd49af7d1484b9344407528b77	100644	27789
+lib/indexing/services/indexing_isolate_service.dart	שירותים וגישור	ללא התאמה במקור	3da38ce06bf87f844fad82ab51e3e824a875cdf4	100644	17842
+lib/library/bloc/library_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	a1471942b5660e22154402095c659a248d99c94d	100644	18880
+lib/library/bloc/library_event.dart	מצב ובקרים	נתיב משותף שהשתנה	5808365bdcae8ea421c5eb9475fc5af741d4ad8f	100644	1734
+lib/library/bloc/library_state.dart	מצב ובקרים	נתיב משותף שהשתנה	16e114cf558c9b9fbb1024375227e797b50ee3ef	100644	6235
+lib/library/models/library.dart	מודלים וחוזים	נתיב משותף שהשתנה	ac59b85d1aa47dfa7ed41b2432b78f1a293b3de9	100644	9528
+lib/library/view/book_preview_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	d46b49f2726f2c7a69fced58fa0248151e9858eb	100644	18588
+lib/library/view/grid_items.dart	מסכים ותצוגה	נתיב משותף שהשתנה	423e87b6ae586deeaa4e005f363c7192c9f5ee2e	100644	24214
+lib/library/view/library_browser.dart	מסכים ותצוגה	נתיב משותף שהשתנה	3deb1e24f10b615ce741b6dd8956ea943f268167	100644	74291
+lib/library/view/library_daf_yomi.dart	מסכים ותצוגה	נתיב משותף שהשתנה	cbe297151245ae11960f8efda2c35d64a86c13ec	100644	7773
+lib/library/view/library_empty_state_widget.dart	מצב ובקרים	נתיב משותף שהשתנה	88a0e6eef9e2ce133698ed7833d4ddb62d6a5d74	100644	3702
+lib/library/view/library_panel_controller.dart	מצב ובקרים	ללא התאמה במקור	15865097324ce1957d7451d415b69a2edd9f3baf	100644	2822
+lib/library/view/otzar_book_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	87f0c82b3d651afc3f29454e5e951bf9613eb7ba	100644	5927
+lib/main.dart	מימוש נוסף	נתיב משותף שהשתנה	f231f575a3680be3e42c0847044b742a26e4c3d1	100644	45120
+lib/migration/database/daos/author_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	6a316995961957973e3ec644a8ca5d015849ae2f	100644	3607
+lib/migration/database/daos/book_acronym_dao.dart	אחסון ונתונים	ללא התאמה במקור	0758e265ac86c23495e1ca9b869c434a1b84f0c9	100644	2839
+lib/migration/database/daos/book_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	35a51d0ddc97b3a2fc4ed5e9255c80bb35d78f49	100644	13693
+lib/migration/database/daos/book_has_links_dao.dart	אחסון ונתונים	ללא התאמה במקור	db362f7ce3f99b836a4daf6fb748bb12bc3975d8	100644	4116
+lib/migration/database/daos/category_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	2320174412e6465a4200f515a9f4d8bcc006fc64	100644	3992
+lib/migration/database/daos/connection_type_dao.dart	מודלים וחוזים	ללא התאמה במקור	604f3c81610ec25decc86d2b67dfa2e3fafe61d0	100644	2352
+lib/migration/database/daos/database.dart	אחסון ונתונים	נתיב משותף שהשתנה	eaaf5c7e1fce6351ad4f61e975a1745ac14c5f99	100644	24155
+lib/migration/database/daos/docx_text_cache_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	e30aa1edc97c10ba3821794b4ccfc160d372e582	100644	1726
+lib/migration/database/daos/generation_dao.dart	אחסון ונתונים	ללא התאמה במקור	c368a9dadaf7ff0bdc425bee50a509c3b0e4899b	100644	1447
+lib/migration/database/daos/line_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	ecda3a837fa29cff4d82397692e28fe27f9f8ce9	100644	3508
+lib/migration/database/daos/link_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	367fe0790884769584ddb4c772298a4e8a6524ed	100644	5641
+lib/migration/database/daos/pdf_outline_cache_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	a26800ca2f06a061eb8b621d12c64f2f5d504532	100644	2167
+lib/migration/database/daos/pub_date_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	595bc4899e6e83beb78d258bffedcd7274786349	100644	2208
+lib/migration/database/daos/pub_place_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	30fe4801cc94f8cb200451157a5235a3d4de758e	100644	2232
+lib/migration/database/daos/search_dao.dart	אחסון ונתונים	ללא התאמה במקור	2c5bcbfd0b8d7b636dee703ce8378ad891662b58	100644	3331
+lib/migration/database/daos/toc_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	4117ebe6a57834be4026175ad890c70e6ed402e6	100644	3042
+lib/migration/database/daos/toc_text_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	e1d4d8ced226cf66afa8172e1f8c6f176846ba61	100644	2089
+lib/migration/database/daos/topic_dao.dart	אחסון ונתונים	נתיב משותף שהשתנה	50f3b337f7b970d2f5f0f7e2b1c02fa40c1bdcb7	100644	2985
+lib/migration/database/repository/seforim_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	a40675d72c0f1c2f6d5acef42526e1881bc51e24	100644	112083
+lib/migration/database/sql/AcronymQueries.sq	אחר	ללא התאמה במקור	ff705022909dee390941a329b8a92441183da2b3	100644	632
+lib/migration/database/sql/AuthorQueries.sq	אחר	נתיב משותף שהשתנה	183e2649dcffe8f4b3fc630de9b11e8ad2cc32bb	100644	1281
+lib/migration/database/sql/BookHasLinksQueries.sq	אחר	ללא התאמה במקור	45881a9879878dc9b2b0b0af148fc16a1c6db32a	100644	2113
+lib/migration/database/sql/BookQueries.sq	אחר	נתיב משותף שהשתנה	eb793e93e79a6fb2fcb544a197c8c06a5ec6ab02	100644	3974
+lib/migration/database/sql/CategoryClosureQueries.sq	אחר	ללא התאמה במקור	400eaf6d62dc465a5330dfcc2feea266f9e35636	100644	425
+lib/migration/database/sql/CategoryQueries.sq	אחר	נתיב משותף שהשתנה	a2e225a18797063b8a0ca34c016bb9dd51a67e14	100644	1094
+lib/migration/database/sql/ConnectionTypeQueries.sq	אחר	ללא התאמה במקור	a98b229e86af9ad774a98f4fb348990ae156917f	100644	418
+lib/migration/database/sql/Database.sq	אחר	נתיב משותף שהשתנה	2b7849909661b1a431eead39e09c5f56f9e27d9e	100644	15007
+lib/migration/database/sql/DocxTextCacheQueries.sq	אחר	נתיב משותף שהשתנה	dd6b6bc97212d9b2c299b8e765c81d99b883917f	100644	801
+lib/migration/database/sql/GenerationQueries.sq	אחר	ללא התאמה במקור	cac0d3ec48191daa2d71e40905a795621bba9d7a	100644	300
+lib/migration/database/sql/LineQueries.sq	אחר	נתיב משותף שהשתנה	fa12a5346d4f0d23b94e4a571f29430c2b8c622c	100644	904
+lib/migration/database/sql/LineTocQueries.sq	אחר	ללא התאמה במקור	f5028bfb4c2083d99e70edb0d266a710d9dbabcd	100644	827
+lib/migration/database/sql/LinkQueries.sq	אחר	נתיב משותף שהשתנה	67e305e55dce2a6953a05e47e19e5739e86afb5e	100644	4321
+lib/migration/database/sql/PdfOutlineCacheQueries.sq	אחר	נתיב משותף שהשתנה	8f0a10e36c69e997d645a856006ee16559f52660	100644	790
+lib/migration/database/sql/PubDateQueries.sq	אחר	נתיב משותף שהשתנה	92779b8380ecdea0d117a1ea47f83ca615d18b6a	100644	638
+lib/migration/database/sql/PubPlaceQueries.sq	אחר	נתיב משותף שהשתנה	3a15dcc595bf466a2f258e32f1ff6ed4ef2881c5	100644	652
+lib/migration/database/sql/SearchQueries.sq	אחר	ללא התאמה במקור	31c712f511c9fc29195d5d536ee26ff6b73f8c51	100644	2192
+lib/migration/database/sql/SourceQueries.sq	אחר	ללא התאמה במקור	108cb6db51fa9eca413af4050f0abd82456dfec1	100644	267
+lib/migration/database/sql/TocQueries.sq	אחר	נתיב משותף שהשתנה	3a1a533c5aca4dc98633bf315d7a8b00702771a4	100644	2239
+lib/migration/database/sql/TocTextQueries.sq	אחר	נתיב משותף שהשתנה	3b45a2b179666ff146b3525ff06cdbd9bc3f281e	100644	536
+lib/migration/database/sql/TopicQueries.sq	אחר	נתיב משותף שהשתנה	6b6219c41364f1cca7441fb49426100def0085d3	100644	997
+lib/migration/database/sql/query_loader.dart	אחסון ונתונים	ללא התאמה במקור	b2ce8ac35343a2f361ffa43249b6f5dc6e72ffeb	100644	4261
+lib/migration/database/sql/sqlite3_utils.dart	אחסון ונתונים	ללא התאמה במקור	21b44074faa8efb289034a0dd3d8b02295f0e5b2	100644	788
+lib/migration/generator/generator.dart	אחסון ונתונים	נתיב משותף שהשתנה	d0b348e2e4b93546a4527c63c2938a64b2c85c8b	100644	27882
+lib/migration/generator/hebrew_text_utils.dart	אחסון ונתונים	נתיב משותף שהשתנה	a61d287e25b9cfb737aea409c492dbe47de54447	100644	4141
+lib/migration/generator/link_processor.dart	אחסון ונתונים	ללא התאמה במקור	01dbbc41c1ca9d99e40d8692e4f8350f25388778	100644	18012
+lib/migration/models/alt_toc_entry.dart	מודלים וחוזים	נתיב משותף שהשתנה	2fcd2d0b1ad4bd3d47dc94d17a66e40cd71b4f2d	100644	1678
+lib/migration/models/alt_toc_structure.dart	מודלים וחוזים	נתיב משותף שהשתנה	589744bbf9ee94346d5d08b2006a39c3442fcca3	100644	858
+lib/migration/models/author.dart	מודלים וחוזים	נתיב משותף שהשתנה	7123c6fe30c8b1a89ffe0e366ed64ff08d496c83	100644	1622
+lib/migration/models/book.dart	מודלים וחוזים	נתיב משותף שהשתנה	dca66b369a795ea252112ab45700adcea2c17d71	100644	11689
+lib/migration/models/category.dart	מודלים וחוזים	נתיב משותף שהשתנה	53bc47c5cd91a07480bd1072ece80e8d59268995	100644	2258
+lib/migration/models/docx_text_cache_entry.dart	אחסון ונתונים	נתיב משותף שהשתנה	bce56b77f8642d996644003c22a05faac8618411	100644	2420
+lib/migration/models/generation.dart	מודלים וחוזים	ללא התאמה במקור	b29f92e5541d8cf833444dd8c1e3c9473d953901	100644	835
+lib/migration/models/line.dart	מודלים וחוזים	נתיב משותף שהשתנה	1e9dba92c773d272e0b7a4764daba6ad3aa429c5	100644	2121
+lib/migration/models/link.dart	מודלים וחוזים	נתיב משותף שהשתנה	368aa4973e561e64cb11bd199e7881c9a564f5b4	100644	3766
+lib/migration/models/model_adapters.dart	מודלים וחוזים	נתיב משותף שהשתנה	77e462c1d73a649800955515eca8c0d86db128c7	100644	878
+lib/migration/models/pdf_outline_cache_entry.dart	אחסון ונתונים	נתיב משותף שהשתנה	8099b102c47f9490e9361a0f729b95f1e04e6188	100644	5726
+lib/migration/models/pub_date.dart	מודלים וחוזים	נתיב משותף שהשתנה	a34df707df1074c12d52f82c6b03be5d0ffed612	100644	1248
+lib/migration/models/pub_place.dart	מודלים וחוזים	נתיב משותף שהשתנה	ec16411718be20beb71d8d647d0f770e741bed16	100644	1264
+lib/migration/models/search_result.dart	מודלים וחוזים	ללא התאמה במקור	7950360e6df2feeed014cd44071d8df4e53c0b01	100644	2477
+lib/migration/models/source.dart	מודלים וחוזים	נתיב משותף שהשתנה	8b7dab86c396a4c79e64685463a8d4e87d92bd7c	100644	420
+lib/migration/models/toc_entry.dart	מודלים וחוזים	נתיב משותף שהשתנה	9991df56180d8b62e38aca40cb918efcef0a2603	100644	3303
+lib/migration/models/toc_text.dart	מודלים וחוזים	נתיב משותף שהשתנה	118edc81a202590bf956ef4828b6e5b01e7de232	100644	1259
+lib/migration/models/topic.dart	מודלים וחוזים	נתיב משותף שהשתנה	7027c07b6683420ff2ba021b231ebf4286c2d4a9	100644	1236
+lib/migration/models/types_helper.dart	מודלים וחוזים	נתיב משותף שהשתנה	11e36357dac26535c11fb824ed9738f9612599aa	100644	719
+lib/migration/sync/background_db_sync_worker.dart	אחסון ונתונים	נתיב משותף שהשתנה	2b4fb3f7705aa9ada835488c7cfcbae0376169b1	100644	14715
+lib/migration/sync/background_sync_initializer.dart	שירותים וגישור	נתיב משותף שהשתנה	50aa7e273a1812c6c21af68d18cce57c4c5611a0	100644	5799
+lib/migration/sync/file_sync_service.dart	שירותים וגישור	נתיב משותף שהשתנה	45f6faa0324f568125cd593219779373c0bab7bf	100644	32366
+lib/models/books.dart	מודלים וחוזים	נתיב משותף שהשתנה	9b2283250fb3f925343ab20da13962c56c84363a	100644	15350
+lib/models/direct_error_report.dart	מודלים וחוזים	ללא התאמה במקור	4912e72bb75c22ff7aa0b694355af1810ff57beb	100644	4617
+lib/models/link_types.dart	מודלים וחוזים	נתיב משותף שהשתנה	663afb542518b22cb6e80e1a60701ab68efab371	100644	896
+lib/models/links.dart	מודלים וחוזים	נתיב משותף שהשתנה	eb864deefd694131f8f9f9daf536a9d20719270a	100644	8880
+lib/models/pdf_headings.dart	מודלים וחוזים	נתיב משותף שהשתנה	651e9276d9808ea5b78b6940195256e388c911b8	100644	3660
+lib/models/phone_report_data.dart	מודלים וחוזים	ללא התאמה במקור	67145e73255168c0138c88415931fe098d48db42	100644	3137
+lib/navigation/bloc/navigation_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	64dd90eba805f1d26eb7b468395a8ed1eba8981a	100644	1219
+lib/navigation/bloc/navigation_event.dart	ניווט ופעולות	נתיב משותף שהשתנה	5fe51efb9d75c93275eb4217977fb25e8ee4b399	100644	553
+lib/navigation/bloc/navigation_state.dart	מצב ובקרים	נתיב משותף שהשתנה	074222fa49d9bad3259082fc2e8aae5663b2db39	100644	1002
+lib/navigation/navigation_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	7014481e5a2b2bc1e12dcca14905807a31efc143	100644	4021
+lib/navigation/startup_indexing_decision.dart	ניווט ופעולות	נתיב משותף שהשתנה	c246f110bf358a73495f5a0508c36e38e14b5457	100644	1496
+lib/navigation/view/custom_title_bar.dart	ניווט ופעולות	נתיב משותף שהשתנה	e9c3025aad71daf2e5b3bb73dfa0288457f5b617	100644	52762
+lib/navigation/view/favorites_screen.dart	מסכים ותצוגה	ללא התאמה במקור	0fc1e72fc79c5b760d3ffb09874273a0d9eadd59	100644	1431
+lib/navigation/view/main_window_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	307c9f80af29de0879f6dce8359d974dacc4fd32	100644	149142
+lib/navigation/view/startup_work_gate.dart	ניווט ופעולות	נתיב משותף שהשתנה	a1254eed51d778b39c0d8d1a6264cc95d3e9e2a5	100644	1245
+lib/pdf_book/bloc/pdf_book_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	6e24c03feb0532132fd2565225a7624be6902bda	100644	28075
+lib/pdf_book/bloc/pdf_book_event.dart	מצב ובקרים	נתיב משותף שהשתנה	e9fd984d4a390a0ecbf23e5ea62ec7c5b4811dc5	100644	7321
+lib/pdf_book/bloc/pdf_book_state.dart	מצב ובקרים	נתיב משותף שהשתנה	66b0a5e1e06daadafe3fc08248cf6b33b8f8e6df	100644	9083
+lib/pdf_book/utils/pdf_spread_layout.dart	מסכים ותצוגה	נתיב משותף שהשתנה	875dbf13ad16386cc62b4c326e9dcbf0753eee2f	100644	3250
+lib/pdf_book/utils/trackpad_axis_lock.dart	מימוש נוסף	נתיב משותף שהשתנה	751391354424ae7d955698817a3c1cf811bcaa80	100644	2984
+lib/pdf_book/view/pdf_book_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	077f8464370dc3140c57a42d12ab1d33236205cf	100644	195256
+lib/pdf_book/view/pdf_commentary_content.dart	מסכים ותצוגה	ללא התאמה במקור	9c7d7882893d4ced697d690b61508128aab39e0d	100644	6383
+lib/pdf_book/view/pdf_commentary_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	0b80b19b24c17a949f8ffb69a513cd6fd4663b9d	100644	62624
+lib/pdf_book/view/pdf_commentators_tab_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	408fe44a2751b308ad76e05d4e3cbb02f37e523e	100644	53188
+lib/pdf_book/view/pdf_outlines_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	5b7cb374e6ef2b28f27aeac75fe637a9f2768ffa	100644	17969
+lib/pdf_book/view/pdf_page_number_display.dart	מסכים ותצוגה	נתיב משותף שהשתנה	70ec6a31ac9fc14f52ebb21c8164ea92ea840967	100644	3570
+lib/pdf_book/view/pdf_scrollbar.dart	מסכים ותצוגה	נתיב משותף שהשתנה	429fa3ce00de17507f0e126e8a36ff97ab9c2dcc	100644	24772
+lib/pdf_book/view/pdf_search_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	19e0b085f6311914e93f46fa0016791aeecfc62a	100644	23207
+lib/pdf_book/view/pdf_thumbnails_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	d9113be886133060ce6c450e3ed023930401a74b	100644	4818
+lib/pdf_book/view/pdf_zoom_bar.dart	מסכים ותצוגה	נתיב משותף שהשתנה	ec74c6f436f410823535ba40c987ba42eb453f63	100644	3377
+lib/personal_notes/bloc/personal_notes_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	231a4874d05c662cf69dd19180e905e2dcf9ef2f	100644	10238
+lib/personal_notes/bloc/personal_notes_event.dart	מצב ובקרים	נתיב משותף שהשתנה	1dbea1606cb33b47057c45346293caa36508a6ed	100644	4081
+lib/personal_notes/bloc/personal_notes_state.dart	מצב ובקרים	נתיב משותף שהשתנה	1a412f9d68d9cd2fe77976d2a072de76d08e4126	100644	6184
+lib/personal_notes/models/personal_note.dart	מודלים וחוזים	נתיב משותף שהשתנה	94d5609fad25e452e2d50898d565eeb74ff8c73c	100644	5353
+lib/personal_notes/personal_notes_system.dart	מימוש נוסף	נתיב משותף שהשתנה	58a569403a7f3b561c768fae35bed951aa3c9a84	100644	690
+lib/personal_notes/repository/personal_notes_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	ae3e08273d4517e0b319362e8213b89137068cd1	100644	4488
+lib/personal_notes/services/personal_note_draft_service.dart	שירותים וגישור	נתיב משותף שהשתנה	d2c4b207a90d94fa0ff28a2ee96f4c69c92ca034	100644	4798
+lib/personal_notes/services/personal_notes_import_export_service.dart	שירותים וגישור	נתיב משותף שהשתנה	2a86b90a0599e989600019dedbcf555ea0349902	100644	10101
+lib/personal_notes/services/personal_notes_service.dart	שירותים וגישור	נתיב משותף שהשתנה	7a4d2bb7aaa12b417d2a14c357d05411df796ae0	100644	10850
+lib/personal_notes/storage/personal_notes_database.dart	אחסון ונתונים	נתיב משותף שהשתנה	9ed6a801a9363356aba2baa9b7111e170b4151c6	100644	9636
+lib/personal_notes/utils/note_anchor_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	fb5b495214207496c35997323e561c502adcc595	100644	13929
+lib/personal_notes/utils/note_collection_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	3eacdebef8cdda86078282fabf6b9c3148eb8281	100644	413
+lib/personal_notes/utils/note_location_ref.dart	מימוש נוסף	נתיב משותף שהשתנה	0965f61d23797d7f6fe725d91ae9eb477a067149	100644	2273
+lib/personal_notes/utils/note_text_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	108698e3f96c65bda0e6524f52f27845f860dff3	100644	4962
+lib/personal_notes/view/personal_notes_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	5434497ea11149a68b2d776b7bc12c919ad504e0	100644	48246
+lib/personal_notes/widgets/inline_note_editor.dart	רכיבי ממשק	נתיב משותף שהשתנה	c7530e2ce9868c45b38dad84e5caffd37df584c6	100644	6955
+lib/personal_notes/widgets/note_tile.dart	רכיבי ממשק	נתיב משותף שהשתנה	cbc0ec98b0dccaa56140206e8a10cd0912466234	100644	8938
+lib/personal_notes/widgets/notes_search_header.dart	רכיבי ממשק	נתיב משותף שהשתנה	c31b706adde59a7c8adce98e85ac333bcbb46eb7	100644	5369
+lib/personal_notes/widgets/personal_note_content_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	c83f6e94807785abfafa6de5ce574aa07f83acd9	100644	9597
+lib/personal_notes/widgets/personal_note_editor.dart	רכיבי ממשק	נתיב משותף שהשתנה	995524e3c73724d34d5fe62e268f199fbc485e74	100644	19996
+lib/personal_notes/widgets/personal_note_editor_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	fb781419a784db2a0e6aaf010c40c8479d700766	100644	9763
+lib/personal_notes/widgets/personal_note_link_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	335ee6132b9fd49402920495a6e97abafd7263d6	100644	6815
+lib/personal_notes/widgets/personal_notes_export_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	3318880a44d1fbd75224af3de3019993ceaa1abe	100644	7646
+lib/personal_notes/widgets/personal_notes_sidebar.dart	רכיבי ממשק	נתיב משותף שהשתנה	683c88517f6b818a0725b820305b3010234a0112	100644	25048
+lib/plugins/adapters/plugin_calendar_adapter.dart	שירותים וגישור	נתיב משותף שהשתנה	ba08a67789944f69e0245e6a67a062fe7a08ea4d	100644	4789
+lib/plugins/bloc/plugin_system_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	8094ae7fd3301c9c08f8488a76e0eba9e5d4f5f1	100644	18451
+lib/plugins/bloc/plugin_system_event.dart	מצב ובקרים	נתיב משותף שהשתנה	2764d168482af242051e9b28b78d2ddd217cd202	100644	5736
+lib/plugins/bloc/plugin_system_state.dart	מצב ובקרים	נתיב משותף שהשתנה	e5a6e1a5d8500493b899801773ffaf1e97117c72	100644	3446
+lib/plugins/bridge/plugin_bridge_adapter.dart	שירותים וגישור	נתיב משותף שהשתנה	9da8af99b144785ec6e3f25a5666122e85c262bf	100644	81352
+lib/plugins/bridge/plugin_bridge_handler.dart	שירותים וגישור	נתיב משותף שהשתנה	db24c377a250386dd8e1db2c45fef43ed3252a52	100644	10780
+lib/plugins/database/plugin_database_bootstrap.dart	אחסון ונתונים	נתיב משותף שהשתנה	2f17c5464297cd54ee8e08cbd3ddd627293ceeea	100644	3718
+lib/plugins/database/plugin_database_registry.dart	אחסון ונתונים	נתיב משותף שהשתנה	7b5a521aaa62c4863b7d3d837668f846a8aaacae	100644	3184
+lib/plugins/database/plugin_database_service.dart	אחסון ונתונים	נתיב משותף שהשתנה	ffe95aa7a46c17aa26eb887c3cfe4928a0ad2df3	100644	21463
+lib/plugins/database/plugin_database_source.dart	אחסון ונתונים	נתיב משותף שהשתנה	5285cf42fe265d1732888923394b5758e56465c3	100644	2786
+lib/plugins/models/installed_plugin.dart	מודלים וחוזים	נתיב משותף שהשתנה	88581a727f3ec6615c7017162c0f614e798e19b4	100644	7970
+lib/plugins/models/plugin_context_menu_item.dart	מודלים וחוזים	נתיב משותף שהשתנה	e621c660f519ce2443c3bc7f5b7e5e5c733dc67d	100644	288
+lib/plugins/models/plugin_highlight.dart	מודלים וחוזים	נתיב משותף שהשתנה	3265704cbdd7abff8f21be98cd7574153446aa66	100644	651
+lib/plugins/models/plugin_manifest.dart	מודלים וחוזים	נתיב משותף שהשתנה	da9933026b8c0b66b8157921e0ee0e9a94d2c029	100644	5327
+lib/plugins/models/plugin_network_allowlist.dart	שירותים וגישור	נתיב משותף שהשתנה	1646c8b0a2db0e658b6982e38696575b40dfce78	100644	9388
+lib/plugins/models/plugin_permission_grant.dart	מודלים וחוזים	נתיב משותף שהשתנה	5b5e38be18ac4dee26023a20bc4a24718fd85d6d	100644	805
+lib/plugins/models/plugin_permission_labels.dart	מודלים וחוזים	נתיב משותף שהשתנה	0435abd74c1fe79308903a43034d9be1752a3bcc	100644	7988
+lib/plugins/models/plugin_published_record.dart	מודלים וחוזים	נתיב משותף שהשתנה	4a218f183572e4efe1eb0332652caf0cf9747a90	100644	1583
+lib/plugins/models/plugin_rpc_request.dart	מודלים וחוזים	זהה למקור	12c45a2e240a5a9682a7491b3773e3bea7193472	100644	702
+lib/plugins/models/plugin_rpc_response.dart	מודלים וחוזים	נתיב משותף שהשתנה	dc89fd9be1bc2d8258927aecac2c25e0ad517532	100644	919
+lib/plugins/models/plugin_runtime_status.dart	מודלים וחוזים	ללא התאמה במקור	5d01ca023e9b8135fbc1e6e73db6a45fbde71694	100644	96
+lib/plugins/models/plugin_store_install_request.dart	מצב ובקרים	נתיב משותף שהשתנה	13624d5ae54168b1630d3eb794a70213b721533d	100644	197
+lib/plugins/models/plugin_valid_permissions.dart	מודלים וחוזים	נתיב משותף שהשתנה	7f775bd9b785f4b0cb7174b8fdd5de67907ac798	100644	7387
+lib/plugins/repository/plugin_registry_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	64f63499c1d420082a172f8613c517ea5b7c7ba5	100644	6702
+lib/plugins/services/context_menu_registry.dart	שירותים וגישור	נתיב משותף שהשתנה	8498f27f7852f464c4c6bb38b7709f825cc619c0	100644	1687
+lib/plugins/services/plugin_crash_guard.dart	שירותים וגישור	נתיב משותף שהשתנה	729823be44abb6533e082527fdaee1777ce523ba	100644	9744
+lib/plugins/services/plugin_dev_loader_service.dart	שירותים וגישור	נתיב משותף שהשתנה	36a5ec43cd0f8737e62c7bcea550bec05f84ce34	100644	9863
+lib/plugins/services/plugin_dev_watch_service.dart	שירותים וגישור	נתיב משותף שהשתנה	f350312e38af2c570e2df139bc52a809c002a354	100644	3870
+lib/plugins/services/plugin_download_service.dart	שירותים וגישור	נתיב משותף שהשתנה	f97a04cee482b94cb8e5ee5e2fd3439219fa7411	100644	2121
+lib/plugins/services/plugin_extended_validator.dart	שירותים וגישור	נתיב משותף שהשתנה	058c0665b379364b6c26b798852e6ab3eb1c45c6	100644	25999
+lib/plugins/services/plugin_file_download_service.dart	שירותים וגישור	נתיב משותף שהשתנה	dee61ff4fc0d0ef4b542f652f36ee5fa34f005dd	100644	11012
+lib/plugins/services/plugin_file_server.dart	שירותים וגישור	נתיב משותף שהשתנה	8d0215495497112f524d2551f275b6d12817fe98	100644	8742
+lib/plugins/services/plugin_fs_service.dart	שירותים וגישור	נתיב משותף שהשתנה	bae769bc846630f52c0390eb8cc23b3f640aaa39	100644	5584
+lib/plugins/services/plugin_installer_service.dart	שירותים וגישור	נתיב משותף שהשתנה	89bb98b80e14334d4ceb7638418f6f6ef5231ba5	100644	9161
+lib/plugins/services/plugin_manifest_validator.dart	שירותים וגישור	נתיב משותף שהשתנה	9fcdc3ec4af99e7786cd8034235b9eeceea46d59	100644	4269
+lib/plugins/services/plugin_network_access_resolver.dart	שירותים וגישור	נתיב משותף שהשתנה	7092932e4735c4a2dfef0edb5368097aefb148b8	100644	5804
+lib/plugins/services/plugin_network_fetch_service.dart	שירותים וגישור	נתיב משותף שהשתנה	fc881ea3afc657377dc51c9508e0ab1dd1bf848b	100644	2832
+lib/plugins/services/plugin_packager.dart	שירותים וגישור	נתיב משותף שהשתנה	203347931b2e30ba1828115a37d455223160db80	100644	7991
+lib/plugins/services/plugin_packager_cli.dart	שירותים וגישור	נתיב משותף שהשתנה	d672980061200f45e2824f00583b52d0c1fb05de	100644	5023
+lib/plugins/services/plugin_path_safety.dart	שירותים וגישור	נתיב משותף שהשתנה	aa68d5a6a048aadee815e3f4eb8573a3ba2edc7e	100644	1648
+lib/plugins/services/plugin_protocol_registration_service.dart	מודלים וחוזים	נתיב משותף שהשתנה	f6411d6a684436566ece2b9da9cb194c029aa1f9	100644	10272
+lib/plugins/services/plugin_runtime_dispatcher.dart	שירותים וגישור	נתיב משותף שהשתנה	89bcced624a962844e381aac2ee9c923ab0e9760	100644	14833
+lib/plugins/services/plugin_shortcut_service.dart	שירותים וגישור	נתיב משותף שהשתנה	b1210ba412aa7677b0e5b90383d2ba0923594b0f	100644	8661
+lib/plugins/services/plugin_store_link_parser.dart	מצב ובקרים	נתיב משותף שהשתנה	aac08ef3250639851ac0327e04fa975efc6b8d27	100644	1463
+lib/plugins/services/reader_location_tracker.dart	שירותים וגישור	נתיב משותף שהשתנה	56adb097f4046109e7dcbfecd818f5e92ec3ad71	100644	5640
+lib/plugins/storage/plugin_system_database.dart	אחסון ונתונים	נתיב משותף שהשתנה	dc79bbaf405380c52b9ece3fdb4318dc731ae4da	100644	18246
+lib/plugins/utils/fluent_icon_resolver.dart	מימוש נוסף	נתיב משותף שהשתנה	cff5b88829b263ce7f9ad404555ad34cb57087eb	100644	538555
+lib/plugins/utils/plugin_version_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	0c7a887d1119b09701c2ba624d21d585ed0218bd	100644	1309
+lib/plugins/utils/reader_location_resolver.dart	מימוש נוסף	נתיב משותף שהשתנה	9ff3a55d7c54dedc93fed45e1b1b03e9af85f57e	100644	4816
+lib/plugins/view/plugin_background_host.dart	שירותים וגישור	נתיב משותף שהשתנה	a62d47421fc31336f7977bc278a395d8651d765f	100644	24669
+lib/plugins/view/plugin_crashed_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	0fb7c0bc79468a40eb1bc14581945c4fca2d3b50	100644	4474
+lib/plugins/view/plugin_dev_error_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	1414a91d6fa52ca6c9a617d87b77c421c6a76531	100644	3795
+lib/plugins/view/plugin_install_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	27442181fd3741f611e0b30665602ab24d0ea44e	100644	15318
+lib/plugins/view/plugin_settings_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	6be9a6d61af5c49482b2963a46e73db5f0453fa3	100644	10949
+lib/plugins/view/plugin_side_panel.dart	מסכים ותצוגה	ללא התאמה במקור	5a0c895d3734fb26cee0aa397b04d0c623ba1765	100644	16814
+lib/plugins/view/plugin_tab_page.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a398ba55f2cfe47815c0809dbb00273ab67c1758	100644	29017
+lib/plugins/view/plugin_webview2_missing_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	00c5a82648ee01f2d9499fe5406c713d7f2c61e1	100644	5048
+lib/plugins/view/webview_environment_holder.dart	מסכים ותצוגה	נתיב משותף שהשתנה	f69c4441e342a2ac0e93e241f48c9efaff7c5986	100644	6804
+lib/printing/commentary_print_builder.dart	מימוש נוסף	נתיב משותף שהשתנה	dd8ea7d30cf47375aa8c53f05dff1904b33e3106	100644	2120
+lib/printing/pdf_text_rasterizer.dart	מימוש נוסף	ללא התאמה במקור	f3b982089a96c56d05e6f6c37e5e61834e427a18	100644	1755
+lib/printing/print_content_models.dart	מודלים וחוזים	נתיב משותף שהשתנה	1829883b1f52a6d84b799dcec4574899096707d0	100644	1562
+lib/printing/printing_helpers.dart	מימוש נוסף	נתיב משותף שהשתנה	2514a4f6e65d97d28d208e05f88692253e8144c9	100644	3533
+lib/printing/serial_latest_runner.dart	מימוש נוסף	זהה למקור	f2a7fbc76fbf26c15a5151ae8e39dcad70f0b785	100644	1977
+lib/printing/view/printing_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	4eb1f6bc7e9ef4b1f35daf5c2da0380cb0acd6d7	100644	124696
+lib/printing/word_export_service.dart	שירותים וגישור	נתיב משותף שהשתנה	2e456578409e5062f2ae754b4d6770c4c6e55aee	100644	18547
+lib/search/bloc/search_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	3e18e688c1208b99484c4f69132bd803b7df831d	100644	24859
+lib/search/bloc/search_event.dart	מצב ובקרים	נתיב משותף שהשתנה	be304fc7f9bb6cccc9de3eb271c27f4ffb3bd58e	100644	3584
+lib/search/bloc/search_state.dart	מצב ובקרים	נתיב משותף שהשתנה	ee06a46cf361e5126b212401f7fc5bb00479d672	100644	3666
+lib/search/book_facet.dart	מימוש נוסף	נתיב משותף שהשתנה	89ba2ad893e7b61e22cef6e8becc9a066475c9c2	100644	8948
+lib/search/models/search_configuration.dart	מודלים וחוזים	נתיב משותף שהשתנה	aa66a39c8609ae33fd6e2deacac3799f5728a7dd	100644	6557
+lib/search/search_engine_gateway.dart	מימוש נוסף	נתיב משותף שהשתנה	94a0a28b37d652eb18ff07a57a7a1a5667b44573	100644	12688
+lib/search/search_query_builder.dart	מימוש נוסף	נתיב משותף שהשתנה	5fb6b339700c6c67e2b6882e74e35e755ec721dd	100644	6528
+lib/search/search_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	7c96624be263376e0f3ae3b550ee870ced15e60c	100644	5378
+lib/search/search_scope_preferences.dart	מימוש נוסף	נתיב משותף שהשתנה	fc0695f30e1eda903ca92cda9ad407cca293316e	100644	2807
+lib/search/utils/facet_helper.dart	מימוש נוסף	נתיב משותף שהשתנה	e6f52ec0896d5f9b34d1074b4338fe70815011ef	100644	3886
+lib/search/utils/find_match_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	bb0d7807d6eb44467add62601abd37ae51c5af93	100644	2486
+lib/search/utils/search_catalogue_order_helper.dart	מימוש נוסף	נתיב משותף שהשתנה	879b5d695ef098ab9f13bf2b909c8a2cbdf56ba4	100644	3142
+lib/search/utils/snippet_builder.dart	מימוש נוסף	נתיב משותף שהשתנה	722351d980e955b7a59de33db55be1e352e2ab9f	100644	8173
+lib/search/view/advanced_search_controls.dart	רכיבי ממשק	נתיב משותף שהשתנה	a5ed9f7f1ff099d0db695ae7c546c548bd48525d	100644	23050
+lib/search/view/category_tree_selector.dart	מסכים ותצוגה	ללא התאמה במקור	885dbc47570631692ec0fe8adda69da348e0eee4	100644	34715
+lib/search/view/enhanced_search_field.dart	מסכים ותצוגה	נתיב משותף שהשתנה	afc9e921c57b5d24947bf54e2c26c6a1b5976209	100644	21189
+lib/search/view/full_text_facet_filtering.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a35270d8c358a7223a59805fe90e4f1cd3ee6558	100644	20720
+lib/search/view/full_text_search_screen.dart	מסכים ותצוגה	ללא התאמה במקור	076a2aaba93b6800fc601e33dc4e2994b27bfecb	100644	543
+lib/search/view/full_text_settings_widgets.dart	רכיבי ממשק	נתיב משותף שהשתנה	8b9e03ae97867114510bc3cc2b564978fcb640a0	100644	19828
+lib/search/view/search_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	71b61892e33db764516993b942128b8520df922a	100644	43337
+lib/search/view/search_edit_panel.dart	מסכים ותצוגה	ללא התאמה במקור	c9765f4346139ef20c6d4c29a6164b4ddcebad83	100644	11830
+lib/search/view/search_options_dropdown.dart	מסכים ותצוגה	ללא התאמה במקור	263dcb8186c07de7f242c37176087bbf960c8f08	100644	6858
+lib/search/view/tantivy_full_text_search.dart	מסכים ותצוגה	נתיב משותף שהשתנה	ec66d53dc94cd602078f3aace9445b58cb7d4b3a	100644	35137
+lib/search/view/tantivy_search_results.dart	מסכים ותצוגה	נתיב משותף שהשתנה	26932bf9e2fec42a2292585e3102ba589a6bce14	100644	24629
+lib/services/ad_popup_service.dart	שירותים וגישור	נתיב משותף שהשתנה	78e4d25c25b05a687f8692b735522f90d4005b7a	100644	1771
+lib/services/book_details_service.dart	שירותים וגישור	נתיב משותף שהשתנה	f903aeaf509a8652257d9fb456715086b1c3e1be	100644	6232
+lib/services/commentary_service.dart	שירותים וגישור	נתיב משותף שהשתנה	72cab69d53defe12bb9b9b3ba57e91acf6e493e2	100644	15391
+lib/services/data_collection_service.dart	שירותים וגישור	נתיב משותף שהשתנה	76f23bcd4cc9d8243a72dffa8e482d8ec99dec57	100644	5623
+lib/services/direct_error_report_service.dart	שירותים וגישור	נתיב משותף שהשתנה	a7d0daab22b5ff5361a1022916b304bac0d82600	100644	21100
+lib/services/phone_report_service.dart	שירותים וגישור	ללא התאמה במקור	8f40e567cb29e72fbe43bd5f9373a58bfcabd9c1	100644	5108
+lib/settings/dialogs/books_list_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a984aac53638619c319559e7fdf9d0d438ea170b	100644	9184
+lib/settings/dialogs/color_picker_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	ab4a094b3d86b98a02c8da3d0bf0b08a60c1b1f2	100644	5474
+lib/settings/dialogs/reading_settings_dialog.dart	מסכים ותצוגה	ללא התאמה במקור	dfa477006f4e67dce6060d8a5dae7b87dcd36298	100644	1465
+lib/settings/dialogs/settings_dialogs_exports.dart	מסכים ותצוגה	נתיב משותף שהשתנה	453de517df8d8eccd89cd7f6b65c1d8d42b686d2	100644	149
+lib/settings/engine/settings_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	48b62b0d0aaef7f37794feffa7dd72d9b215eef0	100644	20456
+lib/settings/engine/settings_engine_exports.dart	מימוש נוסף	זהה למקור	7773bcdee87baf97a4a794fd65032869279b1dc4	100644	197
+lib/settings/engine/settings_event.dart	מימוש נוסף	נתיב משותף שהשתנה	e80302c4d5d90192ed3456b566c6dce3d6e59bb9	100644	9651
+lib/settings/engine/settings_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	15bf9ee79ffe1dc401241113216b04566b5b3757	100644	32178
+lib/settings/engine/settings_state.dart	מצב ובקרים	נתיב משותף שהשתנה	025e775c72c48ebaf4471c850363e28a438fedae	100644	11304
+lib/settings/engine/settings_wrapper.dart	מימוש נוסף	נתיב משותף שהשתנה	244bf7963aa396a737897f7ef4ed890a2376daa6	100644	708
+lib/settings/panels/calendar_settings_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	de47603ddba16b79961bd4a73ce72fe6088af2b2	100644	26499
+lib/settings/panels/gematria_settings_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	b55cef5b4e696c03a24d69fa479abfc901e3c9a4	100644	9781
+lib/settings/panels/library_settings_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	8a389263f87de943a15bf0ec9834b9646926cdef	100644	8148
+lib/settings/panels/reading_settings_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	8476086de82c7b6e490566ec0ccb076407d4f8f6	100644	2013
+lib/settings/panels/settings_panels_exports.dart	מסכים ותצוגה	נתיב משותף שהשתנה	7752a7e64cd9b8af8872d48fb2fb174b7d232073	100644	195
+lib/settings/panels/tools_management_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	c5e6c55009ffe5072179fb8ee29781598e22edcf	100644	36828
+lib/settings/search/settings_anchor.dart	מימוש נוסף	נתיב משותף שהשתנה	387a0f26cceeff63465d018c661f11243e7b72ba	100644	3623
+lib/settings/search/settings_search_field.dart	מימוש נוסף	נתיב משותף שהשתנה	388b74f6767bac3df5f35fa9480cf67c332a53e9	100644	3279
+lib/settings/search/settings_search_index.dart	מימוש נוסף	נתיב משותף שהשתנה	e8d1ebec22da449bd32c62fa06f2d687bb996c40	100644	1809
+lib/settings/search/settings_search_index.g.dart	תלויות ופלט	נתיב משותף שהשתנה	78f0a18f471dac438ae7964fe54c731d7c4bfc6a	100644	1496
+lib/settings/search/settings_search_models.dart	מודלים וחוזים	נתיב משותף שהשתנה	9a27f135cf645866cc825303a0e0d4e45d1db8e8	100644	3344
+lib/settings/search/settings_search_registry.dart	מימוש נוסף	נתיב משותף שהשתנה	c8305f9a45f397701fd20318c8542b8eb435324a	100644	4099
+lib/settings/search/settings_search_results_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	0f96ba1afb122f90b9d9faf820cc8be8660700c6	100644	10967
+lib/settings/services/backup_service.dart	שירותים וגישור	נתיב משותף שהשתנה	d3d6a9a05ea5140a780ec5e87ee47b7f95e34c1a	100644	29691
+lib/settings/services/custom_folders/bloc/custom_folders_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	8b16ae7f011dc58e0791d40d74cd731029a4d346	100644	10578
+lib/settings/services/custom_folders/bloc/custom_folders_event.dart	מצב ובקרים	נתיב משותף שהשתנה	252ab3d85b0ef1c910be08362283ab1c6ea17a7c	100644	1097
+lib/settings/services/custom_folders/bloc/custom_folders_state.dart	מצב ובקרים	נתיב משותף שהשתנה	0403aa5266b35f4ea3ed06ec77ba3b0b65040b34	100644	1658
+lib/settings/services/custom_folders/custom_folder.dart	שירותים וגישור	נתיב משותף שהשתנה	3c8ff814267a2a0fe7686f296911d894ca9b3946	100644	3184
+lib/settings/services/custom_folders/custom_folders_tile.dart	שירותים וגישור	ללא התאמה במקור	476ed01a0abb906271029d7a09e5b2905416cd2c	100644	20538
+lib/settings/services/nikud_display_service.dart	שירותים וגישור	נתיב משותף שהשתנה	83c04c389e83f9766b45a3a0d730e78b2cf7ef0d	100644	1690
+lib/settings/services/per_book_settings_service.dart	שירותים וגישור	נתיב משותף שהשתנה	ff8d32a6fcf096c5451637cb25e0997d601e607e	100644	19808
+lib/settings/services/safer_mode/password_verification_dialog.dart	מסכים ותצוגה	ללא התאמה במקור	2ab8fe9b3120891e856c98943073df2424a8525e	100644	13332
+lib/settings/services/safer_mode/protected_settings_wrapper.dart	שירותים וגישור	ללא התאמה במקור	14cd2749cda8967a2471f41acb8f5f1e49f3942c	100644	6673
+lib/settings/settings_exports.dart	מימוש נוסף	נתיב משותף שהשתנה	1a48538f29eb3ae9c5b6b2498fa58e6b2a9f6725	100644	300
+lib/settings/tabs/about_dev_tab.dart	מימוש נוסף	ללא התאמה במקור	c8daf4e85f6e82a0cdc6ff5665caaa4167726493	100644	34022
+lib/settings/tabs/design_settings_tab.dart	רכיבי ממשק	נתיב משותף שהשתנה	fa521edbb90532a18d4b521b6e9534bffa9dba07	100644	17172
+lib/settings/tabs/library_settings_tab.dart	מימוש נוסף	נתיב משותף שהשתנה	223f4a2ea44af92c2dad6042ddd49d722f2099a2	100644	21801
+lib/settings/tabs/settings_tabs_exports.dart	מימוש נוסף	נתיב משותף שהשתנה	dcb06c8fcae7ac4d246ea4ad615bf1abf0a3e0e2	100644	279
+lib/settings/tabs/shortcuts_settings_tab.dart	מימוש נוסף	נתיב משותף שהשתנה	87433851df85f54fad221f280085945b607c88e3	100644	40192
+lib/settings/tabs/system_settings_tab.dart	מימוש נוסף	נתיב משותף שהשתנה	8b55fcdbfde69845b667ca4d39c2ccc83575de17	100644	82226
+lib/settings/tabs/text_settings_tab.dart	מימוש נוסף	נתיב משותף שהשתנה	b6c1ebd97cb34c3d3bf358d5fc1702bad574c2c4	100644	36868
+lib/settings/tabs/tools_settings_tab.dart	מימוש נוסף	נתיב משותף שהשתנה	3d0f213e4a4a8507a83442dd5555bc03c1d904dc	100644	2187
+lib/settings/view/settings_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	3e3aa7ee4fd97cde983c0c55070ef706f0f2b66d	100644	25367
+lib/settings/widgets/dropdown_settings_tile.dart	רכיבי ממשק	ללא התאמה במקור	9606a717fcde3741334cc0c76f2ec7ffd8f828d5	100644	3410
+lib/settings/widgets/segmented_settings_tile.dart	רכיבי ממשק	ללא התאמה במקור	52746b6e90444546acc28fb3bc1ab772b6245d74	100644	5400
+lib/settings/widgets/settings_action_tile.dart	רכיבי ממשק	ללא התאמה במקור	d546ff26eaf2873973697fe4b9991d7d879bf79e	100644	3900
+lib/settings/widgets/settings_card.dart	רכיבי ממשק	נתיב משותף שהשתנה	f688a686cf350fafe61ca58f2af1b3a3daeebd0f	100644	2870
+lib/settings/widgets/settings_tile_helpers.dart	רכיבי ממשק	ללא התאמה במקור	009c9c6d9000b2b032edcfc6bfba3d1204a8a28c	100644	1541
+lib/settings/widgets/settings_widgets_exports.dart	רכיבי ממשק	נתיב משותף שהשתנה	2a719dd691defc705765fabb076def65293a5d6f	100644	178
+lib/settings/widgets/switch_settings_tile.dart	רכיבי ממשק	ללא התאמה במקור	3a642ef536050232a1bed77f8fa994dc67b683af	100644	5438
+lib/shortcuts/key_map.dart	מימוש נוסף	נתיב משותף שהשתנה	9b92be5cfb2fc00ef7a3d8b05310c62363c11e2a	100644	4798
+lib/shortcuts/keyboard_shortcuts.dart	מימוש נוסף	נתיב משותף שהשתנה	2971ce0dda090b1dfde8448e8a4ac410f9d3a73d	100644	15618
+lib/shortcuts/shortcut_helper.dart	מימוש נוסף	נתיב משותף שהשתנה	18b6d1a131b9b6829ef4dec18a359c746173fb15	100644	10851
+lib/shortcuts/shortcut_validator.dart	מימוש נוסף	נתיב משותף שהשתנה	dfc7163c14d8b1d516ae437649a43e2f74b62ef2	100644	14326
+lib/shortcuts/view/custom_shortcut_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	d4e1c3796889f9303dc0a019d0e3afb41bba2a5f	100644	7389
+lib/shortcuts/view/shortcut_dropdown_tile.dart	מסכים ותצוגה	נתיב משותף שהשתנה	4814ed40a957ce8b8e891e2e5fb4b3a71d9bb7c5	100644	7099
+lib/tabs/bloc/tabs_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	ab487abb9a8a26bda778647e37d1a580ebd671fb	100644	34537
+lib/tabs/bloc/tabs_event.dart	מצב ובקרים	נתיב משותף שהשתנה	26e4ecb6b56232e41a946bba40fd54ee12ba59a8	100644	3770
+lib/tabs/bloc/tabs_state.dart	מצב ובקרים	נתיב משותף שהשתנה	54f23f910ef2e673cd8f280b896873bd84abbca3	100644	2501
+lib/tabs/models/combined_tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	ebe01d1858d2780bb7e55932fa162d3bcedb481e	100644	2455
+lib/tabs/models/commentators_tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	0ed107886f6aef3ac08fe1947d60be3eaaf49a4f	100644	4528
+lib/tabs/models/pdf_commentators_tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	36c719cd6056f460fee9d3e1fe72f6fafb31d25f	100644	2155
+lib/tabs/models/pdf_tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	e87ecbaf73092b4f425fef49d19736844bebaa9a	100644	7676
+lib/tabs/models/searching_tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	6ba61b42aa1542d0502278ad61a692e3fb45e65f	100644	14191
+lib/tabs/models/tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	b23095ab0d7855d63e6ffdf31312d43e644fb1b7	100644	5772
+lib/tabs/models/text_tab.dart	מודלים וחוזים	נתיב משותף שהשתנה	1029c6c7ff729cb5b7d2be925f1f6f559f37336e	100644	11433
+lib/tabs/reading_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a4161a11ac1370cfc907d9a379047aa4e45f9421	100644	23620
+lib/tabs/tabs_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	7d43f8c2e885af1e08624901c4ee4e80c36c9017	100644	5396
+lib/tabs/utils/tab_swipe_direction.dart	מימוש נוסף	זהה למקור	0dfb06d06971e6be1314f35e71c07ebb2c04c5d4	100644	880
+lib/text_book/bloc/text_book_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	f8ed19e678d60a0fdd23327dcd7c7b9beeb66208	100644	85060
+lib/text_book/bloc/text_book_event.dart	מצב ובקרים	נתיב משותף שהשתנה	1bd11c3ac4f2d69291802c754bc7cb533b7260a3	100644	11326
+lib/text_book/bloc/text_book_state.dart	מצב ובקרים	נתיב משותף שהשתנה	dcbf360dbc899137698b54db58d485f8f72e4a3f	100644	18087
+lib/text_book/editing/helpers/editor_settings_helper.dart	מימוש נוסף	ללא התאמה במקור	e58af9dafcca81545821a24d6d7cba52e02b4984	100644	689
+lib/text_book/editing/models/editor_settings.dart	מודלים וחוזים	ללא התאמה במקור	183369ee97836aab3a635dead6cfa14c2300072a	100644	1078
+lib/text_book/editing/models/editor_state.dart	מצב ובקרים	ללא התאמה במקור	74461250902d806de8a9579fac7ba43777442081	100644	1821
+lib/text_book/editing/models/section_identifier.dart	רכיבי ממשק	ללא התאמה במקור	66f4e226c839a0f139906e9dc9fd68a401fe5266	100644	2778
+lib/text_book/editing/models/text_draft.dart	מודלים וחוזים	ללא התאמה במקור	4a015dfcdc727b2221bbe488ee2b36fe4346ad98	100644	1875
+lib/text_book/editing/models/text_override.dart	מודלים וחוזים	ללא התאמה במקור	15d11649b53d0f02e123a1268c9cb0c64196e15f	100644	4193
+lib/text_book/editing/repository/local_overrides_repository.dart	אחסון ונתונים	ללא התאמה במקור	bce540fc39060dd749dd3f2862b95e89a71626da	100644	14574
+lib/text_book/editing/repository/overrides_repository.dart	אחסון ונתונים	ללא התאמה במקור	dd823747f721f93754e1e117dc744f004c945319	100644	1550
+lib/text_book/editing/services/editor_cache_service.dart	אחסון ונתונים	ללא התאמה במקור	bbd6dfef7163e8eabdd7abaea89e695491a0b0fb	100644	3582
+lib/text_book/editing/services/markdown_processor.dart	שירותים וגישור	ללא התאמה במקור	899cb3016d1f0e0aefc9bfeaadd8e2f2fe2f17cd	100644	4818
+lib/text_book/editing/services/overrides_rebase_service.dart	שירותים וגישור	ללא התאמה במקור	6f94c8ccf812ae85fa7b74d096e042de17f08c26	100644	6635
+lib/text_book/editing/services/preview_renderer.dart	מסכים ותצוגה	ללא התאמה במקור	1e0142b5673a671a973e8cdd158dab1166b3fa55	100644	4176
+lib/text_book/editing/widgets/markdown_toolbar.dart	רכיבי ממשק	ללא התאמה במקור	86cf8e50a16951c3edbcf1c83478f2aa249174a3	100644	8242
+lib/text_book/editing/widgets/text_section_editor_dialog.dart	רכיבי ממשק	ללא התאמה במקור	828a181e26479f7f42f112d8a4de4168cf868752	100644	26765
+lib/text_book/models/commentator_group.dart	מודלים וחוזים	ללא התאמה במקור	28ffd81274685af4ac1f5d6ed1699ffd0272669c	100644	966
+lib/text_book/models/search_results.dart	מודלים וחוזים	נתיב משותף שהשתנה	7ec1569348d81105cd1cafa1c5019cb534c08da7	100644	248
+lib/text_book/models/text_book_searcher.dart	מודלים וחוזים	ללא התאמה במקור	fb4e71c1c129318b52ec0cf1bcf149c547541345	100644	3621
+lib/text_book/text_book_repository.dart	אחסון ונתונים	ללא התאמה במקור	98c1415ca3e3fe725167c29745c5b84d4b059e27	100644	10473
+lib/text_book/utils/commentator_group_builder.dart	מימוש נוסף	ללא התאמה במקור	633c5f792b7487941c87ce0bbe5df4b7b984ac4b	100644	2497
+lib/text_book/utils/he_categories_enricher.dart	מימוש נוסף	נתיב משותף שהשתנה	1ddf252e2d985367878e4d94fddf0f1c1e09c9bc	100644	4753
+lib/text_book/utils/inline_notes_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	bdf68727a6a86ac9033df28362165c616f9aa802	100644	3757
+lib/text_book/utils/link_processing.dart	מימוש נוסף	נתיב משותף שהשתנה	e2ca8b7fcadbf3dd044c728100a294a6eb9a95bd	100644	4260
+lib/text_book/utils/note_inline_render.dart	מימוש נוסף	נתיב משותף שהשתנה	71563730a030e47ae5e07ccb75dd32e41239eea8	100644	5200
+lib/text_book/utils/reading_segment_navigation.dart	ניווט ופעולות	נתיב משותף שהשתנה	5d10474d236befe468a198499d0b3f83484607c5	100644	3994
+lib/text_book/utils/reading_segments.dart	מימוש נוסף	נתיב משותף שהשתנה	3bf55182f2fcf0d24d9d37d9689b75e81e9f23cb	100644	15653
+lib/text_book/utils/search_query_sync.dart	שירותים וגישור	תוכן מקור בנתיב אחר	2d6678ee53f75eb5a54b0b394cbcc4d5045c9d88	100644	934
+lib/text_book/utils/section_search_utils.dart	רכיבי ממשק	נתיב משותף שהשתנה	103eca1d2990d2fdd3e139904ce0c271ee5b6814	100644	12844
+lib/text_book/utils/toc_unit_label.dart	מימוש נוסף	זהה למקור	d94465016165c17263b397231730ef1f17747c4a	100644	1009
+lib/text_book/utils/visible_index.dart	מימוש נוסף	ללא התאמה במקור	a728b33a2d14bca417de3ad4316e98ae054b10c9	100644	3028
+lib/text_book/view/alt_toc_sidebar_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	7031c97c88d18143ee54fbaa5eaf841bb02fb924	100644	27946
+lib/text_book/view/book_source_dialog.dart	מסכים ותצוגה	ללא התאמה במקור	5993d98e3904542bf80052d826a11411fda26374	100644	8228
+lib/text_book/view/combined_view/combined_book_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	9d7cc8df4d6b1e70e0467095cfd882163964c7b8	100644	90701
+lib/text_book/view/combined_view/commentary_content.dart	מסכים ותצוגה	ללא התאמה במקור	2cb0f37cd770021bda9d687714caf5510b13ee39	100644	9930
+lib/text_book/view/commentary_list_base.dart	מסכים ותצוגה	נתיב משותף שהשתנה	92e60f9c584827f1c0a1a9a014f8991e100e732b	100644	91283
+lib/text_book/view/commentators_list_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	2135df89c4a47e2bfb0d299ef8537f1ab9a3c6f4	100644	1215
+lib/text_book/view/commentators_tab_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	1a58599e80631b2e3e87c875482b8e41a5cfe4d7	100644	75073
+lib/text_book/view/error_report_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	4734cf7c8ee59b9e70f0b091fbfd66e9428b8b67	100644	47778
+lib/text_book/view/page_shape/links_notes_sidebar.dart	מסכים ותצוגה	ללא התאמה במקור	e3542238323b314c1bcf011aea7a03442d3b7890	100644	3411
+lib/text_book/view/page_shape/page_shape_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	5e290a9445325cea7068f5aa23040c8f63a58d11	100644	83913
+lib/text_book/view/page_shape/page_shape_settings_dialog.dart	מסכים ותצוגה	ללא התאמה במקור	be02c81bb5dc5ef912b690319e39e10889feb193	100644	47015
+lib/text_book/view/page_shape/simple_text_viewer.dart	מסכים ותצוגה	נתיב משותף שהשתנה	e8dc87288d780486d130c5b4e455c48fe7fae6d0	100644	96715
+lib/text_book/view/page_shape/utils/commentary_sync_helper.dart	שירותים וגישור	נתיב משותף שהשתנה	b4932a2fff625b48750c02efd46fc3a87d831629	100644	2799
+lib/text_book/view/page_shape/utils/default_commentators.dart	מסכים ותצוגה	ללא התאמה במקור	fae797f28e9fb4a6fd22d752c8a0dccdcb3c835d	100644	8073
+lib/text_book/view/page_shape/utils/page_shape_commentary_selection.dart	מסכים ותצוגה	נתיב משותף שהשתנה	f5bce32938d8b6f5b5f5ac4005bc94734902b354	100644	10216
+lib/text_book/view/page_shape/utils/page_shape_settings_manager.dart	מסכים ותצוגה	נתיב משותף שהשתנה	cef695682b116d5faef4ddd8bf0e30daa3264f30	100644	15722
+lib/text_book/view/selected_line_links_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	be5b76abf606fba619ea6c0145b6e02f8832c3b9	100644	23517
+lib/text_book/view/selection/enhanced_gesture_detector.dart	מסכים ותצוגה	נתיב משותף שהשתנה	73737ee223eede3a373691aa45aa50722c5b26c0	100644	4992
+lib/text_book/view/selection/selected_text_copy.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a7aa30161ccb125e8ee059e98d5d72aea7e53231	100644	2950
+lib/text_book/view/selection/selected_text_restore.dart	מצב ובקרים	ללא התאמה במקור	5ec79769ab966de352bd53be4f16362c1ae47be0	100644	2131
+lib/text_book/view/selection/selection_hit_test.dart	בדיקות	ללא התאמה במקור	0d980f4c84580cef48e31b529037d7bbe4cb2203	100644	9808
+lib/text_book/view/selection/selection_persistence.dart	אחסון ונתונים	זהה למקור	52da75461f81a3fe230477a1e0580bd8454403b1	100644	955
+lib/text_book/view/selection/selection_sync_controller.dart	מצב ובקרים	נתיב משותף שהשתנה	20761d5d336a6745374daa17e6f4a4eba6118f9c	100644	2038
+lib/text_book/view/selection/text_selection_manager.dart	מסכים ותצוגה	נתיב משותף שהשתנה	073be44da09e7cc7ac9318189aaf9654fc31817f	100644	1693
+lib/text_book/view/splited_view/splited_view_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	159137f5b0878cc2d056a113ceb78b3f9466fabc	100644	18369
+lib/text_book/view/strategies/combined_view_strategy.dart	מסכים ותצוגה	ללא התאמה במקור	730e1ee3683e15ac678feea0adfd7e36f8aabbe9	100644	982
+lib/text_book/view/strategies/page_shape_strategy.dart	מסכים ותצוגה	נתיב משותף שהשתנה	294e8bfa8b952258c60b3fa770232ed3d1a1b61e	100644	1173
+lib/text_book/view/strategies/split_view_strategy.dart	מסכים ותצוגה	נתיב משותף שהשתנה	eef2bb4ad29dc087f9d4ede383a5309c800a24c1	100644	961
+lib/text_book/view/strategies/strategies.dart	מסכים ותצוגה	נתיב משותף שהשתנה	bc4a687d66902014aae7bd14e5ededed2496dfcb	100644	571
+lib/text_book/view/strategies/text_book_view_strategy.dart	מסכים ותצוגה	נתיב משותף שהשתנה	976456fa7c0c1bfd1e48ff6ee145571feeed6105	100644	2720
+lib/text_book/view/tabbed_commentary_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	2672cd8cd38674e84b437b36392758a65c2f3d69	100644	11314
+lib/text_book/view/text_book_scaffold.dart	מסכים ותצוגה	נתיב משותף שהשתנה	ce1bb7fd0a3dc7590ce28ce8cf5dcb4b1b96dbe1	100644	3452
+lib/text_book/view/text_book_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	f611bd73f6b4aaaa0c160e57d5e2fca60ff0d501	100644	123311
+lib/text_book/view/text_book_search_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	3e632b78151f5a3d59c3fccba104622623f7f16e	100644	34125
+lib/text_book/view/toc_filter.dart	מסכים ותצוגה	נתיב משותף שהשתנה	d7989ff7d9bfaa54f75c8a8750df2ee03150ff5a	100644	4640
+lib/text_book/view/toc_navigator_internals.dart	ניווט ופעולות	נתיב משותף שהשתנה	032a93c66a8606ac7f2f94e2e2c9d800bead3bb6	100644	2157
+lib/text_book/view/toc_navigator_screen.dart	ניווט ופעולות	נתיב משותף שהשתנה	3f21751dbbcbf1c6290a81f4ed9ce05b12d3c0ae	100644	22975
+lib/text_book/view/widgets/continuous_reading_paragraph.dart	רכיבי ממשק	נתיב משותף שהשתנה	9bc9cb7ea96bdde3e8f2fcc88c64a014897788c3	100644	13064
+lib/text_book/widgets/text_book_state_builder.dart	מצב ובקרים	זהה למקור	1badd5121ddfd6ceeb5cd9ad02540bd3a0151f78	100644	959
+lib/theme/app_colors.dart	מימוש נוסף	נתיב משותף שהשתנה	8ce7db42a6109017b7ebbfea31689f3231480e04	100644	3727
+lib/theme/app_fonts.dart	מימוש נוסף	נתיב משותף שהשתנה	c1d5f6efeea5c909a807de7cab7552fe633adb8c	100644	19470
+lib/theme/app_input_tokens.dart	מימוש נוסף	נתיב משותף שהשתנה	58bfd645c06570423614dda32db221024a0d1a35	100644	2902
+lib/theme/app_seed_colors.dart	מימוש נוסף	נתיב משותף שהשתנה	e3279b4d279aea6f8a268f237ba128180bf2158c	100644	2330
+lib/theme/app_surfaces.dart	מימוש נוסף	נתיב משותף שהשתנה	2618deb214875203946a4523d59886d70c2f1364	100644	4097
+lib/theme/app_theme_data.dart	רכיבי ממשק	נתיב משותף שהשתנה	7d898023377b3c384d4cca8fc9b21a223ac55026	100644	18586
+lib/theme/app_tokens.dart	מימוש נוסף	נתיב משותף שהשתנה	f7263c91b124ffd15366c20598b2bc1bc0a99f23	100644	2620
+lib/theme/layout_tokens.dart	מסכים ותצוגה	נתיב משותף שהשתנה	83221c60cf1de298e37864846aa2b27b8b2978b2	100644	749
+lib/theme/theme_exports.dart	רכיבי ממשק	נתיב משותף שהשתנה	30b550eca755b21085fe1b3d382e719247945c3b	100644	358
+lib/tools/acronyms_dictionary/acronyms_dictionary_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	fddfbd54d414f50393e68dc3d6234acdbd8b0b57	100644	4954
+lib/tools/acronyms_dictionary/widgets/acronym_result_card.dart	בנייה וכלים	נתיב משותף שהשתנה	49240ae36b9ff8dca76c342f0cc9c5240cdeb0df	100644	3459
+lib/tools/aramaic_dictionary/aramaic_dictionary_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	b62e8b97ba2eb251a13683231416905b85ee42f5	100644	7102
+lib/tools/aramaic_dictionary/widgets/aramaic_result_card.dart	בנייה וכלים	נתיב משותף שהשתנה	9600a83155dd5409eec7dbe3fe0ac70f01c81ba0	100644	3956
+lib/tools/built_in_tools_catalog.dart	בנייה וכלים	נתיב משותף שהשתנה	a04943a9d8132b27238c10ca1e2a504a41d45218	100644	2335
+lib/tools/calendar/calendar_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	f244da7411be303587f6e528f382f7bdc320fb56	100644	29587
+lib/tools/calendar/dialogs/calendar_event_dialog.dart	בנייה וכלים	נתיב משותף שהשתנה	d77e65810b37943e21924c038473c091ce4c07b0	100644	12621
+lib/tools/calendar/dialogs/calendar_print_dialog.dart	בנייה וכלים	נתיב משותף שהשתנה	b7b1c7e9b3b3ca369bd79eb2dbe7eec680765b77	100644	3940
+lib/tools/calendar/dialogs/calendar_zman_alert_dialog.dart	בנייה וכלים	נתיב משותף שהשתנה	6995e005a33a4a09629dc4241841c4a8f0d88810	100644	3957
+lib/tools/calendar/dialogs/jump_to_date_dialog.dart	בנייה וכלים	נתיב משותף שהשתנה	d3389ca86114d8b8ee4ca5d5f7d7a1dffbc7d5eb	100644	3729
+lib/tools/calendar/dialogs/zmanim_settings_dialog.dart	בנייה וכלים	נתיב משותף שהשתנה	21ed99e1d58a32dea86c90bb408199941b86a8ed	100644	12921
+lib/tools/calendar/helpers/calendar_date_helpers.dart	בנייה וכלים	נתיב משותף שהשתנה	2fefdf425beb99f09f8714fdda468ca0e4f44253	100644	13228
+lib/tools/calendar/helpers/calendar_navigation_helpers.dart	בנייה וכלים	נתיב משותף שהשתנה	e0f174a9d9e7661c9bd63dc0f6aca2241ebdb9cd	100644	4983
+lib/tools/calendar/helpers/calendar_print_helpers.dart	בנייה וכלים	נתיב משותף שהשתנה	bff3b6296823113fb773f64ab46bfada65ce8ca4	100644	21974
+lib/tools/calendar/helpers/daf_yomi_navigation.dart	בנייה וכלים	נתיב משותף שהשתנה	8f1f7eb04a484e82a5dacfe473794e7c8d4f8f48	100644	6604
+lib/tools/calendar/helpers/molad_helpers.dart	בנייה וכלים	נתיב משותף שהשתנה	6b3305b0756942b9baf4745252876ca87529c2dd	100644	16895
+lib/tools/calendar/helpers/zmanim_helpers.dart	בנייה וכלים	נתיב משותף שהשתנה	b0e3bc7917c5acb53e43ced400fa98336c785221	100644	74122
+lib/tools/calendar/models/calendar_location.dart	בנייה וכלים	נתיב משותף שהשתנה	6093f3fb80227d40a867c3450a711d5005e40013	100644	17518
+lib/tools/calendar/models/zman_definition.dart	בנייה וכלים	נתיב משותף שהשתנה	f231a0a78225ab6f819616f2e214244607f966cf	100644	3773
+lib/tools/calendar/services/google_calendar_credentials.dart	בנייה וכלים	זהה למקור	ffb126c9147706eaffcd306e5a5ffdcf909d17ea	100644	173
+lib/tools/calendar/services/google_calendar_service.dart	בנייה וכלים	נתיב משותף שהשתנה	0969c356f3cb1e3d7029d3225f3b4bcf133e7448	100644	3448
+lib/tools/calendar/services/notification_service.dart	בנייה וכלים	נתיב משותף שהשתנה	0fc9772c445a7c8517659d7509f2420a55a0e64c	100644	15859
+lib/tools/calendar/utils/calendar_cubit.dart	בנייה וכלים	ללא התאמה במקור	22bd91a649d4d7d83f022cab1b4f1185f1ee8999	100644	97509
+lib/tools/calendar/widgets/calendar_day_cell.dart	בנייה וכלים	נתיב משותף שהשתנה	88257d7062ab07864d8c2cf963bd3f7c37153a59	100644	14795
+lib/tools/calendar/widgets/calendar_events_panel.dart	בנייה וכלים	נתיב משותף שהשתנה	7445967c1c98756bd34f8641d1e1f0d81d1c12f9	100644	15285
+lib/tools/calendar/widgets/calendar_main_panel.dart	בנייה וכלים	נתיב משותף שהשתנה	421b68c04343c57e5ccc555f491a6bacef66c1a6	100644	12729
+lib/tools/calendar/widgets/calendar_settings_panel.dart	בנייה וכלים	נתיב משותף שהשתנה	d58597e7f2af73fbf12178b4b94d3d29a5785efd	100644	590
+lib/tools/calendar/widgets/calendar_side_panel.dart	בנייה וכלים	נתיב משותף שהשתנה	2b892435d9a3404aad07c5694fc14be672b0c20e	100644	987
+lib/tools/calendar/widgets/calendar_times_panel.dart	בנייה וכלים	נתיב משותף שהשתנה	31be8ff8c715062416a1f96fe377b90489eaaa04	100644	44980
+lib/tools/calendar/widgets/calendar_top_bar.dart	בנייה וכלים	נתיב משותף שהשתנה	5ee2442a34a8486454e703444629fd2979eb0f61	100644	33891
+lib/tools/dictionary/dictionary_context_menu_entries.dart	בנייה וכלים	נתיב משותף שהשתנה	c688eb687ec2b290cf2f305206efe09163a601cc	100644	6317
+lib/tools/dictionary/repository/dictionary_lookup_repository.dart	בנייה וכלים	נתיב משותף שהשתנה	f18e66e4837c46f8e466d8fdf2c63109e822ba82	100644	13743
+lib/tools/dictionary/widgets/aramaic_dictionary_entry_view.dart	בנייה וכלים	נתיב משותף שהשתנה	dbeb90f461c69d12045024a525f90bcdaed3da0f	100644	4015
+lib/tools/gematria/gematria_search.dart	בנייה וכלים	נתיב משותף שהשתנה	bdf16fe79e6831a7c90c2acc022382a7bd37cd7b	100644	21614
+lib/tools/gematria/gematria_search_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	6bc6a5af9d28b013542ebd0f995cecece7b2f452	100644	14785
+lib/tools/gematria/models/gematria_search_result.dart	בנייה וכלים	זהה למקור	06ef902d32297fde0fe04f747d2c2efbf9a4cd18	100644	346
+lib/tools/gematria/widgets/gematria_result_card.dart	בנייה וכלים	נתיב משותף שהשתנה	20e9ca1cc9e538b333e2a1ea368b89858b8422c5	100644	7918
+lib/tools/measurement_converter/measurement_converter_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	7bfbd6fc6b68e1a97006f8090a56730ec0cc528b	100644	51211
+lib/tools/measurement_converter/measurement_data.dart	בנייה וכלים	נתיב משותף שהשתנה	58b95b05a1399617369d5084c2377624f3085c8b	100644	17423
+lib/tools/shamor_zachor/config/built_in_books_config.dart	בנייה וכלים	ללא התאמה במקור	9647d3ec3b58381045f4bd300c0b27e3ea55cba6	100644	37170
+lib/tools/shamor_zachor/models/book_model.dart	בנייה וכלים	נתיב משותף שהשתנה	86a55cde168b387e61ddbd24128237aea066ca97	100644	16043
+lib/tools/shamor_zachor/models/error_model.dart	בנייה וכלים	נתיב משותף שהשתנה	ff3bd596074a31ca09172895a5bacab4586370c3	100644	5703
+lib/tools/shamor_zachor/models/progress_model.dart	בנייה וכלים	נתיב משותף שהשתנה	2e62abc9d67ba7277fc823ad304aceb3fd862a80	100644	10049
+lib/tools/shamor_zachor/providers/shamor_zachor_data_provider.dart	בנייה וכלים	נתיב משותף שהשתנה	efe7239899a56efcd5be81e22cf6a93f685c2364	100644	26579
+lib/tools/shamor_zachor/providers/shamor_zachor_progress_provider.dart	בנייה וכלים	נתיב משותף שהשתנה	e0f80122b1d7c0f43852d4def92aa619d99be349	100644	21531
+lib/tools/shamor_zachor/screens/book_detail_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	9f7d7c51917ad87e699635c15f1cf159e5bc98c6	100644	32393
+lib/tools/shamor_zachor/screens/shamor_zachor_main_screen.dart	בנייה וכלים	נתיב משותף שהשתנה	dae7fa97459f942e3870d6f359966934429897a7	100644	26179
+lib/tools/shamor_zachor/services/data_loader_service.dart	בנייה וכלים	ללא התאמה במקור	97feba8f60d51244c6f555f526fea086b3826b67	100644	1121
+lib/tools/shamor_zachor/services/progress_service.dart	בנייה וכלים	נתיב משותף שהשתנה	48263790b6aa5bef73ca143ef0ba9320422920ca	100644	11949
+lib/tools/shamor_zachor/services/shamor_zachor_bootstrap_worker.dart	בנייה וכלים	נתיב משותף שהשתנה	7b74cbfcf59b06cd235f4b195794bcf4b82f0834	100644	9273
+lib/tools/shamor_zachor/shamor_zachor.dart	בנייה וכלים	נתיב משותף שהשתנה	3d4952f2183fb85d55d70ea72e25655d9a6c797f	100644	223
+lib/tools/shamor_zachor/shamor_zachor_config.dart	בנייה וכלים	ללא התאמה במקור	2d3d79a9cf1f786952aa6710422a814373ad3e2e	100644	662
+lib/tools/shamor_zachor/shamor_zachor_widget.dart	בנייה וכלים	נתיב משותף שהשתנה	6221006914b7d957e75f5837c0b35d09388efb4f	100644	5682
+lib/tools/shamor_zachor/utils/json_utils.dart	בנייה וכלים	נתיב משותף שהשתנה	69ac3a6f6a114f9357b7bebb9a0c6b51f2998104	100644	1062
+lib/tools/shamor_zachor/widgets/add_books_to_tracking_dialog.dart	בנייה וכלים	נתיב משותף שהשתנה	80296ede1f8fa73e416ce7448c0e6ec186ba4d44	100644	11799
+lib/tools/shamor_zachor/widgets/book_card_widget.dart	בנייה וכלים	נתיב משותף שהשתנה	273c47fbb92a61e5ead5dca13999a1dbc8c93bb1	100644	17202
+lib/tools/shamor_zachor/widgets/category_books_grid.dart	בנייה וכלים	נתיב משותף שהשתנה	cfae4f95017c85a864df9543d481813ab3505fcb	100644	16171
+lib/tools/shamor_zachor/widgets/completion_animation_overlay.dart	בנייה וכלים	נתיב משותף שהשתנה	4af5b1853db7d2304913b916a58f3bac534abc14	100644	3936
+lib/tools/shamor_zachor/widgets/error_boundary.dart	בנייה וכלים	נתיב משותף שהשתנה	9f343b4dff6588056c4db1da56b1e75e4e8773ad	100644	8902
+lib/tools/shamor_zachor/widgets/hebrew_utils.dart	בנייה וכלים	נתיב משותף שהשתנה	0eb9385a70978ca58afcf67368536e7ebd15c7cc	100644	4599
+lib/tools/shamor_zachor/widgets/shamor_zachor_sidebar.dart	בנייה וכלים	נתיב משותף שהשתנה	9a32e1f8ef6e34ca89a2e91c7204c6eae24b764d	100644	5416
+lib/tools/tools_screen.dart	בנייה וכלים	ללא התאמה במקור	2ecc13d9ac15dbb077d7472818ff4ebdda808e45	100644	49266
+lib/tour/bloc/tour_cubit.dart	מצב ובקרים	נתיב משותף שהשתנה	a02bb0c192231f6e9f4815de6d53a52f33dbfceb	100644	9358
+lib/tour/bloc/tour_state.dart	מצב ובקרים	נתיב משותף שהשתנה	882638720101adae852d1422ceea40ae6fac1f5e	100644	2749
+lib/tour/models/live_tip.dart	מודלים וחוזים	נתיב משותף שהשתנה	9d508e930e3acc7b29398206ef31dad6bd429654	100644	3070
+lib/tour/models/tour_step.dart	מודלים וחוזים	נתיב משותף שהשתנה	a58368e78b0d585dbdcd62f6d9879a701d335f12	100644	1195
+lib/tour/models/tour_steps.dart	מודלים וחוזים	נתיב משותף שהשתנה	a1cd36fd874db4fe9338a2131afa7be3dcb907a9	100644	15077
+lib/tour/tour_target_keys.dart	מימוש נוסף	נתיב משותף שהשתנה	63637b75bf7e3f0e49066885512e0ab7daf6bd60	100644	2345
+lib/tour/view/tour_overlay_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a7a6836ed0cae4c26f3d179658d845ab830030e4	100644	20131
+lib/tour/widgets/live_tip_card.dart	רכיבי ממשק	נתיב משותף שהשתנה	b00703a9353b668c746d3efc1c1c00aab46d3d67	100644	2259
+lib/tour/widgets/spotlight_overlay.dart	רכיבי ממשק	נתיב משותף שהשתנה	d6f702b75945733efed8a060f0c2241c9385dc74	100644	2248
+lib/tour/widgets/tour_progress_dots.dart	רכיבי ממשק	נתיב משותף שהשתנה	a8f5dee45725f1bd91308e9eba676a5668b44d0a	100644	1222
+lib/tour/widgets/tour_tooltip_card.dart	רכיבי ממשק	נתיב משותף שהשתנה	a02e6c10721fd042f7c407e5e28a7ebf25d31d28	100644	6944
+lib/update/hebrew_update_widgets.dart	רכיבי ממשק	נתיב משותף שהשתנה	b41b13b385e377a329dbc0459395d2fbea6fa1ed	100644	10759
+lib/update/linux_installer.dart	מימוש נוסף	נתיב משותף שהשתנה	02dc3d34e5ad16f8cc35b17a9bccd6cffbdb1082	100644	4415
+lib/update/macos_installer.dart	מימוש נוסף	נתיב משותף שהשתנה	18f9729c0b9644dbb85fa864418d7485eeb82f80	100644	4718
+lib/update/my_update_widget.dart	רכיבי ממשק	נתיב משותף שהשתנה	bddd0c110660e1e5c97721f6e7435fb0f4365fab	100644	34299
+lib/update/shell_quote.dart	מימוש נוסף	זהה למקור	efe05abad41cddea2fd48d0a6ba75887014a01c5	100644	301
+lib/update/windows_installer.dart	מימוש נוסף	נתיב משותף שהשתנה	c2dbfd87da9f3164682f0ef72b3bd9458e791e3b	100644	3527
+lib/utils/book_link_builder.dart	מימוש נוסף	נתיב משותף שהשתנה	856f60352d1111eb7c3d4c8d25eebcbf146fdf18	100644	2905
+lib/utils/download_eta_estimator.dart	מימוש נוסף	נתיב משותף שהשתנה	7223acd20f204286bae1ff6b12f1e4eeda93d288	100644	5757
+lib/utils/file/docx_cache.dart	אחסון ונתונים	נתיב משותף שהשתנה	935eeea860713ed292000f866c8aebc70e6c8d91	100644	6788
+lib/utils/file/docx_to_otzaria.dart	מימוש נוסף	נתיב משותף שהשתנה	95c99a9f8ea413c145ade09b86489018c1cbc681	100644	38793
+lib/utils/file/file_hidden_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	4dbedc3556355d331f37d8494f82561d79bef225	100644	1458
+lib/utils/file/font_file_reader.dart	מימוש נוסף	נתיב משותף שהשתנה	b3d20f6dda6a63a10ef0a372a546051cc2f23240	100644	359
+lib/utils/file/font_file_reader_io.dart	מימוש נוסף	זהה למקור	c7441f5479196075f336c9b5ae25ed4feb905250	100644	212
+lib/utils/file/font_file_reader_stub.dart	מימוש נוסף	זהה למקור	0ca2c3849fa098a6cd8223bc67a29482f06f1d28	100644	155
+lib/utils/file/hive_utils.dart	מימוש נוסף	זהה למקור	2c3a92936c318eb0759d1a9dcf4789cae789473b	100644	818
+lib/utils/file/page_converter.dart	מסכים ותצוגה	נתיב משותף שהשתנה	b9b243c3dbcc01af2558bd84e01c0860ab0c26f8	100644	5042
+lib/utils/file/page_map_builder.dart	מסכים ותצוגה	נתיב משותף שהשתנה	25898241a09a90d202ff72de5ff1674aa59d58f3	100644	4389
+lib/utils/file/toc_parser.dart	מימוש נוסף	נתיב משותף שהשתנה	01a5fe2c980670c76d29eddec1ce087ffe54be6d	100644	5079
+lib/utils/file/zip_extractor_service.dart	שירותים וגישור	נתיב משותף שהשתנה	a8a47aa17acbf400fc4557486cb3088c8cd7664b	100644	9751
+lib/utils/link_helpers.dart	מימוש נוסף	נתיב משותף שהשתנה	17279270dbdf045c8ccb7da6db823593a916cbb8	100644	613
+lib/utils/navigation/book_open_coordinator.dart	ניווט ופעולות	נתיב משותף שהשתנה	92efce1399c8730af5cf7b02526f336969de78a0	100644	5363
+lib/utils/navigation/external_action_dispatcher.dart	ניווט ופעולות	נתיב משותף שהשתנה	51fc369a40257014480f9698acd7c4660930382b	100644	1374
+lib/utils/navigation/open_book.dart	ניווט ופעולות	נתיב משותף שהשתנה	8312ffaeea6096fa71f84664b4c1410bd43eb1a2	100644	1303
+lib/utils/navigation/otzar_utils.dart	ניווט ופעולות	נתיב משותף שהשתנה	cb12ea96c5b6c74d5ef99c75f87eda2b9c8be278	100644	4191
+lib/utils/text/copy_utils.dart	מימוש נוסף	נתיב משותף שהשתנה	48f78e2f90e39582ce6180a14196eeb3188be37e	100644	11032
+lib/utils/text/extraction.dart	מימוש נוסף	ללא התאמה במקור	0e6a9d9fbcbf040c5aaa864ae89e28a0c5d06ddb	100644	338
+lib/utils/text/global_search_helper.dart	מימוש נוסף	נתיב משותף שהשתנה	3dcc0c43fd108a6e00e954e1e672229bda947941	100644	1794
+lib/utils/text/html_link_handler.dart	שירותים וגישור	נתיב משותף שהשתנה	54831394e00039f56f2b513384d75e2698a915d0	100644	14106
+lib/utils/text/ref_helper.dart	מימוש נוסף	נתיב משותף שהשתנה	81146579c17acbffed7a210f3f9820082dc1b332	100644	7312
+lib/utils/text/text_manipulation.dart	מימוש נוסף	נתיב משותף שהשתנה	301f78d3a070d92ba58c27738c977c24b55c1b7e	100644	47164
+lib/utils/text/text_with_inline_links.dart	מימוש נוסף	ללא התאמה במקור	73d4d6d1b37dc3374f4ae90835bf2fb4f5a98238	100644	2299
+lib/utils/text/word_at_position.dart	מימוש נוסף	נתיב משותף שהשתנה	67224ed469d0e89860853e5e440607dc09d19a9b	100644	1416
+lib/utils/ui/commentary_pane_policy.dart	מסכים ותצוגה	נתיב משותף שהשתנה	0783df120f552e5411903ec3d0bcb5b7a32e3051	100644	1361
+lib/utils/ui/context_menu_utils.dart	מסכים ותצוגה	נתיב משותף שהשתנה	240f7ac0f4b76df2e939e3d6ec8a290cb20ae9df	100644	7905
+lib/utils/ui/fullscreen_helper.dart	מסכים ותצוגה	נתיב משותף שהשתנה	c933619e4c9f421bcc51a07257e6555d14b219ae	100644	2135
+lib/utils/ui/reading_left_pane_policy.dart	מסכים ותצוגה	נתיב משותף שהשתנה	8ec16a03d18cdf00c3ed66dec54389707d71005d	100644	1662
+lib/widgets/controls/action_buttons.dart	רכיבי ממשק	נתיב משותף שהשתנה	0d16523c7ee0f3d439346f2a0cd05c1eab23edf4	100644	13155
+lib/widgets/controls/segmented_control.dart	רכיבי ממשק	נתיב משותף שהשתנה	824a73f945a6212456ab00c5ebea3e95dc916d70	100644	3663
+lib/widgets/dialogs/ad_popup_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	9eaf1c382c8af0bc66ae73a21b6fc834903b61ec	100644	30726
+lib/widgets/dialogs/app_dialogs.dart	מסכים ותצוגה	נתיב משותף שהשתנה	f95e245244bae67c745cd3a4881dd980f891da2b	100644	12084
+lib/widgets/dialogs/confirmation_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	cf977386e1e460ad636d68f6ab45daac27eb7971	100644	3699
+lib/widgets/dialogs/dialogs_exports.dart	מסכים ותצוגה	נתיב משותף שהשתנה	10d0fa1d20224fd43e676230d161f53b092dc93d	100644	2248
+lib/widgets/dialogs/error_report_sender_email_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	d8eb9a32d92b82929ac161da6b1008a76ca3f06a	100644	11156
+lib/widgets/dialogs/input_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	3166efc04208cb4b456567882eb9de321f6431e8	100644	5259
+lib/widgets/dialogs/password_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	57b0b3ba08b06b73f74e8d2686c942d10716c517	100644	535
+lib/widgets/dialogs/reusable_items_dialog.dart	מסכים ותצוגה	ללא התאמה במקור	7e868590a72da110964fdb20737e814475d3709a	100644	1922
+lib/widgets/dialogs/selection_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	4d5f2b2649df36598ab458a51cfc591f5861da30	100644	4956
+lib/widgets/dialogs/zip_extraction_progress_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	6205a90ed8f9d4b6e5d3a1b2b197cee8157d2ee9	100644	6054
+lib/widgets/feedback/app_future_builder.dart	רכיבי ממשק	נתיב משותף שהשתנה	f6491db76db945e0f20ba39ae3f5095398c4e3be	100644	1291
+lib/widgets/feedback/indexing_status_overlay.dart	רכיבי ממשק	ללא התאמה במקור	b331daecfc3a1bc8a609872f615b4b35b017359a	100644	8703
+lib/widgets/feedback/indexing_warning.dart	רכיבי ממשק	נתיב משותף שהשתנה	4250a2a35b3695f57f1153850f17b00dabcaa8a7	100644	5592
+lib/widgets/feedback/loading_indicator.dart	רכיבי ממשק	נתיב משותף שהשתנה	8320f21ba2dd8f60c4f4c456dceb234f6465d205	100644	668
+lib/widgets/feedback/scrollable_positioned_list_scrollbar.dart	רכיבי ממשק	נתיב משותף שהשתנה	8b7925dfe8e89eaabc3b80c905d5e324c240c49d	100644	20605
+lib/widgets/feedback/scrollbar_target_label.dart	רכיבי ממשק	נתיב משותף שהשתנה	8721eb1e63cc2f15c3e5117d7d0fb8e22558abb1	100644	4609
+lib/widgets/feedback/tool_empty_state.dart	מצב ובקרים	ללא התאמה במקור	95259373c63f1f1ed07dc895552f2bb5f1990954	100644	1529
+lib/widgets/layout/adaptive_side_pane.dart	רכיבי ממשק	נתיב משותף שהשתנה	1d746eee1bfea81ef01a86183a8a23a053c4efac	100644	19552
+lib/widgets/layout/app_card.dart	רכיבי ממשק	נתיב משותף שהשתנה	923f00d0ba0428ed7b47dd7fe8d3bc18b7d72d23	100644	4118
+lib/widgets/layout/commentators_filter_screen.dart	מסכים ותצוגה	נתיב משותף שהשתנה	fcf780da3d9c4568a9d30e691647ef1ed270ee1a	100644	677
+lib/widgets/layout/context_overlay_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	5e1c43b1a96118c34a0c2c1bfdf60861125a6f33	100644	9070
+lib/widgets/layout/dual_adaptive_reader_pane.dart	רכיבי ממשק	ללא התאמה במקור	7a5c9f5ff9d1fd1bc00863fb1ee37dfa21e76a92	100644	9710
+lib/widgets/layout/floating_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	4c106facf68f137dc869a225072d3c96df732f6f	100644	4150
+lib/widgets/layout/reader_side_panel_shell.dart	מסכים ותצוגה	ללא התאמה במקור	aabe34edca59156a073ddf319161bee486d1fa7f	100644	1625
+lib/widgets/layout/resizable_drag_handle.dart	רכיבי ממשק	נתיב משותף שהשתנה	6b3f8f999077e5a336cd445da3afb78b64d94b99	100644	7440
+lib/widgets/layout/resizable_facet_filtering.dart	רכיבי ממשק	ללא התאמה במקור	8ae689755c51f3090a2018683ad99262c24e00e1	100644	2699
+lib/widgets/layout/tool_result_card_shell.dart	רכיבי ממשק	נתיב משותף שהשתנה	10cf716684c3d1dd5f6b72558f435266fc6aed43	100644	1667
+lib/widgets/lists/commentators_selection_panel.dart	מסכים ותצוגה	נתיב משותף שהשתנה	a9b34b2348265bfe427869d97dcc051ebbc7ffa2	100644	16432
+lib/widgets/lists/filter_chips_widget.dart	רכיבי ממשק	נתיב משותף שהשתנה	864d0062e8bf70c3a808fe698bdf242341cd4c9b	100644	5925
+lib/widgets/lists/items_list_view.dart	מסכים ותצוגה	נתיב משותף שהשתנה	ae6044f57539f6a18764ded82414f7a6d47fffba	100644	13716
+lib/widgets/lists/navigation_tree_tile.dart	ניווט ופעולות	ללא התאמה במקור	dcc413bb5a621f1c0156b511ee491c643de138e9	100644	6897
+lib/widgets/misc/app_context_menu.dart	רכיבי ממשק	נתיב משותף שהשתנה	e0be2cda6e1882d5b33652513abce31e8603b5f0	100644	49146
+lib/widgets/misc/app_dropdown_field.dart	רכיבי ממשק	נתיב משותף שהשתנה	94def87d546b898f9afa559187f472b04cc119c6	100644	14223
+lib/widgets/misc/app_menu_exports.dart	רכיבי ממשק	נתיב משותף שהשתנה	96f333f1dcef58eb57ffbc4afc617c646fe55444	100644	96
+lib/widgets/misc/app_popup_menu.dart	רכיבי ממשק	נתיב משותף שהשתנה	37d752258c3a6359e316b0abeb5702e9418a139c	100644	48053
+lib/widgets/misc/commentators_filter_button.dart	רכיבי ממשק	נתיב משותף שהשתנה	83a4e58424486aa22572b8a434e060debf55d043	100644	1103
+lib/widgets/misc/direct_link_menu_entries.dart	רכיבי ממשק	נתיב משותף שהשתנה	d5436ab7d2292835830043ff94415a13387c5ed0	100644	1108
+lib/widgets/misc/keyboard_dialog_navigation.dart	ניווט ופעולות	נתיב משותף שהשתנה	6715da56fb0a70e409310a5acd8aecbe7de7da7e	100644	5127
+lib/widgets/misc/link_context_menu_entry.dart	רכיבי ממשק	נתיב משותף שהשתנה	a9d35f5dea04cba67ae0966fb0798aa0ea5409ae	100644	5754
+lib/widgets/misc/phone_report_tab.dart	רכיבי ממשק	ללא התאמה במקור	a3f65e01a3ed8c7e76b9c3cc18fd013c06fc13d4	100644	11523
+lib/widgets/misc/progressive_scrolling.dart	רכיבי ממשק	נתיב משותף שהשתנה	3835181f7ce603cf1024836ea7f72b7f75588eb2	100644	4726
+lib/widgets/misc/reporting_numbers_widget.dart	רכיבי ממשק	ללא התאמה במקור	8f1d46a5010e550d9e42e622524e1e4e0b1d5955	100644	8525
+lib/widgets/misc/restart_widget.dart	רכיבי ממשק	נתיב משותף שהשתנה	b69c112927b54e9518a6d2b92cc3bded12526176	100644	974
+lib/widgets/misc/rtl_icon.dart	רכיבי ממשק	נתיב משותף שהשתנה	766b7e56c674d376cfe306a61f62cdbbdc1ac95b	100644	3895
+lib/widgets/misc/thin_divider.dart	רכיבי ממשק	ללא התאמה במקור	3a302ec4c5bc6ff9b081755492010bce6dc2636f	100644	574
+lib/widgets/misc/tool_ui_helpers.dart	מסכים ותצוגה	נתיב משותף שהשתנה	fe213c27fe9fbceb59436783c425d335b4e8f60e	100644	1082
+lib/widgets/misc/window_controls.dart	רכיבי ממשק	ללא התאמה במקור	4f3ab9e32a0d89a8a748d9451b49c032a2b13a74	100644	3352
+lib/widgets/navigation/app_top_bar.dart	ניווט ופעולות	נתיב משותף שהשתנה	cdf99b417075ca800cada32c23afd5304486265f	100644	11949
+lib/widgets/navigation/book_view_actions.dart	מסכים ותצוגה	נתיב משותף שהשתנה	83a726a52c0348e754f1e2b8f2ebc7297f9e2d6c	100644	1996
+lib/widgets/navigation/commentators_filter_header.dart	ניווט ופעולות	נתיב משותף שהשתנה	0979d413c6847af7ad0533a776ea3e52cda922cd	100644	1449
+lib/widgets/navigation/keyboard_navigator.dart	ניווט ופעולות	נתיב משותף שהשתנה	0468f1f1dcef8c3a6a1356b81031f5045fecc108	100644	2632
+lib/widgets/navigation/nav_rail_item.dart	ניווט ופעולות	נתיב משותף שהשתנה	daf7dd67c24de7963dd07932720728d261536d92	100644	6550
+lib/widgets/navigation/panel_tab_header.dart	מסכים ותצוגה	נתיב משותף שהשתנה	89ca86b4b8100ef357b8f064dc8e0b4cd89f362b	100644	8005
+lib/widgets/navigation/reader_nav_center.dart	ניווט ופעולות	נתיב משותף שהשתנה	667a0128fdf233bcd08da509da1bc23178207e30	100644	4057
+lib/widgets/navigation/responsive_action_bar.dart	ניווט ופעולות	נתיב משותף שהשתנה	be055d0892a0c457aa9ede50410bd66b28dc8838	100644	14465
+lib/widgets/navigation/scrollable_tab_bar.dart	ניווט ופעולות	ללא התאמה במקור	3f451b471eb7ae27ccbab8e22fe51160f808aa3a	100644	7980
+lib/widgets/navigation/search_pane_base.dart	ניווט ופעולות	נתיב משותף שהשתנה	c145b45458f9a91025088b17fbe8539d779f92ae	100644	6036
+lib/widgets/navigation/sidebar_nav_item.dart	ניווט ופעולות	נתיב משותף שהשתנה	90512c15a767fbf4d59c6c117b1857584f2574e4	100644	8927
+lib/widgets/smart_text/render_settings.dart	רכיבי ממשק	נתיב משותף שהשתנה	32876da493ec7bd74561eaecf3bea520906c7445	100644	8639
+lib/widgets/smart_text/smart_text.dart	רכיבי ממשק	זהה למקור	4f764dc90c8398d2c900e2b854632b87f85aacb9	100644	447
+lib/widgets/smart_text/smart_text_widget.dart	רכיבי ממשק	נתיב משותף שהשתנה	94b7bbe59eb0e3991bdc154d67e012398705c1f1	100644	4374
+lib/widgets/smart_text/text_renderer_service.dart	שירותים וגישור	נתיב משותף שהשתנה	245b1f2858eb91c0739dab6458b8287fde1aceca	100644	9647
+lib/widgets/text/otzaria_search_field.dart	רכיבי ממשק	נתיב משותף שהשתנה	75f70ce932e791b91713253c765272ec054c442b	100644	15664
+lib/widgets/text/rtl_selection_shortcuts.dart	רכיבי ממשק	נתיב משותף שהשתנה	01130f9e3ec4ecd79ff9a01f8f15e2f6ed271810	100644	12480
+lib/widgets/text/rtl_text_field.dart	רכיבי ממשק	נתיב משותף שהשתנה	9b2095642323075a3680f4257dcca121546700fe	100644	14048
+lib/widgets/text/selection_copy_shortcuts.dart	רכיבי ממשק	נתיב משותף שהשתנה	730d15ca576357902b608037279e27d02b884303	100644	1853
+lib/widgets/widgets_exports.dart	רכיבי ממשק	נתיב משותף שהשתנה	c3c9470c4b9095d3cadba0f82e4abb8d2e60cdb9	100644	1513
+lib/work_status/work_status_cubit.dart	מצב ובקרים	נתיב משותף שהשתנה	e8508ea0a13c658be82265e5cb5526574bf3986e	100644	2071
+lib/work_status/work_status_item.dart	מימוש נוסף	נתיב משותף שהשתנה	d6e02d31cdd1ec7762f575f133c63237bb85ea12	100644	1433
+lib/work_status/work_status_overlay.dart	מימוש נוסף	נתיב משותף שהשתנה	625b96aa796a2724db2c380847eeead2808b09bf	100644	8080
+lib/workspaces/bloc/workspace_bloc.dart	מצב ובקרים	נתיב משותף שהשתנה	abab95b2d153b5c2a39aea293d051533b3c11c0c	100644	9260
+lib/workspaces/bloc/workspace_event.dart	מצב ובקרים	נתיב משותף שהשתנה	a8c578efe817a7b713ac239cc9e6a94a5ef435a6	100644	3308
+lib/workspaces/bloc/workspace_state.dart	מצב ובקרים	נתיב משותף שהשתנה	e570e70171fd4bf6c82fcdbf0b5047dfe676101a	100644	1832
+lib/workspaces/view/workspace_switcher_dialog.dart	מסכים ותצוגה	נתיב משותף שהשתנה	10ce263b07b01bbd23237424b9e19b11653d3d15	100644	12622
+lib/workspaces/workspace.dart	מימוש נוסף	נתיב משותף שהשתנה	becc0407d30a56e45266def0165c4695ffae6e2e	100644	2805
+lib/workspaces/workspace_repository.dart	אחסון ונתונים	נתיב משותף שהשתנה	0aa57fb69415d3720682899967365855810757ba	100644	3705
+linux/.gitignore	אחר	זהה למקור	d3896c98444fbe7288d434169a28c532258a4466	100644	18
+linux/CMakeLists.txt	אחר	נתיב משותף שהשתנה	968cb599762a920f4441e24e7237b0f1a5be32df	100644	5415
+linux/assets/otzaria.png	משאבים ותרגום	זהה למקור	52849688f072f5b6eeed42170e12345e6ca1220a	100644	10736
+linux/flutter/CMakeLists.txt	אחר	זהה למקור	d5bd01648a96d50136b2a97c8bb9aa5b711f6c39	100644	2815
+linux/flutter/generated_plugin_registrant.h	מימוש נוסף	זהה למקור	e0f0a47bc08f30b550b47b01de4c9206b6824dd9	100644	303
+linux/main.cc	אחר	ללא התאמה במקור	e7c5c54370372a4cdde7288a32733998d87bd767	100644	180
+linux/my_application.cc	אחר	ללא התאמה במקור	b88e95cd4364f678843ff01896b5e7637d39406a	100644	3712
+linux/my_application.h	מימוש נוסף	ללא התאמה במקור	72271d5e41701cfbffad74d38640bf9cc7c1f7be	100644	388
+linux/packaging/README.md	תיעוד וראיות	נתיב משותף שהשתנה	7348bc375a56e5481ac23c56afb64b53841766da	100644	2046
+linux/packaging/deb/make_config.yaml	בנייה וכלים	נתיב משותף שהשתנה	4118a40785d62c7bb34ac6d07ef64b63057a8279	100644	389
+linux/packaging/rpm/make_config.yaml	בנייה וכלים	נתיב משותף שהשתנה	1cc75f7f9215a750099e1df58726dd7744730445	100644	471
+linux/runner/CMakeLists.txt	אחר	נתיב משותף שהשתנה	7e760dbe6fd95e8227fffdc706eae6d3398fb30e	100644	995
+linux/runner/main.cc	אחר	נתיב משותף שהשתנה	e7c5c54370372a4cdde7288a32733998d87bd767	100644	180
+linux/runner/my_application.cc	אחר	נתיב משותף שהשתנה	80879afec7c4bd10febea3371cdb63b99ecd66e6	100644	7190
+linux/runner/my_application.h	מימוש נוסף	זהה למקור	db16367a77d061e7c4b63e46b8aea134ade776d4	100644	451
+linux/runner/splash_window.cc	אחר	נתיב משותף שהשתנה	6234a763f9545a0a585b579d281a74e936967a0e	100644	6189
+linux/runner/splash_window.h	מימוש נוסף	נתיב משותף שהשתנה	916d2201b0c78f4346885dd9e14128be8f201284	100644	1226
+macos/.gitignore	אחר	זהה למקור	746adbb6b9e14b7e685c91e280a4d37a672afbd8	100644	89
+macos/Flutter/Flutter-Debug.xcconfig	בנייה וכלים	זהה למקור	4b81f9b2d200fc807eed25bca04dff9ee9dcc45f	100644	125
+macos/Flutter/Flutter-Release.xcconfig	בנייה וכלים	זהה למקור	5caa9d1579e481a5894c37e2e56b0da062e95b35	100644	127
+macos/Podfile	אחר	נתיב משותף שהשתנה	dd88e9e7ce09f53c9cc87d38762deff211d2ce55	100644	1744
+macos/Runner.xcodeproj/project.pbxproj	בנייה וכלים	נתיב משותף שהשתנה	9b70dc83692636fd641c8be17fa3670be343c827	100644	32880
+macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	בנייה וכלים	זהה למקור	18d981003d68d0546c4804ac2ff47dd97c6e7921	100644	238
+macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme	בנייה וכלים	נתיב משותף שהשתנה	daf7d3bd12bd7a35d263773f129673b1597b2ae8	100644	3687
+macos/Runner.xcworkspace/contents.xcworkspacedata	אחר	זהה למקור	21a3cc14c74e969ab1548274a8512ebfecc40f78	100644	224
+macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist	בנייה וכלים	זהה למקור	18d981003d68d0546c4804ac2ff47dd97c6e7921	100644	238
+macos/Runner/AppDelegate.swift	מימוש נוסף	נתיב משותף שהשתנה	346ca9c0b9880861922cc6bc89f5129f3cfb31ca	100644	3059
+macos/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon.icns	משאבים ותרגום	זהה למקור	e501c22d1fe1e300d70c9aa22f010c922982bda3	100644	90050
+macos/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json	משאבים ותרגום	זהה למקור	96d3fee1a24285cc46c0642c5d85efe439a32743	100644	1582
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_1024.png	משאבים ותרגום	זהה למקור	15834a5c4ad554fbf9b34d85fda1ec248d2bc3ba	100644	1174224
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_128.png	משאבים ותרגום	זהה למקור	640ab1cb70706d23a2569f6cb4e74687569bf63d	100644	22396
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_16.png	משאבים ותרגום	זהה למקור	69649d98e664510eaa98b665eabc613304bbb7ed	100644	3423
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_256.png	משאבים ותרגום	זהה למקור	52f697109a132669d358c2e553482bd21c50d2a8	100644	79162
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_32.png	משאבים ותרגום	זהה למקור	c6dc91cf404336c28736ed5201091c9e854fb0d3	100644	4809
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_512.png	משאבים ותרגום	זהה למקור	7f824eb057ac1e707b359c27b3d74dc119caa4b5	100644	328740
+macos/Runner/Assets.xcassets/AppIcon.appiconset/app_icon_64.png	משאבים ותרגום	זהה למקור	2770f849c7b692d2e8e7c382604fac4611e6ffa8	100644	8954
+macos/Runner/Base.lproj/MainMenu.xib	משאבים ותרגום	נתיב משותף שהשתנה	80e867a4e06b4dc26d0a2b327cbd54041addc50a	100644	23729
+macos/Runner/Configs/AppInfo.xcconfig	בנייה וכלים	נתיב משותף שהשתנה	ba2f231f30a8d405383419c9ec7c0b716a1966ba	100644	641
+macos/Runner/Configs/Debug.xcconfig	בנייה וכלים	זהה למקור	36b0fd9464f45b33f482e64bea579787e142affa	100644	77
+macos/Runner/Configs/Release.xcconfig	בנייה וכלים	זהה למקור	dff4f49561c816f70eaea557d889d31cf63447ac	100644	79
+macos/Runner/Configs/Warnings.xcconfig	בנייה וכלים	זהה למקור	42bcbf4780b187e80025b7917058bcb882012aa1	100644	580
+macos/Runner/DebugProfile.entitlements	בנייה וכלים	נתיב משותף שהשתנה	ca1d2ad5ef0f658121162c59177174ba91666018	100644	1174
+macos/Runner/Info.plist	בנייה וכלים	נתיב משותף שהשתנה	7871780087e988ba70e368d433d1ec43672b97d7	100644	2694
+macos/Runner/MainFlutterWindow.swift	מימוש נוסף	נתיב משותף שהשתנה	301026092389e7104ea4a8a08ca639ee2db97222	100644	5306
+macos/Runner/Release.entitlements	בנייה וכלים	נתיב משותף שהשתנה	b4449106d8715524e279eddccdcf6ff290d7db37	100644	1066
+macos/RunnerTests/RunnerTests.swift	בדיקות	נתיב משותף שהשתנה	5418c9f5395573cfd0fb8290b7ac946030f11ec6	100644	290
+pubspec.yaml	בדיקות	נתיב משותף שהשתנה	943520d029a353a237037d018b3083c9f6caf151	100644	8987
+scripts/validate-project-board.sh	בנייה וכלים	ללא התאמה במקור	830231a8479d23b1b6cc86c17317d73b11289f81	100755	500
+test/bookmarks/bookmark_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	b215102cae81d49f3112acf113762799776a3672	100644	18743
+test/bookmarks/bookmark_screen_target_kind_test.dart	בדיקות	נתיב משותף שהשתנה	9ada7fd4012466ab8045ff5c47be6e3163db3c1a	100644	6894
+test/bookmarks/bookmark_sort_mode_test.dart	בדיקות	נתיב משותף שהשתנה	4bdfc238fe88fcc90ef2ef260a9f08dab854a413	100644	1087
+test/calendar_cubit_test.dart	בדיקות	ללא התאמה במקור	de6219a02d8ee1189c58108a146c82502eb63df8	100644	16165
+test/calendar_daily_times_test.dart	בדיקות	ללא התאמה במקור	47f7257fffdb4b217f49cbbc4141f843f08625b6	100644	5791
+test/calendar_dialogs_test.dart	בדיקות	ללא התאמה במקור	c0b9aa96d06a3194428421199d9999c82811368d	100644	6533
+test/calendar_timezone_test.dart	בדיקות	ללא התאמה במקור	132f923f133680d866bbbcadb8ebfa25b6f8e325	100644	6403
+test/calendar_widget_focus_test.dart	בדיקות	ללא התאמה במקור	1f5c00496be00dbff0a698c5e0bd00bcd2c57d43	100644	6069
+test/commentary_reverse_links_test.dart	בדיקות	ללא התאמה במקור	f742b6abe09cb5ccd899edb54fbf9a4881393f44	100644	2707
+test/copy_direct_link_test.dart	בדיקות	ללא התאמה במקור	bb13b7da988261dc0b2f9c9d33398d89b0c0e02f	100644	12184
+test/core/app_paths_test.dart	בדיקות	נתיב משותף שהשתנה	17c7a2655d1758252996c95db5fb705306329480	100644	25094
+test/core/app_runtime_reset_test.dart	בדיקות	נתיב משותף שהשתנה	78ef5212e52131acdc4ae5f1e6b2f479d46a9f37	100644	4197
+test/core/error_log_file_test.dart	בדיקות	נתיב משותף שהשתנה	7c11256ed3df12a68579048a3321e19573e731dc	100644	2203
+test/core/external_activation_channel_test.dart	בדיקות	זהה למקור	ebb681c78147ef0c1cee3b3e187f8d257dd19f1d	100644	1366
+test/core/external_activation_queue_test.dart	בדיקות	נתיב משותף שהשתנה	49710661a591d03a9cd0123b736f1f0c45bd4420	100644	2777
+test/core/external_uri_router_test.dart	בדיקות	נתיב משותף שהשתנה	1bf452b216614d350e45f07b5443d4f704563bfa	100644	33025
+test/core/http_client_registry_test.dart	בדיקות	נתיב משותף שהשתנה	2822f4245f3c2ff1ec1d8081c670e422fa639fc9	100644	6739
+test/core/portable_paths_test.dart	בדיקות	נתיב משותף שהשתנה	66d3961e418e802cbbebb9b44f205b2521e92dff	100644	9781
+test/core/pre_close_registry_test.dart	בדיקות	נתיב משותף שהשתנה	596a39b009b69d1d0b1d0d0e1dee37fe62481c9c	100644	5048
+test/data/book_locator_test.dart	בדיקות	נתיב משותף שהשתנה	0d2f4239acfc01c3914a236a286ed2cdbdd4b092	100644	8884
+test/data/data_providers/hebrew_books_local_mapping_test.dart	בדיקות	נתיב משותף שהשתנה	51e7dcc9b1daa75b3a88a56d121a49444e84a159	100644	3888
+test/data/data_providers/scan_external_books_test.dart	בדיקות	נתיב משותף שהשתנה	557f128733d71482bd98cd186ef965ff7057e110	100644	14595
+test/data/data_providers/tantivy_data_provider_test.dart	בדיקות	נתיב משותף שהשתנה	de3f037cd4bf7d94d37f45472c952932ce7dc891	100644	1333
+test/data/repository/book_search_fuzzy_match_test.dart	בדיקות	נתיב משותף שהשתנה	5d0d890c2d23a292fbedd7e1265562acf40887a2	100644	11257
+test/data_providers/book_composite_key_test.dart	בדיקות	נתיב משותף שהשתנה	2015e4ecc1a3c01a3864005fdeb2875d7f4040a1	100644	6647
+test/data_providers/book_database_resolver_test.dart	בדיקות	נתיב משותף שהשתנה	1ab937b445d8cbd4f52c5640ba2151d2a36c8a86	100644	18693
+test/data_providers/category_id_routing_test.dart	בדיקות	נתיב משותף שהשתנה	d942776808f92985bdf4a95dd29aa1bede14ee4f	100644	14558
+test/data_providers/database_library_provider_has_book_test.dart	בדיקות	נתיב משותף שהשתנה	987cac81bfaab345cff94466059835b9762cbbf3	100644	10206
+test/data_providers/database_library_provider_test.dart	בדיקות	נתיב משותף שהשתנה	b256285e025c6abddf82c1d978969e76c8ca1e1f	100644	44783
+test/data_providers/docx_text_cache_test.dart	בדיקות	נתיב משותף שהשתנה	86c6508b355e1bebd887479b89c9dc6ee507d512	100644	6504
+test/data_providers/external_catalog_mapper_test.dart	בדיקות	ללא התאמה במקור	515c811d680aefa05e12819c83c7a5fcd96e73a5	100644	638
+test/data_providers/file_system_library_provider_test.dart	בדיקות	נתיב משותף שהשתנה	43d7c959f3c85454311908d737497debc3911d1f	100644	4045
+test/data_providers/library_provider_manager_prefer_user_books_test.dart	בדיקות	נתיב משותף שהשתנה	4769dec2fef9233d1d82b9825277d8fa9aec7f5e	100644	11455
+test/data_providers/sqlite_data_provider_write_session_test.dart	בדיקות	נתיב משותף שהשתנה	72c620a29539bc1f4f97f4bfdd7920c62394774f	100644	13587
+test/data_providers/user_books_database_holder_test.dart	בדיקות	נתיב משותף שהשתנה	392cde80f95e20508abcdc564d276a5c789d53d8	100644	5018
+test/dialog_navigation_test.dart	בדיקות	ללא התאמה במקור	60590fbb912119fca8aabcad8be39496ed4565ab	100644	1913
+test/empty_library/empty_library_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	f4e8e596ec214cf2737e3850dd19fcda8cd60fe1	100644	15973
+test/empty_library/empty_library_screen_test.dart	בדיקות	נתיב משותף שהשתנה	40a01f36b1b151af64f531b63db5565a4d49a9c0	100644	2307
+test/external_catalog/external_catalog_repository_test.dart	בדיקות	נתיב משותף שהשתנה	1f01e3a78f0323d131708127089c3c5d6756685d	100644	18652
+test/external_catalog/external_catalog_settings_helper_test.dart	בדיקות	ללא התאמה במקור	8bbfbdc3ea32e8d61ff3ba34f7fb1342292bb34f	100644	3965
+test/file_sync/file_sync_bloc_test.dart	בדיקות	ללא התאמה במקור	4093146e0d5044ec52f602bbcce1ce22a4383dc4	100644	4602
+test/file_sync/file_sync_widget_test.dart	בדיקות	ללא התאמה במקור	024e0cb53038cfb7b477a000821dba4cb43edcdc	100644	1652
+test/file_sync/library_diff_sync_worker_test.dart	בדיקות	ללא התאמה במקור	a13d4d9617b3447cab744671b2dd3c0376213f43	100644	15811
+test/file_sync_e2e_test.dart	בדיקות	ללא התאמה במקור	eeefa1f5699470856a6669e0090880e48a63b342	100644	7614
+test/file_sync_test.dart	בדיקות	ללא התאמה במקור	7d2dc8911dae6e6bca038d34f6beadc1597eaf85	100644	12358
+test/find_ref/find_ref_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	73f3bb53a12de45ab78ae8591ce906f5c3cd65ff	100644	5022
+test/find_ref/find_ref_commentators_test.dart	בדיקות	נתיב משותף שהשתנה	b87b0016aa709f257cab0565005b1c38c40d76cb	100644	14400
+test/find_ref/find_ref_debounce_test.dart	בדיקות	נתיב משותף שהשתנה	758e2bea857a09d97245a3a0b4d4b85de38897a3	100644	6738
+test/find_ref/pdf_outline_prewarm_test.dart	בדיקות	נתיב משותף שהשתנה	68c5903315dada79d4ea1c6e31d1c3c2549e51b0	100644	7974
+test/find_ref/reference_books_cache_era_test.dart	בדיקות	נתיב משותף שהשתנה	7245c5b9b27e8a893192a6660154ae2ecff1f0b3	100644	5894
+test/find_ref/reference_books_cache_persistent_outline_test.dart	בדיקות	נתיב משותף שהשתנה	678e323cba61b7ecc569a444c8e91c13063be5d2	100644	13252
+test/find_ref/reference_books_cache_race_test.dart	בדיקות	נתיב משותף שהשתנה	ff8124169429120684a3fc92d35c1bf47ffd117d	100644	10255
+test/find_ref_repository_test.dart	בדיקות	ללא התאמה במקור	b939a37550d8069cfb30cdcc70c0930200a815dc	100644	137276
+test/focus_restore_test.dart	בדיקות	ללא התאמה במקור	00187b5b59a29dc7a21fa39770499c9bfe51e1da	100644	9022
+test/fonts_test.dart	בדיקות	ללא התאמה במקור	97ff2dfce1403275bc0448be375aab124792c703	100644	12110
+test/gematria_search_multi_db_test.dart	בדיקות	ללא התאמה במקור	735f4239d63c8b7f0629834a72979b34ec01bd97	100644	9000
+test/gematria_search_test.dart	בדיקות	ללא התאמה במקור	551d9b1815a0f013e10eab3d43f3ad081e701ef3	100644	1580
+test/helpers/memory_settings_cache.dart	בדיקות	נתיב משותף שהשתנה	dc43ae2d1ab45e8e9b02334991fb6e5fff93b0ba	100644	1794
+test/history/view/history_screen_test.dart	בדיקות	נתיב משותף שהשתנה	1f280e37345d35035851d65ffc091f49bdbdd8e6	100644	8110
+test/indexing/repository/indexing_repository_test.dart	בדיקות	נתיב משותף שהשתנה	71794f6b6b5cad52af8433a9ab46cff102602753	100644	14680
+test/indexing/services/indexing_isolate_service_test.dart	בדיקות	ללא התאמה במקור	7806594f71b6e649a4623c617cd1e82b6df2dde0	100644	3147
+test/inline_links_test.dart	בדיקות	ללא התאמה במקור	c3d26e8c97f8a495cb528e93b04eb91a9e2cd388	100644	4821
+test/library/bloc/library_background_maintenance_test.dart	בדיקות	זהה למקור	3eb9d1d2a87ff5801f02ff46b7112634261d86ac	100644	1281
+test/library/models/library_flexible_match_test.dart	בדיקות	ללא התאמה במקור	e3db60e507397cb36b19876658f81d918c45c981	100644	1723
+test/library/view/grid_items_test.dart	בדיקות	נתיב משותף שהשתנה	e43c5e8f48102c4ab8866e12d26cbcb2bd7d4329	100644	9503
+test/library/view/library_browser_preview_width_test.dart	בדיקות	נתיב משותף שהשתנה	f0c04bf7e571d305b7f9306c83c4998c5765362e	100644	979
+test/library/view/library_empty_state_widget_test.dart	בדיקות	נתיב משותף שהשתנה	030b34d601a3555613f30a321f5f4942bb4ea6a9	100644	6401
+test/main_deferred_load_library_test.dart	בדיקות	זהה למקור	6ddb9e6c741712d682cea8617bc3e11728106775	100644	920
+test/main_error_logging_test.dart	בדיקות	ללא התאמה במקור	e6428cf3720562aa1d74c1271a4f06227c6f1c5c	100644	1524
+test/main_local_plugin_path_test.dart	בדיקות	נתיב משותף שהשתנה	9d41317a30459a4cfb10fbf1a44c6f8ea86fe639	100644	1962
+test/migration/commentators_for_reference_test.dart	בדיקות	נתיב משותף שהשתנה	c27e8cb0be5a4d3dd8c706dc0693665fd9df0acf	100644	12415
+test/migration/dao/daos/database_locked_test.dart	בדיקות	נתיב משותף שהשתנה	f7602d9d54646443bca7299fab7ac1a751a15163	100644	4929
+test/migration/database/my_database_read_only_test.dart	בדיקות	נתיב משותף שהשתנה	91c4e9e211754cc22213c207e757e93fb09acdf8	100644	2433
+test/migration/generator_create_and_process_book_test.dart	בדיקות	נתיב משותף שהשתנה	083903075de9cd1738a6bbcc5469c4dadd8577a7	100644	6780
+test/migration/hebrew_text_utils_test.dart	בדיקות	נתיב משותף שהשתנה	ecb528c9a2c3041df093b4a319a3d96272cda75d	100644	3331
+test/migration/rebuild_line_toc_test.dart	בדיקות	נתיב משותף שהשתנה	3b91fcd9084685bacc2f24765ad9255f04477db5	100644	7728
+test/migration/seforim_repository_alt_toc_test.dart	בדיקות	נתיב משותף שהשתנה	059495828d7460f700c874dcad1e54b8120758b8	100644	5711
+test/migration/seforim_repository_category_closure_test.dart	בדיקות	נתיב משותף שהשתנה	4205edf684e72439f8ebd7e463f2e9c02f4a568c	100644	10926
+test/migration/seforim_repository_toc_cache_test.dart	בדיקות	נתיב משותף שהשתנה	bff253efd498bfcb56d0673f4afa9803584b51fc	100644	27020
+test/migration/sync/background_db_sync_worker_test.dart	בדיקות	נתיב משותף שהשתנה	716f68bb2dbb9539fb43140f2b9a8480325bddc8	100644	14986
+test/migration/sync/background_sync_initializer_test.dart	בדיקות	נתיב משותף שהשתנה	4173afc171730d221f65d0717a410edac53e6709	100644	2279
+test/migration/sync/file_sync_service_prune_test.dart	בדיקות	נתיב משותף שהשתנה	fe834fce0b6eca8fec77c2ead091e31e45f91582	100644	16769
+test/models/books_test.dart	בדיקות	נתיב משותף שהשתנה	325593ca5384c727af8d651c492cfc5b231d144a	100644	665
+test/models/links_test.dart	בדיקות	נתיב משותף שהשתנה	f1585261f7507ef5c97a80c06981ddb08d27749f	100644	5652
+test/models/pdf_headings_database_test.dart	בדיקות	נתיב משותף שהשתנה	adfc70366b4b681a300b33814fe7dad243f21b5f	100644	8902
+test/models/phone_report_data_test.dart	בדיקות	ללא התאמה במקור	b901a722cd24336799d6f90e86326eac94afb53f	100644	2107
+test/navigation/custom_title_bar_test.dart	בדיקות	נתיב משותף שהשתנה	5b4a118820f197e6a80093e5911e0b26a164f3f7	100644	42101
+test/navigation/main_window_lazy_library_build_test.dart	בדיקות	נתיב משותף שהשתנה	669d3a72bfea2c84d185b292252fe605bc759837	100644	1790
+test/navigation/main_window_orientation_regression_test.dart	בדיקות	נתיב משותף שהשתנה	934169171790bbd4bf2f539f8c40144272230859	100644	3341
+test/navigation/main_window_page_transition_test.dart	בדיקות	נתיב משותף שהשתנה	6154899860cc975efa71d182dad9c77daaed8ab8	100644	8207
+test/navigation/navigation_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	c89db0b8be2f07683790946316b0f68b8f14f192	100644	6993
+test/navigation/navigation_repository_test.dart	בדיקות	נתיב משותף שהשתנה	f499f40e3bd48465c9951191e4c7f869e0a8f19a	100644	4679
+test/navigation/new_books_indexing_guard_test.dart	בדיקות	ללא התאמה במקור	227a4217e7648232dbcd8150f416883ee5e88bbf	100644	5723
+test/navigation/startup_auto_reindex_test.dart	בדיקות	נתיב משותף שהשתנה	33309cefa215dbd1d26f254a8278fff324467fb7	100644	1737
+test/navigation/startup_work_gate_test.dart	בדיקות	נתיב משותף שהשתנה	8490226b149e0c1e8bac57213dbe9beab757fbe0	100644	1418
+test/nikud_search_test.dart	בדיקות	ללא התאמה במקור	7ae92ce34ca5ff739144980dd08ced17108213f7	100644	9604
+test/pdf_book/pdf_book_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	7352ebb9dfb7e1be8d450bd4ff17a56f9e4c109f	100644	37881
+test/pdf_book/pdf_book_full_journey_test.dart	בדיקות	נתיב משותף שהשתנה	fc258aabd70c1908c7d07cc6226c8a02c4e38e46	100644	27829
+test/pdf_book/pdf_book_screen_test.dart	בדיקות	נתיב משותף שהשתנה	de825ec71a68412cece4334843122cefb15bc16b	100644	17943
+test/pdf_book/pdf_book_tab_test.dart	בדיקות	נתיב משותף שהשתנה	0f78a85691e24e43b94d4910b2996ebc13b7cb6b	100644	9199
+test/pdf_book/pdf_commentary_panel_test.dart	בדיקות	נתיב משותף שהשתנה	4059f543f5bec6321f9101d8a9996ff3bfda5a68	100644	15095
+test/pdf_book/pdf_commentary_visible_scope_test.dart	בדיקות	נתיב משותף שהשתנה	dae504d46f5e06fb1447461cba3acd207afd3763	100644	1406
+test/pdf_book/pdf_commentators_tab_screen_test.dart	בדיקות	נתיב משותף שהשתנה	16f2ab3087ee7863fea0b4be07812893b639bdcb	100644	9535
+test/pdf_book/pdf_no_custom_scroll_test.dart	בדיקות	נתיב משותף שהשתנה	6d27777ce4590fc40d4224b9048dd63674863af3	100644	7510
+test/pdf_book/pdf_outline_title_match_test.dart	בדיקות	נתיב משותף שהשתנה	c273cd8b7c5e57a8ca134d615d6e8d6ed9a7826d	100644	1233
+test/pdf_book/pdf_scrollbar_test.dart	בדיקות	נתיב משותף שהשתנה	79454bed4310e8f9864914606ba23df0d3b41dd5	100644	21165
+test/pdf_book/pdf_search_screen_visual_index_test.dart	בדיקות	נתיב משותף שהשתנה	452ebcd3d28cc8c125d917206ecff368c94f5536	100644	6210
+test/pdf_book/pdf_spread_layout_test.dart	בדיקות	נתיב משותף שהשתנה	a22f9b50d523a4d01d4aacc384707e8435dcf4d3	100644	6220
+test/pdf_book/trackpad_axis_lock_test.dart	בדיקות	נתיב משותף שהשתנה	7934186373adf64c8a4875f673a95b17c5446e27	100644	7593
+test/pdf_headings_test.dart	בדיקות	ללא התאמה במקור	8e54a891dd9920f77bb683cf66b9f7c960e4564b	100644	1340
+test/pdf_isolate_test.dart	בדיקות	ללא התאמה במקור	0bb13d170e27623c839d00bd6191ef8dcc44218b	100644	3144
+test/personal_note_content_view_test.dart	בדיקות	ללא התאמה במקור	6a3b8f654aea23fb32de163f89f7d39001c39809	100644	7382
+test/personal_note_draft_service_test.dart	בדיקות	ללא התאמה במקור	dc2d31ba7500cbf0562df266464898bcdf91b5f7	100644	4302
+test/personal_note_editor_test.dart	בדיקות	ללא התאמה במקור	f6265c3b216cfe48a8641ca0101f3019229d0783	100644	9779
+test/personal_notes/note_anchor_utils_test.dart	בדיקות	נתיב משותף שהשתנה	478523c8b336da689150519b80430fb188991f46	100644	5268
+test/personal_notes/note_location_ref_test.dart	בדיקות	זהה למקור	f056512f948241e166a8c39165ff2e33f0af7250	100644	3847
+test/personal_notes/note_text_utils_test.dart	בדיקות	נתיב משותף שהשתנה	c0de10ff5c850fc8667f20bcad19006a66c81dc2	100644	4867
+test/personal_notes/personal_notes_screen_test.dart	בדיקות	נתיב משותף שהשתנה	8b45e26e646ffcab3279b7e1d646c59f0ac5c60f	100644	6144
+test/personal_notes/personal_notes_service_pdf_anchor_test.dart	בדיקות	נתיב משותף שהשתנה	e866dbf27558e1cd9a0fd626357ced5e4cc03b44	100644	2821
+test/personal_notes/widgets/inline_note_editor_test.dart	בדיקות	נתיב משותף שהשתנה	c68b1e29d4c9cbdd7760b825824ba57a35647ec0	100644	2924
+test/personal_notes/widgets/note_tile_test.dart	בדיקות	נתיב משותף שהשתנה	ecc96204fbdf2f2cd19ae403be4d568a6f05d4e1	100644	4229
+test/personal_notes_export_test.dart	בדיקות	ללא התאמה במקור	823f5bf67c6a35352418040f957c4abf80fdfae7	100644	4997
+test/plugins/bloc/plugin_system_bloc_hidden_test.dart	בדיקות	נתיב משותף שהשתנה	1057f6b75638eeac97f6b753ec205672369da05c	100644	5830
+test/plugins/bloc/plugin_system_bloc_reorder_test.dart	בדיקות	נתיב משותף שהשתנה	fc29f63a7d0fca3660ff5636f10ae07337ee93e5	100644	4868
+test/plugins/bloc/plugin_system_state_test.dart	בדיקות	נתיב משותף שהשתנה	b6a59f3946cd882cc81827102a8df4a550643ff7	100644	4676
+test/plugins/bridge/plugin_bridge_adapter_test.dart	בדיקות	נתיב משותף שהשתנה	14909fcb51c63e94c28daf65489eb8b0318969e7	100644	54869
+test/plugins/bridge/plugin_bridge_adapter_theme_test.dart	בדיקות	נתיב משותף שהשתנה	185d3b24a567d4f86ad1f922eddf03452b396e19	100644	1962
+test/plugins/bridge/plugin_bridge_handler_test.dart	בדיקות	נתיב משותף שהשתנה	988c1496d23bced143dd0d91c52b412d14851b05	100644	16359
+test/plugins/models/installed_plugin_test.dart	בדיקות	נתיב משותף שהשתנה	3454cec9fd24e5de62c49dbe023543fe41acd97e	100644	14868
+test/plugins/models/plugin_manifest_test.dart	בדיקות	נתיב משותף שהשתנה	966f55d9f112375e17b6f2051d137c6a81b05fe8	100644	2705
+test/plugins/models/plugin_network_allowlist_test.dart	בדיקות	נתיב משותף שהשתנה	55f2190ceeae50d03758e3dbc88cc5110c7aec75	100644	4916
+test/plugins/plugin_api_reference_format_test.dart	בדיקות	נתיב משותף שהשתנה	105a031f31e73424f2ec47347045245ab62886b6	100644	10189
+test/plugins/repository/plugin_registry_repository_test.dart	בדיקות	נתיב משותף שהשתנה	b6b9efeca79db937fc01f01eeefaf904cc323ef5	100644	10090
+test/plugins/services/plugin_crash_guard_test.dart	בדיקות	נתיב משותף שהשתנה	e00e621643ca30391388e1d4b4fabe2a23206b82	100644	10077
+test/plugins/services/plugin_dev_loader_service_test.dart	בדיקות	נתיב משותף שהשתנה	e7b65476991e7615359ccef2adac30e13174f7de	100644	13406
+test/plugins/services/plugin_extended_validator_test.dart	בדיקות	נתיב משותף שהשתנה	47e2f15de0b0b6a00b06fb598115be326bbc2ffa	100644	17643
+test/plugins/services/plugin_file_download_service_test.dart	בדיקות	נתיב משותף שהשתנה	9226e9cb6baf4a284900b365929312de692051f0	100644	10768
+test/plugins/services/plugin_file_server_test.dart	בדיקות	נתיב משותף שהשתנה	065d399fdeb3801aaec75fddb554233f0c41e348	100644	5947
+test/plugins/services/plugin_fs_service_test.dart	בדיקות	נתיב משותף שהשתנה	b4445585692ebe2feed3d6353b7d67709f9ad39d	100644	5918
+test/plugins/services/plugin_installer_service_test.dart	בדיקות	נתיב משותף שהשתנה	c30e43842449ae53c0c07f7c71571fd550ddee0a	100644	14099
+test/plugins/services/plugin_manifest_validator_test.dart	בדיקות	נתיב משותף שהשתנה	4b412cb8b0d257ca405af77ab43ea914e5e124d6	100644	1431
+test/plugins/services/plugin_network_access_resolver_test.dart	בדיקות	נתיב משותף שהשתנה	bd99ae6b1b7a6a925c0f931a5af2f30446a5bdb1	100644	7589
+test/plugins/services/plugin_network_fetch_service_test.dart	בדיקות	נתיב משותף שהשתנה	a0b1aff61ae6ac83617b757e72733ba39d8debd2	100644	2392
+test/plugins/services/plugin_packager_cli_test.dart	בדיקות	נתיב משותף שהשתנה	ae4031361d5810358de7f47a52da737908276c0d	100644	8834
+test/plugins/services/plugin_packager_test.dart	בדיקות	נתיב משותף שהשתנה	6657f8890d91e57e43676ac5d23e6c605e25d026	100644	13982
+test/plugins/services/plugin_protocol_registration_service_test.dart	בדיקות	נתיב משותף שהשתנה	f53e7a10dd829aab7328756be989bdc323523dc5	100644	5187
+test/plugins/services/plugin_runtime_dispatcher_test.dart	בדיקות	נתיב משותף שהשתנה	f5c541a0e455481577223080de850ac92cab3fc7	100644	18611
+test/plugins/services/plugin_shortcut_service_test.dart	בדיקות	נתיב משותף שהשתנה	65cb9a83d48675d2ac116066b9503bd1c787a2a3	100644	5168
+test/plugins/services/plugin_store_link_parser_test.dart	בדיקות	נתיב משותף שהשתנה	d60362ae689fc689d4262f4860d65a8849901864	100644	1629
+test/plugins/services/reader_location_tracker_test.dart	בדיקות	נתיב משותף שהשתנה	a81c7c58cbb8334b8c53c6ca02f252af60c7169a	100644	10276
+test/plugins/services/reader_location_tracker_test.mocks.dart	בדיקות	נתיב משותף שהשתנה	ac13a985636c2c2ae0e165504f3114a1506575d2	100644	982
+test/plugins/storage/plugin_system_database_migration_test.dart	בדיקות	נתיב משותף שהשתנה	7548f0e84b9a76cd18cf634afc717e6121968047	100644	7549
+test/plugins/storage/plugin_system_database_reorder_test.dart	בדיקות	נתיב משותף שהשתנה	1b0e7bd1ff8df544f5d08daf6659128dbde2c6f6	100644	7700
+test/plugins/utils/reader_location_resolver_test.dart	בדיקות	נתיב משותף שהשתנה	6c094fbcdf84a0d130b135537caae9be2c5302f1	100644	8838
+test/plugins/view/plugin_background_host_test.dart	בדיקות	נתיב משותף שהשתנה	46a2be70d1d0c6cbc11ae0541ede2dcafbddc0e9	100644	9989
+test/plugins/view/plugin_install_screen_test.dart	בדיקות	נתיב משותף שהשתנה	b35493d01e2b4715e3d8fc1b3c23f01581f1086b	100644	19937
+test/plugins/view/plugin_side_panel_test.dart	בדיקות	ללא התאמה במקור	f83039a1f64a68a11348e0d28b931239a58afd27	100644	25725
+test/plugins/view/plugin_webview2_missing_view_test.dart	בדיקות	נתיב משותף שהשתנה	7c0ed7600d177058fdcf83017f65b0c6aed68727	100644	1654
+test/plugins/view/webview_environment_holder_test.dart	בדיקות	נתיב משותף שהשתנה	c1fb8a72bdb482c60ba533fe2c5a6dc44cc625d9	100644	1802
+test/printing/commentary_print_builder_test.dart	בדיקות	נתיב משותף שהשתנה	21661dd3ebb5dd19a1490d92a0de826acc40e085	100644	3555
+test/printing/pdf_text_rasterizer_test.dart	בדיקות	ללא התאמה במקור	16ad803c2ce6e0e42ac9ee5dd266ab3258a42f36	100644	5095
+test/printing/print_content_models_test.dart	בדיקות	ללא התאמה במקור	847713ae9f994343dd14e100e1b82c35a09d7d11	100644	7757
+test/printing/printing_helpers_test.dart	בדיקות	נתיב משותף שהשתנה	b705a4109679b5062bd59d0fa039c56eb3f7b61f	100644	7499
+test/printing/serial_latest_runner_test.dart	בדיקות	נתיב משותף שהשתנה	81c9bce2656b220e8d2f4248df526da56e77ac5f	100644	6293
+test/printing/word_export_service_test.dart	בדיקות	נתיב משותף שהשתנה	60b3dcc46144803d5bbeaea691faec101a4a35f9	100644	21796
+test/ref_helper_test.dart	בדיקות	ללא התאמה במקור	a0658f55f8c1899ee7a6c13c5b44156dd9676ddd	100644	10300
+test/search/book_facet_database_test.dart	בדיקות	נתיב משותף שהשתנה	588f61cb154d8abcac1654bd6c62586005887ef4	100644	10409
+test/search/book_facet_test.dart	בדיקות	נתיב משותף שהשתנה	6d2054cffe7b0caf4660dfdea6984b4c29847ade	100644	3391
+test/search/category_tree_selector_test.dart	בדיקות	ללא התאמה במקור	0a4a011a5c5e42ee352af5eb95fed5be89fef465	100644	11465
+test/search/enhanced_search_field_test.dart	בדיקות	נתיב משותף שהשתנה	c7df8f9f55316407dfa57f8556a45e60e62d5108	100644	2212
+test/search/facet_filter_banner_test.dart	בדיקות	נתיב משותף שהשתנה	b74649c5ab741bb57fa1ead2bf8b48ac64a4441b	100644	4072
+test/search/facet_helper_test.dart	בדיקות	נתיב משותף שהשתנה	55295420e158f47b8b0de7618889ff755fc5f216	100644	4479
+test/search/find_match_utils_test.dart	בדיקות	נתיב משותף שהשתנה	7ad2632e8f4c5522e6670ab07d1879971fecb344	100644	813
+test/search/search_bloc_facet_counts_test.dart	בדיקות	נתיב משותף שהשתנה	1458382f711e133406afae330d4226adfca53f5d	100644	15523
+test/search/search_catalogue_order_helper_test.dart	בדיקות	נתיב משותף שהשתנה	aadbff33a66ea0601060a6b2123de2257b1d9e87	100644	3785
+test/search/search_dialog_test.dart	בדיקות	נתיב משותף שהשתנה	6891e884960dab57c04df9d5b386946cf8ccffb8	100644	17560
+test/search/search_query_builder_test.dart	בדיקות	נתיב משותף שהשתנה	25e15218a7bcf88a125ea2a632038dec4c77c5cf	100644	10990
+test/search/search_repository_test.dart	בדיקות	נתיב משותף שהשתנה	29f5055098e6b4d29e637c5c5aa2f5b377f74a9e	100644	9113
+test/search/search_scope_preferences_test.dart	בדיקות	נתיב משותף שהשתנה	602ccfea5333c632c47e139e914d1c6147d218ee	100644	4294
+test/search/snippet_builder_test.dart	בדיקות	נתיב משותף שהשתנה	26be93485fafe76a62c2ea31abcac4e77ffbbdb9	100644	5790
+test/search/tantivy_search_results_empty_state_test.dart	בדיקות	נתיב משותף שהשתנה	91589729d419d678f8e3bc2b65d371df48345425	100644	2432
+test/search/tantivy_search_results_test.dart	בדיקות	נתיב משותף שהשתנה	bf74f6cdf65f60555ed05cdb42beb8aeefd7d78b	100644	11376
+test/search/text_painter_direction_test.dart	בדיקות	נתיב משותף שהשתנה	cf437303200f96a9437d4fdd4c568beda66ee9ed	100644	7628
+test/services/data_collection_service_test.dart	בדיקות	ללא התאמה במקור	7ac32fbe33c8178cf5c452244fd0b4e0c0aff595	100644	1247
+test/services/direct_error_report_service_test.dart	בדיקות	נתיב משותף שהשתנה	523c38f43ff225432dd8d70a230c66a8c74d10b8	100644	18466
+test/settings/design_settings_color_picker_test.dart	בדיקות	נתיב משותף שהשתנה	c0625fec7318a887a9d59a47295d98a6397ab3f8	100644	8037
+test/settings/dialogs/books_list_dialog_test.dart	בדיקות	נתיב משותף שהשתנה	74ac198f8eec1cbe9642c29320ed3b714f26d977	100644	1992
+test/settings/panels/tools_management_panel_test.dart	בדיקות	נתיב משותף שהשתנה	30810c420366708c99f7ad60e6e0ba02784e3b94	100644	21166
+test/settings/reading_settings_commentary_font_test.dart	בדיקות	נתיב משותף שהשתנה	d478cd15c62d139e5ddcdb79245c8268fffaf140	100644	6838
+test/settings/services/backup_service_test.dart	בדיקות	נתיב משותף שהשתנה	c47e890d17125d64adfdefd0a28bfdd6dabb196f	100644	18689
+test/settings/services/custom_folders/custom_folders_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	60da5ee18f0be1f00a18e2ac85f72dee9cc24d0f	100644	7699
+test/settings/widgets/settings_action_tile_test.dart	בדיקות	נתיב משותף שהשתנה	5c0f84a29a6aeae23e5b5f80b5efdccd5c8da118	100644	6976
+test/shamor_zachor/category_books_grid_test.dart	בדיקות	נתיב משותף שהשתנה	78c475a6debc5034e2d97dbb04055784f4e4c876	100644	10057
+test/shamor_zachor/progress_model_test.dart	בדיקות	נתיב משותף שהשתנה	d2f78bf3af5380a9023b27a1786516fca2583e89	100644	3131
+test/shamor_zachor/shamor_zachor_bootstrap_worker_test.dart	בדיקות	זהה למקור	c43d581ace2f4557e4fec5fc07fdafa15404a7b6	100644	4370
+test/shamor_zachor/shamor_zachor_data_provider_test.dart	בדיקות	נתיב משותף שהשתנה	5c7577db132b2f01a243bcbee4fe2a37f8343e9b	100644	6606
+test/shamor_zachor/shamor_zachor_focus_test.dart	בדיקות	נתיב משותף שהשתנה	33c4325582845ba6865d78a6be567773ff69e880	100644	17814
+test/shamor_zachor/shamor_zachor_progress_provider_test.dart	בדיקות	נתיב משותף שהשתנה	8665fde13849cf3c4490173758ae235c6472e074	100644	6426
+test/shamor_zachor/shamor_zachor_test.dart	בדיקות	ללא התאמה במקור	54b51566103bcaadc2d8e9b46f7e232d64a3a523	100644	910
+test/shamor_zachor/widgets/error_boundary_test.dart	בדיקות	נתיב משותף שהשתנה	3dcdf6d0be7523e0c221ace3071add697fc6d44a	100644	2763
+test/shortcuts/keyboard_shortcuts_test.dart	בדיקות	נתיב משותף שהשתנה	5c1aa6ffd34dc5b59b3c70fc7837adfb07cd8b61	100644	16105
+test/shortcuts/shortcut_dropdown_conflict_test.dart	בדיקות	נתיב משותף שהשתנה	b9876e94d9b655c2a340d91b6efd284c2dfe14c2	100644	12544
+test/shortcuts/shortcut_helper_test.dart	בדיקות	נתיב משותף שהשתנה	cd20de303340daebe0a8b28b58c4c5b08563d6ba	100644	7647
+test/shortcuts/shortcut_validator_registration_test.dart	בדיקות	ללא התאמה במקור	93fc5e4ec9e852bb76a02e6713d088da5d516b6a	100644	4782
+test/shortcuts/shortcut_validator_test.dart	בדיקות	נתיב משותף שהשתנה	f2fefe916919728d300add2c102b59cc85156a0a	100644	10714
+test/tabs/bloc/tabs_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	4aa577aafcf71acb05dc20278cec5410cd6dc431	100644	43118
+test/tabs/models/commentators_tab_test.dart	בדיקות	נתיב משותף שהשתנה	eb248d4d23e66e4e600c931ef3b135fc6f0368f7	100644	5907
+test/tabs/models/docx_book_wrap_test.dart	בדיקות	נתיב משותף שהשתנה	dc8819e92428d8ec11240f58958b6beaf076c64d	100644	3618
+test/tabs/models/pdf_commentators_tab_test.dart	בדיקות	נתיב משותף שהשתנה	f0d1fe2ef86cead57a82944940608e339233c751	100644	2793
+test/tabs/models/searching_tab_test.dart	בדיקות	נתיב משותף שהשתנה	6815406465cb0d35bdfdaaa645324224e27c539d	100644	6645
+test/tabs/models/text_tab_notifiers_test.dart	בדיקות	ללא התאמה במקור	1c81b5dc7e79d15841298195edd0050c65419e74	100644	3017
+test/tabs/reading_screen_combined_commentary_tab_test.dart	בדיקות	נתיב משותף שהשתנה	4d637e778c342925f1fbb37671d90f76a758dd2d	100644	4745
+test/tabs/reading_screen_regression_test.dart	בדיקות	נתיב משותף שהשתנה	7b336899f6b5bb3f77e110d317ab26f53eda8141	100644	16960
+test/tabs/tab_swipe_direction_test.dart	בדיקות	זהה למקור	5e7801d714e38ddd619394954b7475a2b5259f5a	100644	1166
+test/tabs/tabs_repository_test.dart	בדיקות	נתיב משותף שהשתנה	f8c64f773a4a85a6ff74838ce772a8388b406e96	100644	7653
+test/test_helpers/memory_cache_provider.dart	בדיקות	נתיב משותף שהשתנה	afb0cbfe0cc4c55301a601360045c427089c9bc9	100644	1699
+test/text_book/available_commentators_user_book_test.dart	בדיקות	נתיב משותף שהשתנה	9e9a92556c88d4c07a3b1b33dce5dc20c5689181	100644	5285
+test/text_book/bloc/background_full_content_loading_test.dart	בדיקות	נתיב משותף שהשתנה	2081ca7e415884cb5d82d443c9647ce3a90e59e6	100644	2542
+test/text_book/bloc/continuous_reading_mode_test.dart	בדיקות	נתיב משותף שהשתנה	e6b3aeeffec3f71b7489797d728378b42a1f4cfd	100644	5459
+test/text_book/bloc/inline_notes_commentator_test.dart	בדיקות	נתיב משותף שהשתנה	cca509da0925e613f2490e63dc76901584404727	100644	16618
+test/text_book/bloc/text_book_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	8f118228b5d8c04a51917e820eff7984e37ced12	100644	40624
+test/text_book/bloc/text_book_state_test.dart	בדיקות	נתיב משותף שהשתנה	9ce9ee9ad490f2dd4394966681b09656833d543f	100644	3476
+test/text_book/bloc/visible_indices_after_scroll_test.dart	בדיקות	נתיב משותף שהשתנה	3d4b01a413316ec2b914b4699f27274f939beacf	100644	13589
+test/text_book/bloc/visible_positions_filter_test.dart	בדיקות	נתיב משותף שהשתנה	3c4dc87ad2683e39bbdc5f3975c493124ad5baac	100644	4723
+test/text_book/commentary_grouping_test.dart	בדיקות	נתיב משותף שהשתנה	4d033fedcb5e73cabbd0ee80b4f77edf03a0410d	100644	6348
+test/text_book/commentator_group_builder_test.dart	בדיקות	ללא התאמה במקור	ef2bd88adf0c792b7d70c8e5f5edaeb1e815138b	100644	2383
+test/text_book/editing/bloc/text_book_bloc_editor_test.dart	בדיקות	ללא התאמה במקור	47f446e411e7eb21133b6e3dbbccf18b4de2ec98	100644	2628
+test/text_book/editing/bloc/text_book_bloc_editor_test.mocks.dart	בדיקות	ללא התאמה במקור	14ca1745e711630dd987910f488084879eae4ca7	100644	9236
+test/text_book/editing/repository/local_overrides_repository_test.dart	בדיקות	ללא התאמה במקור	b592b7ae927506b8a714f9d4b44efabdb46a5b7f	100644	5543
+test/text_book/editing/services/markdown_processor_test.dart	בדיקות	ללא התאמה במקור	807ed2781e1a7e04cf7d94534d2990dc6779d0d2	100644	4460
+test/text_book/models/text_book_searcher_test.dart	בדיקות	ללא התאמה במקור	986f07d1317d41898c6873bae85582177558a191	100644	4558
+test/text_book/toc_filter_test.dart	בדיקות	נתיב משותף שהשתנה	f539c4ba6881544c1eca091827de4d38cf79076a	100644	3355
+test/text_book/utils/he_categories_enricher_test.dart	בדיקות	נתיב משותף שהשתנה	fd8e78a6a59b7123d0111ead77c9250cf1227c70	100644	9107
+test/text_book/utils/inline_notes_utils_test.dart	בדיקות	נתיב משותף שהשתנה	aba3eacbe4ba750e826a059ce70d012b960ea21a	100644	7667
+test/text_book/utils/link_processing_test.dart	בדיקות	נתיב משותף שהשתנה	3047c742bac4be462272f15392b3f486570415ed	100644	7418
+test/text_book/utils/note_inline_render_test.dart	בדיקות	נתיב משותף שהשתנה	27413fc43709e9f612e7eec89e393816e84b662d	100644	5266
+test/text_book/utils/reading_segment_navigation_test.dart	בדיקות	נתיב משותף שהשתנה	4fcc470ee8e4d0f1bf676844b707bb8a0b032ac8	100644	2243
+test/text_book/utils/reading_segments_test.dart	בדיקות	נתיב משותף שהשתנה	533b5b52af6d78e3badf72932b9be0d09227a3e0	100644	16897
+test/text_book/utils/section_search_utils_test.dart	בדיקות	נתיב משותף שהשתנה	8d4c65f20741d5b4330251d1470ad884099fa6db	100644	3632
+test/text_book/utils/section_search_worker_test.dart	בדיקות	נתיב משותף שהשתנה	4ee30332cdfd46faa45bead4189d97908e1e4ba9	100644	8305
+test/text_book/utils/toc_unit_label_test.dart	בדיקות	נתיב משותף שהשתנה	5f87c36c60cd91e35bcc188300f1a132abda6c2d	100644	3194
+test/text_book/utils/visible_index_test.dart	בדיקות	ללא התאמה במקור	386e65e58d807b96022d19189742a0422ae409ac	100644	9604
+test/text_book/view/book_source_dialog_test.dart	בדיקות	ללא התאמה במקור	9954eabbebd3423bbf5aa2794e48a9dab9f42c0d	100644	1796
+test/text_book/view/combined_view/combined_book_screen_test.dart	בדיקות	נתיב משותף שהשתנה	ca37316cb972641a2c5689c44de506f15a4132d5	100644	19825
+test/text_book/view/combined_view/hidden_text_details_state_test.dart	בדיקות	נתיב משותף שהשתנה	675de6813e1d486a5a2ac84b45e0b57d3f51b571	100644	4213
+test/text_book/view/commentary_list_base_open_filter_test.dart	בדיקות	נתיב משותף שהשתנה	f756680789f060239ac9d9c4e07e5b1ad013722a	100644	15406
+test/text_book/view/commentary_list_notes_layout_test.dart	בדיקות	נתיב משותף שהשתנה	ff4a7403dc6aaf58577fd40131b584569cdb64fc	100644	9674
+test/text_book/view/commentary_search_focus_test.dart	בדיקות	נתיב משותף שהשתנה	ee6799b46c1e3495e2f93bf21485a3cf51f79d3c	100644	8081
+test/text_book/view/commentators_tab_initial_chapter_test.dart	בדיקות	נתיב משותף שהשתנה	49a164b6db0c50fe2f6dbc900ebe83e4d8ff4dd8	100644	2926
+test/text_book/view/commentators_tab_nav_test.dart	בדיקות	נתיב משותף שהשתנה	0f22105f9c5fd213c2c249a346bd903d41dbdfa6	100644	7226
+test/text_book/view/error_report_dialog_test.dart	בדיקות	נתיב משותף שהשתנה	a356f0cfa5ed7ac39846a48b9d10327365437e09	100644	31577
+test/text_book/view/left_pane_search_focus_test.dart	בדיקות	נתיב משותף שהשתנה	1fab569f58b9ccb4261b3087b2719f1cd540aac6	100644	3674
+test/text_book/view/page_shape/commentary_sync_helper_test.dart	בדיקות	נתיב משותף שהשתנה	82d44b48514c1df0cf22469c7a466802593c6c32	100644	3493
+test/text_book/view/page_shape/default_commentators_map_test.dart	בדיקות	נתיב משותף שהשתנה	ffeaf8d5917795a7f5586d59ce44094dcea44104	100644	7542
+test/text_book/view/page_shape/links_notes_sidebar_test.dart	בדיקות	ללא התאמה במקור	aa5b1ff1b6f1dc88bfe3d433c5fd3855ff89e59b	100644	4848
+test/text_book/view/page_shape/page_shape_screen_settings_test.dart	בדיקות	נתיב משותף שהשתנה	69056125e38e6331f66b199e5ce3f06496bd3185	100644	7559
+test/text_book/view/page_shape/page_shape_settings_dialog_test.dart	בדיקות	ללא התאמה במקור	4b9c9e62d726d1817a169c0e4b704e3bf4a2b00f	100644	3893
+test/text_book/view/page_shape/simple_text_viewer_test.dart	בדיקות	נתיב משותף שהשתנה	9564437da4b13fce5450302070866fc2ce95d2c4	100644	45087
+test/text_book/view/page_shape_commentary_selection_test.dart	בדיקות	נתיב משותף שהשתנה	456fc3464f3f39c01b8317243cd272f23327a342	100644	6477
+test/text_book/view/page_shape_content_unfocus_test.dart	בדיקות	ללא התאמה במקור	aafcc5289f0d65824af7b66507678dcdd9b22fbf	100644	2954
+test/text_book/view/page_shape_note_listener_predicate_test.dart	בדיקות	נתיב משותף שהשתנה	f03a72767dc75bd46c4dd16783dcb13602cd5f3d	100644	5048
+test/text_book/view/page_shape_toggle_commentators_pane_test.dart	בדיקות	נתיב משותף שהשתנה	3fe265cef49da6a9824d4a5b68037f55c5d0e63d	100644	9679
+test/text_book/view/selection/selected_text_copy_test.dart	בדיקות	נתיב משותף שהשתנה	668536d9413ee1889ed62929da05b59301f300f8	100644	1163
+test/text_book/view/selection/selected_text_restore_test.dart	בדיקות	ללא התאמה במקור	b0e35500483605d151b050cc0cabb9aa1613e523	100644	3675
+test/text_book/view/selection/selection_hit_test_test.dart	בדיקות	ללא התאמה במקור	adee113eb9855235d1078912c44bc6de3bf4aa32	100644	11388
+test/text_book/view/selection/selection_sync_controller_test.dart	בדיקות	נתיב משותף שהשתנה	743d9c2f6d9e690677fbba78630cf85dadab7eaf	100644	3266
+test/text_book/view/tabbed_commentary_panel_test.dart	בדיקות	נתיב משותף שהשתנה	9d0f6574c5b3021076e46d21c7d63c2c8a8bc0a3	100644	11015
+test/text_book/view/text_book_screen_actions_test.dart	בדיקות	נתיב משותף שהשתנה	063aaf300085d259fcbe17dbd9bbf69af607f4e1	100644	21260
+test/text_book/view/text_book_search_screen_test.dart	בדיקות	נתיב משותף שהשתנה	49aa9a80ba6c730b4ec692af87961bb1cf281b10	100644	24569
+test/text_book/view/toc_navigator_internals_test.dart	בדיקות	נתיב משותף שהשתנה	934c3eb7f80e053d245e74353d0040e2da6ad5f6	100644	13946
+test/text_book/view/toc_navigator_screen_test.dart	בדיקות	נתיב משותף שהשתנה	6121298f6314b19b44194fc7e186049bda8d75c3	100644	13552
+test/text_book/view/widgets/continuous_reading_paragraph_test.dart	בדיקות	נתיב משותף שהשתנה	ce190f60fe6953ccf32c34c3291e3d95eb6c6383	100644	9206
+test/text_book_search_query_sync_test.dart	בדיקות	ללא התאמה במקור	dc1eb02aa692289de7eb217ed3582697375f9020	100644	1360
+test/tools/built_in_tools_catalog_test.dart	בדיקות	נתיב משותף שהשתנה	d885c3b58e5449a3b430d08dc36aa889635655b7	100644	3980
+test/tools/calendar/calendar_screen_responsive_test.dart	בדיקות	נתיב משותף שהשתנה	78f5248bcf6c5a38034c1210cae479ecc45f7b4c	100644	6665
+test/tools/calendar/helpers/molad_helpers_test.dart	בדיקות	נתיב משותף שהשתנה	1c7553a08021957007261bd5c90a322b5d5ef54b	100644	15464
+test/tools/calendar/helpers/zmanim_helpers_test.dart	בדיקות	נתיב משותף שהשתנה	fb75c3f10b8214cf31978a7995a6443ea9e88d73	100644	12664
+test/tools/calendar/widgets/calendar_composite_entries_test.dart	בדיקות	נתיב משותף שהשתנה	26fa27dff66a6ecee4059d8049e8e52ba46ad056	100644	6484
+test/tools/dictionary/dictionary_lookup_repository_test.dart	בדיקות	נתיב משותף שהשתנה	f269b98bfe55b1eb3e3b5948d4cf5c9e53605557	100644	8360
+test/tools/measurement_converter_time_test.dart	בדיקות	זהה למקור	8f62273a4e6648c97259a209462e8556fc50d8f0	100644	1315
+test/tools/tools_screen_active_tool_notifier_test.dart	בדיקות	ללא התאמה במקור	02d221f802ac2d29beef5210ab03246003d00342	100644	4504
+test/tools/tools_screen_ordering_test.dart	בדיקות	ללא התאמה במקור	2fd196d8b2071c62d5e6f52a3f14416adaa40436	100644	7232
+test/tour/tour_cubit_test.dart	בדיקות	נתיב משותף שהשתנה	04977a734390aebf3d8fed9a7c570fcf33b1a9ba	100644	20077
+test/unit/app_surfaces_test.dart	בדיקות	ללא התאמה במקור	259440bab1877c6f464e3344e7c91f343ae8ccb0	100644	1481
+test/unit/mocks/mock_settings.dart	בדיקות	ללא התאמה במקור	e966bf53b1bb659a7efc610005387532c7b4062b	100644	175
+test/unit/mocks/mock_settings.mocks.dart	בדיקות	ללא התאמה במקור	6656ca8952cb50c18656317c270f81165083958f	100644	1049
+test/unit/mocks/mock_settings_repository.dart	בדיקות	זהה למקור	c1ef4b1458c876ca11e5f1b6ad3ac3c5995ed3f9	100644	179
+test/unit/mocks/mock_settings_repository.mocks.dart	בדיקות	נתיב משותף שהשתנה	a30edd07fddc49e92dcfc26069197670ee4f9b05	100644	16385
+test/unit/mocks/mock_settings_wrapper.dart	בדיקות	זהה למקור	e717cdb63e004634cdb0d99bdcc59e3a0538c017	100644	173
+test/unit/mocks/mock_settings_wrapper.mocks.dart	בדיקות	נתיב משותף שהשתנה	7c8608d31b0eb3775a1f3460c573332a00ed0e1c	100644	2464
+test/unit/settings/history/bookmark_model_test.dart	בדיקות	ללא התאמה במקור	17db9c19f87047139a1575b0b3ebc7c21ae334a8	100644	2431
+test/unit/settings/nikud_display_service_test.dart	בדיקות	ללא התאמה במקור	eaa73126459850579470867411f01b0644446d05	100644	1922
+test/unit/settings/per_book_settings_test.dart	בדיקות	ללא התאמה במקור	63dc67cce0fd9eb1b11da19152f9771a5c3aad91	100644	10513
+test/unit/settings/settings_bloc_test.dart	בדיקות	ללא התאמה במקור	960aa7970c4ef7989a0e425ced1979e2b7f636c6	100644	15820
+test/unit/settings/settings_repository_test.dart	בדיקות	ללא התאמה במקור	1599a65502d0b957ebc15fb4b3c413e06525637a	100644	24586
+test/unit/settings/settings_screen_controller_test.dart	בדיקות	ללא התאמה במקור	7e89e619a44e17940564fcc9371aee34241cd6f6	100644	517
+test/unit/settings/settings_screen_test.dart	בדיקות	ללא התאמה במקור	d2cc5654c7ef781269c6356a79bad523ada60a31	100644	8786
+test/unit/text_book/selected_line_links_view_test.dart	בדיקות	ללא התאמה במקור	8bc693fb542668488330b3b64dff9e265d132cd7	100644	4303
+test/update/linux_installer_test.dart	בדיקות	זהה למקור	2b6f9819ac92bda8572c6fa1936686a2b5f339ea	100644	2770
+test/update/macos_installer_test.dart	בדיקות	נתיב משותף שהשתנה	e1ad066256545b797771f8be921abbfea904521e	100644	3250
+test/update/my_update_widget_test.dart	בדיקות	נתיב משותף שהשתנה	08a108e824534e3ffd5d8c25adc35ddd0bd23568	100644	8192
+test/update/windows_installer_test.dart	בדיקות	נתיב משותף שהשתנה	543de0e3bdef0c9bd8ee306433ae35e11fb55618	100644	638
+test/update_changelog_test.dart	בדיקות	ללא התאמה במקור	14ff6065037c326eb7026a7b10333cca0efcedbe	100644	6073
+test/utils/book_open_coordinator_mark_test.dart	בדיקות	נתיב משותף שהשתנה	c8379f3a76ebec85fcff48c55934500e85f775ac	100644	12897
+test/utils/copy_utils_test.dart	בדיקות	נתיב משותף שהשתנה	2d1064bcc6c845e8573937c690e3d0466bf7575a	100644	3105
+test/utils/download_eta_estimator_test.dart	בדיקות	נתיב משותף שהשתנה	9cee9f6389f37daae27a5224e3dacb2cabb22eac	100644	6613
+test/utils/external_action_dispatcher_test.dart	בדיקות	נתיב משותף שהשתנה	2a103e32779333998d4d74bc8d42837f5c293abb	100644	7649
+test/utils/file/docx_cache_test.dart	בדיקות	נתיב משותף שהשתנה	2ae31958d73d80df7c0f6870ed789d0e0a42a631	100644	1406
+test/utils/file/docx_to_otzaria_benchmark.dart	בדיקות	נתיב משותף שהשתנה	1f92eba88afb0ff684d5ed07826899c647366d95	100644	6897
+test/utils/file/docx_to_otzaria_test.dart	בדיקות	נתיב משותף שהשתנה	57298b9b4ba3a8ca4b3e132b77e740499ebca331	100644	49454
+test/utils/link_helpers_test.dart	בדיקות	נתיב משותף שהשתנה	eca6ed5a204d690731ea17ebf28bd440263c743c	100644	2081
+test/utils/page_converter_test.dart	בדיקות	נתיב משותף שהשתנה	0152d8a3fd52084d18f90218afef4f2539522bc8	100644	2916
+test/utils/page_map_builder_test.dart	בדיקות	נתיב משותף שהשתנה	019f28721bf185a60509ee26282290bb6d1e4bb5	100644	9285
+test/utils/text/global_search_helper_test.dart	בדיקות	נתיב משותף שהשתנה	7fe6426ed3f744a09c97d85f3d82cb315b6b6ca3	100644	5851
+test/utils/text_manipulation_test.dart	בדיקות	נתיב משותף שהשתנה	2169fc20f6fa69a149ac2728a8f4d0d1f5e1d0af	100644	16352
+test/utils/toc_parser_test.dart	בדיקות	נתיב משותף שהשתנה	c2ac7d2ea366012e2f637581d91a663bd2998d2a	100644	1661
+test/utils/ui/commentary_pane_policy_test.dart	בדיקות	נתיב משותף שהשתנה	4962a9351ca3a03a7400480fa87aafd56b233ae3	100644	2388
+test/utils/ui/fullscreen_helper_test.dart	בדיקות	נתיב משותף שהשתנה	91574a3a1bc77132a80a5a10819b00752c5e92da	100644	1151
+test/widgets/action_buttons_test.dart	בדיקות	נתיב משותף שהשתנה	1815ee59bab316bb1b275f4ae16402b4254a6105	100644	1486
+test/widgets/adaptive_side_pane_test.dart	בדיקות	נתיב משותף שהשתנה	01510425ae2df2bba9e5ed318b35b66aa22e877b	100644	24727
+test/widgets/app_card_test.dart	בדיקות	נתיב משותף שהשתנה	a588a20ac93c7ec5a7a352205ed37df611898292	100644	5679
+test/widgets/app_context_menu_test.dart	בדיקות	נתיב משותף שהשתנה	e41b1cc253bd843548a361962bf6957fd2045376	100644	44208
+test/widgets/app_dropdown_field_test.dart	בדיקות	נתיב משותף שהשתנה	f3652c12b5dc5e897afb40716919b7641fb59c5f	100644	5763
+test/widgets/app_dropdown_filtered_test.dart	בדיקות	נתיב משותף שהשתנה	73bcf27e153e76761a10eb61425ad7f327d8f05b	100644	5578
+test/widgets/app_menu_test.dart	בדיקות	נתיב משותף שהשתנה	9509ebbf02ca8dd59274a480d18cb0379e53a067	100644	1420
+test/widgets/app_search_menu_test.dart	בדיקות	נתיב משותף שהשתנה	1dd513fc8cdd6f01535811932977f70898d84132	100644	6126
+test/widgets/app_top_bar_test.dart	בדיקות	נתיב משותף שהשתנה	242a0a9cfff72363185a2ec7fce385b11a0ac55e	100644	5611
+test/widgets/book_view_actions_test.dart	בדיקות	נתיב משותף שהשתנה	62533b94e7bc8d11ad78cb44c519945b14fcfeb0	100644	2396
+test/widgets/commentators_filter_header_test.dart	בדיקות	ללא התאמה במקור	c5dcdac24008b0c90789d3d2d8d92abae419b9ed	100644	880
+test/widgets/context_overlay_panel_test.dart	בדיקות	נתיב משותף שהשתנה	e17c060bc6bd9e2b8adf460689177fc44d5bc61e	100644	2705
+test/widgets/dialogs/error_report_sender_email_dialog_test.dart	בדיקות	נתיב משותף שהשתנה	9e73eda09b25c32aeac02641c652418168caf73a	100644	11071
+test/widgets/dialogs/reusable_items_dialog_test.dart	בדיקות	ללא התאמה במקור	89be2b0f773cec70fceeb797e95328dfae41c912	100644	2448
+test/widgets/dual_adaptive_reader_pane_test.dart	בדיקות	ללא התאמה במקור	b24377b0229d306cb9a61ad085b63b3c9a9253d1	100644	3833
+test/widgets/indexing_status_overlay_test.dart	בדיקות	ללא התאמה במקור	318d8866f872948e62b051b4394c50cfe690f642	100644	4079
+test/widgets/lists/items_list_view_test.dart	בדיקות	נתיב משותף שהשתנה	d7532e3e24e30d3784b16ae62baa90be04a257e8	100644	17770
+test/widgets/misc/direct_link_menu_entries_test.dart	בדיקות	נתיב משותף שהשתנה	9b136c1049b7070da5822247486cbba36ff1d913	100644	4372
+test/widgets/nav_rail_item_test.dart	בדיקות	נתיב משותף שהשתנה	5aa12036db1f519e2279ef831dd68b9de18d29d6	100644	6799
+test/widgets/panel_tab_header_test.dart	בדיקות	ללא התאמה במקור	dfc1dba4e73020d04eac9e424de3c7fd0bc9e303	100644	5422
+test/widgets/reader_nav_center_test.dart	בדיקות	נתיב משותף שהשתנה	881c83a7512df5ce1bad48a12f95ce8d4c2ed335	100644	5090
+test/widgets/reader_side_panel_shell_test.dart	בדיקות	ללא התאמה במקור	e87af28878606498fdb7d1e4f68ec0a0b88ee6f8	100644	1786
+test/widgets/responsive_action_bar_test.dart	בדיקות	נתיב משותף שהשתנה	9e358cd11ff0bfa19d78b9aca27bbf3640214b8d	100644	3093
+test/widgets/rtl_icon_test.dart	בדיקות	נתיב משותף שהשתנה	d625822837419e3c1320727c2b2f89d20cc8268f	100644	3801
+test/widgets/scrollable_positioned_list_scrollbar_test.dart	בדיקות	נתיב משותף שהשתנה	5937bfd524ffc2461263491e2c3f6d1ba21ed169	100644	28147
+test/widgets/scrollable_tab_bar_test.dart	בדיקות	ללא התאמה במקור	18e12d7d83aec1f9abdcef4646236b215ace8456	100644	4070
+test/widgets/search_pane_base_test.dart	בדיקות	נתיב משותף שהשתנה	252fd7c0ea496d14661f0191a674dbd17358975e	100644	1502
+test/widgets/segmented_settings_tile_test.dart	בדיקות	ללא התאמה במקור	e4c312db1372d6021ccb9aaccdb98b7718d25ff1	100644	3638
+test/widgets/smart_text/render_settings_test.dart	בדיקות	נתיב משותף שהשתנה	3debbcc9a8a13d11e44c898c24725421f27f3307	100644	1884
+test/widgets/smart_text/text_renderer_service_test.dart	בדיקות	נתיב משותף שהשתנה	31792300851ef11b0703ae4cf2fa79c88105ed4a	100644	3966
+test/widgets/switch_settings_tile_test.dart	בדיקות	ללא התאמה במקור	6986c56d9a51252596024463b4a795b4b0c50f47	100644	2276
+test/widgets/text/rtl_selection_shortcuts_test.dart	בדיקות	נתיב משותף שהשתנה	97b065950ffa79cfa82ed962118dbe7958f90d51	100644	10696
+test/widgets/text/rtl_text_field_cursor_blink_test.dart	בדיקות	נתיב משותף שהשתנה	1c093f463d012ce275691779c919b85d702bd657	100644	4527
+test/widgets/text/rtl_text_field_word_selection_test.dart	בדיקות	נתיב משותף שהשתנה	2d1d0cf58cd6738c018674bf9828a7955016ac9a	100644	6263
+test/widgets/text/selection_copy_shortcuts_test.dart	בדיקות	נתיב משותף שהשתנה	126d9e9dc3567488d9c2698f7d22b005d95ea6ed	100644	3179
+test/widgets/work_status_overlay_test.dart	בדיקות	נתיב משותף שהשתנה	bdbdcc7a179626f550d1e3024b5d8432ec24d1f0	100644	5790
+test/workspaces/bloc/workspace_bloc_test.dart	בדיקות	נתיב משותף שהשתנה	0c2fabc63234d95af5a9cc3e0e97e6b315627c13	100644	5882
+test/workspaces/workspace_switcher_dialog_test.dart	בדיקות	נתיב משותף שהשתנה	28688d2faba8c2e30ccefb90ca3fa6f34165f2d4	100644	6898
+tool/generate_search_index.dart	מימוש נוסף	נתיב משותף שהשתנה	65db6dccf0747fc31eb8696f3358cc51e7ece8d5	100644	1278
+tool/install_git_hooks.dart	מימוש נוסף	נתיב משותף שהשתנה	9d36be20ee5be74c0094787ebf6b7975a59665db	100644	2535
+tool/plugins/package_plugin.dart	מימוש נוסף	זהה למקור	a4c2cd4c405b890cb49a8bb1ea947e1bbc759c37	100644	523
+tool/src/settings_index_generator.dart	מימוש נוסף	נתיב משותף שהשתנה	7c35b9bee55d08a0eaac82c02fc0d4c3203aaeb7	100644	10222
+tool/version/update_version.ps1	בנייה וכלים	נתיב משותף שהשתנה	4e591a5715b2c4785ef83b4ebeda4e5e72feb940	100644	9532
+tool/version/update_version.sh	בנייה וכלים	נתיב משותף שהשתנה	ce3df25f77e22371b0eba1f9e9869b9785ad27cc	100755	6543
+tool/version/version.json	אחר	נתיב משותף שהשתנה	ba3ed1f1bf450a72ebc8e0b8e0f26f7da4e39065	100644	25
+web/favicon.png	משאבים ותרגום	זהה למקור	69649d98e664510eaa98b665eabc613304bbb7ed	100644	3423
+web/icons/Icon-192.png	משאבים ותרגום	זהה למקור	46b2230915e4330709c82d1fc75ee0447b452e40	100644	45348
+web/icons/Icon-512.png	משאבים ותרגום	זהה למקור	7f824eb057ac1e707b359c27b3d74dc119caa4b5	100644	328740
+web/icons/Icon-maskable-192.png	משאבים ותרגום	זהה למקור	46b2230915e4330709c82d1fc75ee0447b452e40	100644	45348
+web/icons/Icon-maskable-512.png	משאבים ותרגום	זהה למקור	7f824eb057ac1e707b359c27b3d74dc119caa4b5	100644	328740
+web/index.html	מימוש נוסף	נתיב משותף שהשתנה	77f78c2cb36fc295776e910e37398f94a202594d	100644	1841
+web/manifest.json	אחר	נתיב משותף שהשתנה	6f1315015b8383697594d8c59063a2ae7167cdf0	100644	909
+webhooks/forum.py	מימוש נוסף	נתיב משותף שהשתנה	316429d4f1924abd8d7f68dc6a23a3c18636a5f1	100644	2918
+webhooks/main.py	מימוש נוסף	נתיב משותף שהשתנה	4ae6d2170cdcc357d1c3d11a1a47378746dc6351	100644	4583
+webhooks/yemot.py	מימוש נוסף	נתיב משותף שהשתנה	45afbd324cef271120b6c040278e7ea0049d85bb	100644	1749
+windows/.gitignore	אחר	זהה למקור	d492d0d98c8fdc9f93ad2543bb4f531803e9df72	100644	291
+windows/CMakeLists.txt	אחר	נתיב משותף שהשתנה	fdc278348791cc573bf573167f4903a014a132ff	100644	5522
+windows/flutter/CMakeLists.txt	אחר	זהה למקור	903f4899d6fced0eb941e159f7322b21b320c40c	100644	3742
+windows/flutter/generated_plugin_registrant.h	מימוש נוסף	זהה למקור	dc139d85a93101cc0f6e9db03a3e1a9f68e8dd7e	100644	302
+windows/runner/CMakeLists.txt	אחר	נתיב משותף שהשתנה	0b939d295513049e93851999f72f39a33e3005f1	100644	1986
+windows/runner/Runner.rc	אחר	נתיב משותף שהשתנה	1a0dcd20b027923d6a2bbe1757f4442ba8f89b9d	100644	3121
+windows/runner/flutter_window.cpp	מימוש נוסף	נתיב משותף שהשתנה	39e8d424b57b0ba4050eef9f52d685305654324b	100644	13673
+windows/runner/flutter_window.h	מימוש נוסף	נתיב משותף שהשתנה	0a69d287cac602ffa3d2c38dcf456cd3e540da49	100644	2666
+windows/runner/main.cpp	מימוש נוסף	נתיב משותף שהשתנה	3b60df00492918ff894869c7b9bfd6325e835d2c	100644	9600
+windows/runner/resource.h	מימוש נוסף	נתיב משותף שהשתנה	028cadbf2b64e83e39bb3d9fb2fb720eee5f8942	100644	476
+windows/runner/resources/app_icon.ico	משאבים ותרגום	זהה למקור	7d0eb5d796fb6573b9cfeace1e2e8755af42aa25	100644	79184
+windows/runner/resources/otzplugin_file_icon.ico	משאבים ותרגום	זהה למקור	ad398df038e6b39cdb5e1bdfd2e6e07a3b8d0f85	100644	126546
+windows/runner/runner.exe.manifest	אחר	זהה למקור	a42ea7687cb67e55af955dc8874a072e087ce3ed	100644	874
+windows/runner/splash_window.cpp	מימוש נוסף	נתיב משותף שהשתנה	b8fcd0796764bd39a023b4e816326b834da2e9fc	100644	13076
+windows/runner/splash_window.h	מימוש נוסף	נתיב משותף שהשתנה	07109e10fa35813641fab26328663318de1792b8	100644	2389
+windows/runner/utils.cpp	מימוש נוסף	זהה למקור	b2b08734db2bf90568fb1980bf46e0f42aea5856	100644	1788
+windows/runner/utils.h	מימוש נוסף	זהה למקור	3879d54755798567f0f318d63340508d5668eb96	100644	672
+windows/runner/win32_window.cpp	מימוש נוסף	נתיב משותף שהשתנה	fb2ac0d005bec9689f9fcdefe4ab085ecf44d9f1	100644	8798
+windows/runner/win32_window.h	מימוש נוסף	נתיב משותף שהשתנה	e901dde684ea8ba25c50ea5dc7d5900da31a30d4	100644	3522
